@@ -64,7 +64,7 @@ function render(){
    h+='<div class="ti" style="--k:hsl('+(CATS.indexOf(e.c)*47+15)+',65%,48%)"><div class="td">'+esc(e.d)+" · "+esc(e.c)+" · "+esc(e.s)+"</div><b>"+esc(e.t)+"</b> "+(e.amt?'<span class="amt">'+money(e.amt)+"</span>":"")+"</div>"});
   $("tl").innerHTML=h||'<div class="empty">Nothing matches.</div>';return}
  $("grid").innerHTML=l.length?l.slice(0,200).map(function(e){var u=/^https?:\/\//.test(e.u||"")?e.u:"";
-  return'<div class="card"><div class="meta"><span class="tag">'+esc(e.c)+'</span><span class="tag">'+esc(e.s)+"</span>"+(e.auto?'<span class="tag new">auto</span>':"<span>"+esc(e.st)+"</span>")+"<span>"+esc(e.d)+"</span></div><h3>"+esc(e.t)+(e.amt?' <span class="amt">'+money(e.amt)+"</span>":"")+"</h3><div>"+esc(e.m)+"</div>"+
+  return'<div class="card"><div class="meta"><span class="tag">'+esc(e.c)+'</span><span class="tag">'+esc(e.s)+"</span>"+(e.auto?'<span class="tag new">auto</span>':(e.ver?'<span class="tag new">✓ verified '+esc(e.ver)+"</span>":'<span class="tag">unverified</span>')+"<span>"+esc(e.st)+"</span>")+"<span>"+esc(e.d)+"</span></div><h3>"+esc(e.t)+(e.amt?' <span class="amt">'+money(e.amt)+"</span>":"")+"</h3><div>"+esc(e.m)+"</div>"+
   (e.g?'<div class="gap"><b>Gap / idea:</b> '+esc(e.g)+"</div>":"")+'<div class="row"><button data-star="'+e.id+'">'+(S.stars[e.id]?"★":"☆")+"</button>"+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(e.src||"Source")+"</a>":"")+"</div></div>"}).join(""):'<div class="empty">Nothing matches.</div>'}
 document.addEventListener("click",function(ev){var d=ev.target.dataset||{};
  if(d.c){S.cat=d.c;S.sec="All"}else if(d.s)S.sec=d.s;
