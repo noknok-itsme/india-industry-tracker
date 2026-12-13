@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>India Industry Tracker</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#faf8f4;--card:#fff;--ink:#1f2420;--mute:#6b716b;--line:#e4e0d6;--acc:#e2661a;--acc2:#0f6b4f;--gap:#fff3d6;--gapi:#6a4a00}
+@media(prefers-color-scheme:dark){:root{--bg:#14170f;--card:#1d211a;--ink:#ecebe4;--mute:#9aa093;--line:#323728;--acc:#ff8a47;--acc2:#4fd1a1;--gap:#3a2f10;--gapi:#ffd978}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+.w{max-width:1080px;margin:0 auto;padding:20px 16px 60px}h1{font:700 28px Georgia,serif;margin:0}h1 span{color:var(--acc)}
+.sub{color:var(--mute);margin:4px 0 14px}
+.bar,.tabs,.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+input,select,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 10px;cursor:pointer}
+input[type=search]{flex:1;min-width:180px;cursor:text}.on{background:var(--acc)!important;border-color:var(--acc)!important;color:#fff!important}
+.chip{padding:2px 9px;font-size:12px;border-radius:99px}.chip.on{background:var(--acc2)!important;border-color:var(--acc2)!important}
+.stats{color:var(--mute);font-size:13px;margin:8px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:7px}
+.card h3{margin:0;font-size:16px;line-height:1.3}.meta{display:flex;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--mute)}
+.tag{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 7px}.new{background:var(--acc2);color:#fff;border-color:var(--acc2)}
+.amt{color:var(--acc);font-weight:700}.gap{background:var(--gap);color:var(--gapi);border-radius:8px;padding:7px 10px;font-size:13.5px}
+.row{display:flex;gap:8px;align-items:center;margin-top:auto;font-size:13px}.row a{color:var(--acc2)}.row button{border-color:transparent;background:none;color:var(--acc);padding:0 6px}
+.ty{font:700 20px Georgia,serif;margin:18px 0 6px -18px;color:var(--acc)}#tl{border-left:2px solid var(--line);margin-left:6px;padding-left:18px}
+.ti{position:relative;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--k);border-radius:10px;padding:10px 12px;margin:8px 0}
+.ti::before{content:"";position:absolute;left:-26px;top:16px;width:12px;height:12px;border-radius:50%;background:var(--k);border:2px solid var(--bg)}
+.td{font-size:12px;color:var(--mute)}.empty{padding:30px;text-align:center;color:var(--mute)}
+</style></head><body><div class="w">
+<h1>India Industry <span>Tracker</span></h1>
+<p class="sub" id="upd">Loading…</p>
+<div class="bar"><input type="search" id="q" placeholder="Search…">
+<select id="src"><option value="all">Curated + auto news</option><option value="cur">Curated only</option><option value="auto">Auto news only</option></select>
+<select id="sort"><option value="new">Newest</option><option value="amt">Largest amount</option></select>
+<button id="so">★ My ideas</button><button id="vw">Timeline</button></div>
+<div class="tabs" id="tabs"></div><div class="chips" id="chips"></div><div class="stats" id="stats"></div>
+<div class="grid" id="grid"></div><div id="tl" style="display:none"></div>
+</div>
+<script>
+// Add a category here and the UI picks it up. Keep names in sync with feeds.json.
+var CATS=["Government","Technology","Investments","Startups","Infrastructure","Opportunities","Global"];
+var S={cat:"All",sec:"All",q:"",src:"all",sort:"new",star:false,tl:false,data:[],stars:{}};
+function $(i){return document.getElementById(i)}
+function esc(x){return String(x==null?"":x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function money(n){return !n?"":n>=100000?"₹"+(n/100000).toFixed(2).replace(/\.?0+$/,"")+" lakh cr":"₹"+n.toLocaleString("en-IN")+" cr"}
+try{S.stars=JSON.parse(localStorage.getItem("indtrack.stars")||"{}")}catch(e){}
+function get(u){return fetch(u,{cache:"no-store"}).then(function(r){return r.json()}).catch(function(){return[]})}
+Promise.all([get("data/curated.json"),get("data/news.json")]).then(function(r){
+ S.data=r[0].concat(r[1]);
+ $("upd").textContent=r[0].length+" curated entries · "+r[1].length+" auto-collected news items"+(r[1].length?" (latest "+r[1][0].d+")":"");
+ render()});
+function view(){var q=S.q.toLowerCase();
+ var l=S.data.filter(function(e){
+  if(S.cat!="All"&&e.c!=S.cat)return false;if(S.sec!="All"&&e.s!=S.sec)return false;
+  if(S.src=="cur"&&e.auto)return false;if(S.src=="auto"&&!e.auto)return false;
+  if(S.star&&!S.stars[e.id])return false;
+  return !q||(e.t+" "+e.s+" "+e.m+" "+(e.g||"")).toLowerCase().indexOf(q)>=0});
+ return l.sort(function(a,b){return S.sort=="amt"?(b.amt||0)-(a.amt||0):(b.d||"").localeCompare(a.d||"")})}
+function render(){
+ $("tabs").innerHTML=["All"].concat(CATS).map(function(c){var n=c=="All"?S.data.length:S.data.filter(function(e){return e.c==c}).length;
+  return'<button class="'+(S.cat==c?"on":"")+'" data-c="'+c+'">'+c+" ("+n+")</button>"}).join("");
+ var sec={},ss=["All"];S.data.forEach(function(e){if(!sec[e.s]&&(S.cat=="All"||e.c==S.cat)){sec[e.s]=1;ss.push(e.s)}});
+ $("chips").innerHTML=ss.map(function(s){return'<button class="chip'+(S.sec==s?" on":"")+'" data-s="'+esc(s)+'">'+esc(s)+"</button>"}).join("");
+ var l=view();$("stats").textContent=l.length+" shown · "+money(l.reduce(function(a,e){return a+(e.amt||0)},0))+" tracked";
+ $("grid").style.display=S.tl?"none":"";$("tl").style.display=S.tl?"":"none";$("vw").textContent=S.tl?"Cards":"Timeline";
+ if(S.tl){var a=l.slice().sort(function(x,y){return(x.d||"").localeCompare(y.d||"")}),y="",h="";
+  a.slice(-300).forEach(function(e){var yr=(e.d||"").slice(0,4);if(yr!=y){y=yr;h+='<div class="ty">'+esc(yr)+"</div>"}
+   h+='<div class="ti" style="--k:hsl('+(CATS.indexOf(e.c)*47+15)+',65%,48%)"><div class="td">'+esc(e.d)+" · "+esc(e.c)+" · "+esc(e.s)+"</div><b>"+esc(e.t)+"</b> "+(e.amt?'<span class="amt">'+money(e.amt)+"</span>":"")+"</div>"});
+  $("tl").innerHTML=h||'<div class="empty">Nothing matches.</div>';return}
+ $("grid").innerHTML=l.length?l.slice(0,200).map(function(e){var u=/^https?:\/\//.test(e.u||"")?e.u:"";
+  return'<div class="card"><div class="meta"><span class="tag">'+esc(e.c)+'</span><span class="tag">'+esc(e.s)+"</span>"+(e.auto?'<span class="tag new">auto</span>':"<span>"+esc(e.st)+"</span>")+"<span>"+esc(e.d)+"</span></div><h3>"+esc(e.t)+(e.amt?' <span class="amt">'+money(e.amt)+"</span>":"")+"</h3><div>"+esc(e.m)+"</div>"+
+  (e.g?'<div class="gap"><b>Gap / idea:</b> '+esc(e.g)+"</div>":"")+'<div class="row"><button data-star="'+e.id+'">'+(S.stars[e.id]?"★":"☆")+"</button>"+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(e.src||"Source")+"</a>":"")+"</div></div>"}).join(""):'<div class="empty">Nothing matches.</div>'}
+document.addEventListener("click",function(ev){var d=ev.target.dataset||{};
+ if(d.c){S.cat=d.c;S.sec="All"}else if(d.s)S.sec=d.s;
+ else if(d.star){if(S.stars[d.star])delete S.stars[d.star];else S.stars[d.star]=1;try{localStorage.setItem("indtrack.stars",JSON.stringify(S.stars))}catch(e){}}
+ else return;render()});
+$("q").oninput=function(){S.q=this.value;render()};$("src").onchange=function(){S.src=this.value;render()};
+$("sort").onchange=function(){S.sort=this.value;render()};
+$("so").onclick=function(){S.star=!S.star;this.classList.toggle("on",S.star);render()};
+$("vw").onclick=function(){S.tl=!S.tl;render()};
+</script></body></html>

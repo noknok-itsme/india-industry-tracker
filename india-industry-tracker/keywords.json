@@ -1,0 +1,12 @@
+{
+ "EV": ["electric vehicle","ev ","e-bus","battery","charging","lithium"],
+ "Semiconductors": ["semiconductor","chip","fab","osat"],
+ "Green Hydrogen": ["hydrogen","electrolyser"],
+ "Fintech": ["fintech","upi","lending","payments"],
+ "AI": [" ai ","artificial intelligence","genai","llm"],
+ "Agritech": ["agri","farm","crop"],
+ "Space": ["space","isro","satellite","rocket"],
+ "Defence": ["defence","drone","missile"],
+ "Healthtech": ["health","medtech","diagnostic"],
+ "Clean Energy": ["solar","wind","renewable","storage"]
+}

@@ -1,0 +1,11 @@
+[
+ {"name":"GNews: EV policy","url":"https://news.google.com/rss/search?q=India+electric+vehicle+policy+OR+subsidy+OR+PLI+when:7d&hl=en-IN&gl=IN&ceid=IN:en","category":"Government","sector":"EV"},
+ {"name":"GNews: EV investment","url":"https://news.google.com/rss/search?q=India+EV+OR+battery+plant+OR+factory+investment+when:7d&hl=en-IN&gl=IN&ceid=IN:en","category":"Investments","sector":"EV"},
+ {"name":"GNews: Semiconductors","url":"https://news.google.com/rss/search?q=India+semiconductor+fab+OR+OSAT+OR+ISM+when:7d&hl=en-IN&gl=IN&ceid=IN:en","category":"Investments","sector":"Semiconductors"},
+ {"name":"GNews: Green hydrogen","url":"https://news.google.com/rss/search?q=India+green+hydrogen+OR+electrolyser+when:7d&hl=en-IN&gl=IN&ceid=IN:en","category":"Government","sector":"Green Hydrogen"},
+ {"name":"GNews: Cabinet approvals","url":"https://news.google.com/rss/search?q=Union+Cabinet+approves+scheme+outlay+crore+when:7d&hl=en-IN&gl=IN&ceid=IN:en","category":"Government","sector":"General"},
+ {"name":"GNews: Infrastructure","url":"https://news.google.com/rss/search?q=India+infrastructure+project+approved+crore+when:7d&hl=en-IN&gl=IN&ceid=IN:en","category":"Infrastructure","sector":"General"},
+ {"name":"GNews: Global chips","url":"https://news.google.com/rss/search?q=CHIPS+Act+OR+China+semiconductor+subsidy+OR+Japan+Rapidus+when:7d&hl=en&gl=US&ceid=US:en","category":"Global","sector":"Semiconductors"},
+ {"name":"Inc42","url":"https://inc42.com/feed/","category":"Startups","sector":"auto"},
+ {"name":"Entrackr","url":"https://entrackr.com/feed","category":"Startups","sector":"auto"}
+]
