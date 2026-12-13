@@ -42,6 +42,20 @@
   "auto": true
  },
  {
+  "id": "nd3e44a0453",
+  "c": "Startups",
+  "s": "General",
+  "t": "Can FirstClub Beat The Quick Commerce Money Trap?",
+  "m": "Bigger isn’t always better. The adage fits the current state of India’s quick commerce industry, which has spent years chasing…",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-13",
+  "u": "https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/",
+  "g": "",
+  "src": "Inc42",
+  "auto": true
+ },
+ {
   "id": "n8c02cd1d58",
   "c": "Government",
   "s": "EV",
@@ -5389,11 +5403,88 @@
   "src": "GNews: Infrastructure",
   "auto": true
  },
- {"id":"c19","c":"Startups","s":"Space","t":"Astrobase raises $75M Series A for reusable rockets","m":"Bengaluru spacetech led by Peak XV (about ₹700 crore, all equity), with an ADIA subsidiary, Stargazer Fund and All In Capital. Funds engine testing, a first flight vehicle and manufacturing. First orbital launch targeted for 2029. Valuation reportedly near $500M (not confirmed by the company).","amt":700,"st":"Funded","d":"2026-11","u":"https://www.business-standard.com/companies/start-ups/astrobase-space-technologies-raises-75-million-in-series-a-funding-126112900436_1.html","g":"DRAFT: Launch vehicles need a local supplier base (cryogenic valves, turbopump parts, large welded tanks, test-stand sensors). Check which of these Indian vendors can make today."},
-{"id":"c20","c":"Startups","s":"AI","t":"Soket AI closes $27M seed led by IndiaAI Mission","m":"Bengaluru AI startup. About ₹177 crore ($21M) of the round is government support, mostly GPU compute and storage rather than cash; about $6M is private money (Bajaj Finance’s Finserv Intelligence, Pennant Technologies, Finvolve). Released the open-weight EKA-1 model (26B parameters).","amt":249,"st":"Funded","d":"2026-12","u":"https://www.entrackr.com/news/soket-ai-raises-27-mn-seed-round-12856725","g":"DRAFT: Most of this seed is compute credits, so GPUs are the bottleneck. Possible gaps: Indic datasets and evaluation, cheap inference serving, tooling for the 12 model builders IndiaAI selected. Conversion terms of the government money are reported differently; check first."},
-{"id":"c21","c":"Startups","s":"Defence","t":"Raphe mPhibr raises ₹200 crore Series C, becomes defence-tech unicorn","m":"Noida drone maker (surveillance, logistics, swarm systems) raised ₹200 crore ($21.6M) at a reported $2.25B valuation, called India’s first defence-tech unicorn. Says it has supplied 300+ logistics drones to the Army. Other trackers list slightly different figures. Reportedly eyeing a $400-500M raise in 2027.","amt":200,"st":"Funded","d":"2026-12","u":"https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/","g":"DRAFT: Check which drone parts are still imported (motors, batteries, cameras, comms chips). Component suppliers to defence drone makers look like the gap."},
-{"id":"c22","c":"Startups","s":"Clean Energy","t":"EarthEn Energy raises $4.2M seed for industrial heat batteries","m":"US-headquartered, India-operating startup. Seed led by Transition VC, plus about $3.5M in grants (US DOE, NSF). Builds modular thermal storage that recovers waste heat for food, textile, pharma, chemical and paper industries. A long-duration electricity storage product is not expected before 2028.","amt":40,"st":"Funded","d":"2026-12","u":"https://entrackr.com/snippets/earthen-energy-raises-4-2-mn-in-seed-round-led-by-transition-vc-12878137","g":"DRAFT: Industrial heat is a large energy use and this model is new in India. Look at heat-as-a-service, boiler integration and textile or pharma clusters."},
-{"id":"c23","c":"Startups","s":"Fintech","t":"Fintech dominates the week: Navi and slice raise $100M each","m":"Fintech took about $288M across six deals in the week of Dec 7-11, led by $100M rounds at Navi and slice. Oolka (personal-finance AI) raised $45M Series B led by Bessemer.","amt":null,"st":"Funded","d":"2026-12","u":"https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week","g":"DRAFT: Money concentrates in fintech, so hardware and deep-tech get less attention. Less competition, but also slower to build."},
-{"id":"c24","c":"Startups","s":"Funding Trend","t":"Weekly funding nearly doubles to about $390-410M","m":"Week of Dec 7-13: 27-28 deals, almost double the previous week (about $200-220M). Totals differ by tracker (Entrackr $390.47M, YourStory $403M, Inc42 $410.2M) because of coverage and date ranges.","amt":null,"st":"Funded","d":"2026-12","u":"https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals","g":"DRAFT: December is usually slow, so one strong week is not a trend. YourStory expects full-year VC funding similar to 2025."},
-{"id":"c25","c":"Startups","s":"Agritech","t":"FarMart raises $35M Series C","m":"Agrifood platform. Round co-led by Impact Fund Denmark, Orios Capital and BIO (Dec 3), per weekly funding trackers.","amt":null,"st":"Funded","d":"2026-12","u":"https://launchbase.in/articles/indian-startup-funding-weekly-30-november-6-december-2026","g":"DRAFT: Look at farm-gate gaps: grading, storage and quality testing near mandis."}
+ {
+  "id": "c20",
+  "c": "Startups",
+  "s": "AI",
+  "t": "Soket AI closes $27M seed led by IndiaAI Mission",
+  "m": "Bengaluru AI startup. About ₹177 crore ($21M) of the round is government support, mostly GPU compute and storage rather than cash; about $6M is private money (Bajaj Finance’s Finserv Intelligence, Pennant Technologies, Finvolve). Released the open-weight EKA-1 model (26B parameters).",
+  "amt": 249,
+  "st": "Funded",
+  "d": "2026-12",
+  "u": "https://www.entrackr.com/news/soket-ai-raises-27-mn-seed-round-12856725",
+  "g": "DRAFT: Most of this seed is compute credits, so GPUs are the bottleneck. Possible gaps: Indic datasets and evaluation, cheap inference serving, tooling for the 12 model builders IndiaAI selected. Conversion terms of the government money are reported differently; check first."
+ },
+ {
+  "id": "c21",
+  "c": "Startups",
+  "s": "Defence",
+  "t": "Raphe mPhibr raises ₹200 crore Series C, becomes defence-tech unicorn",
+  "m": "Noida drone maker (surveillance, logistics, swarm systems) raised ₹200 crore ($21.6M) at a reported $2.25B valuation, called India’s first defence-tech unicorn. Says it has supplied 300+ logistics drones to the Army. Other trackers list slightly different figures. Reportedly eyeing a $400-500M raise in 2027.",
+  "amt": 200,
+  "st": "Funded",
+  "d": "2026-12",
+  "u": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
+  "g": "DRAFT: Check which drone parts are still imported (motors, batteries, cameras, comms chips). Component suppliers to defence drone makers look like the gap."
+ },
+ {
+  "id": "c22",
+  "c": "Startups",
+  "s": "Clean Energy",
+  "t": "EarthEn Energy raises $4.2M seed for industrial heat batteries",
+  "m": "US-headquartered, India-operating startup. Seed led by Transition VC, plus about $3.5M in grants (US DOE, NSF). Builds modular thermal storage that recovers waste heat for food, textile, pharma, chemical and paper industries. A long-duration electricity storage product is not expected before 2028.",
+  "amt": 40,
+  "st": "Funded",
+  "d": "2026-12",
+  "u": "https://entrackr.com/snippets/earthen-energy-raises-4-2-mn-in-seed-round-led-by-transition-vc-12878137",
+  "g": "DRAFT: Industrial heat is a large energy use and this model is new in India. Look at heat-as-a-service, boiler integration and textile or pharma clusters."
+ },
+ {
+  "id": "c23",
+  "c": "Startups",
+  "s": "Fintech",
+  "t": "Fintech dominates the week: Navi and slice raise $100M each",
+  "m": "Fintech took about $288M across six deals in the week of Dec 7-11, led by $100M rounds at Navi and slice. Oolka (personal-finance AI) raised $45M Series B led by Bessemer.",
+  "amt": null,
+  "st": "Funded",
+  "d": "2026-12",
+  "u": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week",
+  "g": "DRAFT: Money concentrates in fintech, so hardware and deep-tech get less attention. Less competition, but also slower to build."
+ },
+ {
+  "id": "c24",
+  "c": "Startups",
+  "s": "Funding Trend",
+  "t": "Weekly funding nearly doubles to about $390-410M",
+  "m": "Week of Dec 7-13: 27-28 deals, almost double the previous week (about $200-220M). Totals differ by tracker (Entrackr $390.47M, YourStory $403M, Inc42 $410.2M) because of coverage and date ranges.",
+  "amt": null,
+  "st": "Funded",
+  "d": "2026-12",
+  "u": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals",
+  "g": "DRAFT: December is usually slow, so one strong week is not a trend. YourStory expects full-year VC funding similar to 2025."
+ },
+ {
+  "id": "c25",
+  "c": "Startups",
+  "s": "Agritech",
+  "t": "FarMart raises $35M Series C",
+  "m": "Agrifood platform. Round co-led by Impact Fund Denmark, Orios Capital and BIO (Dec 3), per weekly funding trackers.",
+  "amt": null,
+  "st": "Funded",
+  "d": "2026-12",
+  "u": "https://launchbase.in/articles/indian-startup-funding-weekly-30-november-6-december-2026",
+  "g": "DRAFT: Look at farm-gate gaps: grading, storage and quality testing near mandis."
+ },
+ {
+  "id": "c19",
+  "c": "Startups",
+  "s": "Space",
+  "t": "Astrobase raises $75M Series A for reusable rockets",
+  "m": "Bengaluru spacetech led by Peak XV (about ₹700 crore, all equity), with an ADIA subsidiary, Stargazer Fund and All In Capital. Funds engine testing, a first flight vehicle and manufacturing. First orbital launch targeted for 2029. Valuation reportedly near $500M (not confirmed by the company).",
+  "amt": 700,
+  "st": "Funded",
+  "d": "2026-11",
+  "u": "https://www.business-standard.com/companies/start-ups/astrobase-space-technologies-raises-75-million-in-series-a-funding-126112900436_1.html",
+  "g": "DRAFT: Launch vehicles need a local supplier base (cryogenic valves, turbopump parts, large welded tanks, test-stand sensors). Check which of these Indian vendors can make today."
+ }
 ]
