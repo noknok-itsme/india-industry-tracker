@@ -9,6 +9,7 @@ Safety boundaries:
 - Never bypasses paywalls, login walls, robots.txt, or site restrictions.
 """
 import hashlib
+import html
 import json
 import os
 import re
@@ -104,6 +105,47 @@ def normalized_url(value):
         return (parsed.scheme.lower(), netloc, path, parsed.query)
     except (TypeError, ValueError):
         return None
+
+
+def resolve_google_news_url(value):
+    """Resolve a Google News RSS wrapper to a publisher URL without bypassing access controls."""
+    parsed = urllib.parse.urlsplit(str(value))
+    host = (parsed.hostname or "").lower().rstrip(".")
+    if host not in {"news.google.com", "www.news.google.com"}:
+        return value, "direct"
+
+    request = urllib.request.Request(
+        value,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; IndiaIndustryTrackerResearch/1.0)",
+            "Accept": "text/html,application/xhtml+xml",
+        },
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=20) as response:
+            final_url = response.geturl()
+            final_host = (urllib.parse.urlsplit(final_url).hostname or "").lower().rstrip(".")
+            if safe_public_url(final_url) and final_host not in {"news.google.com", "www.google.com"}:
+                return final_url, "redirect"
+
+            # Some Google News links render an intermediate page instead of
+            # redirecting. Accept only an explicit canonical publisher URL.
+            page = response.read(512 * 1024).decode("utf-8", errors="replace")
+            patterns = (
+                r"<link[^>]+rel=['\"]canonical['\"][^>]+href=['\"]([^'\"]+)",
+                r"<meta[^>]+property=['\"]og:url['\"][^>]+content=['\"]([^'\"]+)",
+            )
+            for pattern in patterns:
+                match = re.search(pattern, page, flags=re.IGNORECASE)
+                if not match:
+                    continue
+                candidate = urllib.parse.urljoin(final_url, html.unescape(match.group(1)))
+                candidate_host = (urllib.parse.urlsplit(candidate).hostname or "").lower().rstrip(".")
+                if safe_public_url(candidate) and candidate_host not in {"news.google.com", "www.google.com"}:
+                    return candidate, "canonical"
+            return "", "unresolved_google_news_wrapper"
+    except (urllib.error.URLError, socket.timeout, TimeoutError, ValueError) as exc:
+        return "", f"resolution_error:{type(exc).__name__}"
 
 
 def make_prompt(evidence, article_urls, curated_context, existing_titles, today):
@@ -283,12 +325,26 @@ def main():
             recent_news.append(compact_item(item, "recent_news"))
     recent_news.sort(key=lambda item: item["date"], reverse=True)
 
-    # URL Context supports at most 20 URLs per request. Keep the newest unique
-    # article links; do not silently claim coverage of the remaining feed items.
+    # Resolve Google News RSS wrappers before sending links to Gemini. Keep
+    # only direct public publisher URLs; never treat an unresolved wrapper as
+    # evidence of a successfully retrieved article.
     selected_news = []
     seen_urls = set()
+    resolution_counts = {}
     for item in recent_news:
-        key = normalized_url(item["url"])
+        resolved_url, resolution_status = resolve_google_news_url(item["url"])
+        resolution_counts[resolution_status] = resolution_counts.get(resolution_status, 0) + 1
+        if not resolved_url:
+            print(
+                f"URL resolution skipped [{resolution_status}]: {item['title'][:100]}",
+                flush=True,
+            )
+            continue
+        if not safe_public_url(resolved_url):
+            print(f"URL resolution rejected unsafe destination: {item['title'][:100]}", flush=True)
+            continue
+        item["url"] = resolved_url
+        key = normalized_url(resolved_url)
         if not key or key in seen_urls:
             continue
         seen_urls.add(key)
@@ -296,8 +352,18 @@ def main():
         if len(selected_news) >= MAX_ARTICLE_URLS:
             break
 
+    print(
+        "Article URL preparation: "
+        + ", ".join(f"{status}={count}" for status, count in sorted(resolution_counts.items())),
+        flush=True,
+    )
+    print(
+        f"Prepared {len(selected_news)} unique direct public article URLs "
+        f"from {len(recent_news)} recent news entries.",
+        flush=True,
+    )
     if len(selected_news) < 2:
-        print("Fewer than two recent, unique public article URLs are available; skipping research.")
+        print("Fewer than two direct public article URLs are available; skipping research.")
         return 0
 
     article_urls = [item["url"] for item in selected_news]
