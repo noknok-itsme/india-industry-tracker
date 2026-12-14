@@ -270,7 +270,8 @@ def make_prompt(evidence, article_urls, curated_context, existing_titles, today)
         "Use one of these categories: Government, Technology, Investments, Startups, "
         "Infrastructure, Opportunities, Global. Return at most "
         + str(MAX_NEW_SUGGESTIONS)
-        + " suggestions. Keep text fields concise but substantive. "
+        + " suggestions. Limit each text field to at most 2 short sentences (about 250 characters); "
+        "validation_checklist must contain at most 3 short items. Avoid long background summaries. "
         "The global_comparison field may say 'Insufficient evidence in retrieved sources'.\n\n"
         "INPUT DATA:\n"
         + json.dumps(payload, ensure_ascii=False)
