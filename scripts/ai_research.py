@@ -376,7 +376,7 @@ def main():
     print(
         f"Prepared {len(selected_news)} unique direct public article URLs "
         f"from {len(recent_news)} recent news entries across "
-        f"{len(selected_hosts)} publisher domains: {', '.join(sorted(selected_hosts)}.",
+        f"{len(selected_hosts)} publisher domains: {', '.join(sorted(selected_hosts))}.",
         flush=True,
     )
     if len(selected_news) < 2:
