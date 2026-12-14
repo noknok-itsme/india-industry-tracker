@@ -190,7 +190,7 @@ def load_research_feed_items(feeds, cutoff):
                     link = entry.findtext("link") or ""
                     date_value = entry.findtext("pubDate") or entry.findtext("date")
                     summary = entry.findtext("description") or ""
-                title = re.sub(r"\\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", title))).strip()
+                title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", title))).strip()
                 link = html.unescape(str(link).strip())
                 date = parse_date(date_value)
                 if not title or not safe_public_url(link) or not date or date < cutoff:
@@ -198,7 +198,7 @@ def load_research_feed_items(feeds, cutoff):
                 host = (urllib.parse.urlsplit(link).hostname or "").lower()
                 if host in {"news.google.com", "www.news.google.com"}:
                     continue
-                summary = re.sub(r"\\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", str(summary)))).strip()[:700]
+                summary = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", str(summary)))).strip()[:700]
                 digest = hashlib.sha256(link.encode("utf-8")).hexdigest()[:10]
                 collected.append({
                     "id": "rf" + digest, "kind": "research_feed", "title": title[:240],
