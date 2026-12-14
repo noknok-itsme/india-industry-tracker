@@ -12,7 +12,9 @@ import hashlib
 import json
 import os
 import re
+import socket
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -22,7 +24,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 API_ROOT = "https://generativelanguage.googleapis.com/v1beta"
-MAX_ARTICLE_URLS = 20  # Gemini URL Context limit per request.
+MAX_ARTICLE_URLS = 10  # Keep URL Context requests focused and reduce timeout risk.
+GEMINI_TIMEOUT_SECONDS = 300
+GEMINI_MAX_ATTEMPTS = 3
 MAX_NEW_SUGGESTIONS = 6
 RECENT_DAYS = 14
 VALID_CATEGORIES = {
@@ -186,14 +190,40 @@ def call_gemini(prompt, api_key):
         },
         method="POST",
     )
-    try:
-        with urllib.request.urlopen(request, timeout=180) as response:
-            result = json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace")[:2000]
-        raise RuntimeError(f"Gemini API returned HTTP {exc.code}: {detail}") from exc
-    except urllib.error.URLError as exc:
-        raise RuntimeError(f"Could not reach Gemini API: {exc}") from exc
+    result = None
+    for attempt in range(1, GEMINI_MAX_ATTEMPTS + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=GEMINI_TIMEOUT_SECONDS) as response:
+                result = json.loads(response.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode("utf-8", errors="replace")[:2000]
+            retryable = exc.code in {408, 429, 500, 502, 503, 504}
+            if not retryable or attempt == GEMINI_MAX_ATTEMPTS:
+                raise RuntimeError(f"Gemini API returned HTTP {exc.code}: {detail}") from exc
+            retry_after = exc.headers.get("Retry-After", "")
+            try:
+                delay = min(max(int(retry_after), 1), 90) if retry_after else 15 * (2 ** (attempt - 1))
+            except ValueError:
+                delay = 15 * (2 ** (attempt - 1))
+            print(
+                f"Gemini returned HTTP {exc.code}; retrying in {delay}s "
+                f"(attempt {attempt}/{GEMINI_MAX_ATTEMPTS}).",
+                flush=True,
+            )
+            time.sleep(delay)
+        except (urllib.error.URLError, socket.timeout, TimeoutError) as exc:
+            if attempt == GEMINI_MAX_ATTEMPTS:
+                raise RuntimeError(
+                    f"Gemini request failed after {GEMINI_MAX_ATTEMPTS} attempts: {exc}"
+                ) from exc
+            delay = 15 * (2 ** (attempt - 1))
+            print(
+                f"Gemini connection timed out or failed; retrying in {delay}s "
+                f"(attempt {attempt}/{GEMINI_MAX_ATTEMPTS}).",
+                flush=True,
+            )
+            time.sleep(delay)
 
     candidates = result.get("candidates", [])
     if not candidates:
