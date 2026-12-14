@@ -53,6 +53,3 @@ jobs:
             - The workflow does not modify data/curated.json or data/news.json.
 
             Merging this pull request publishes the suggestions in the AI Research section of the website.
-          labels: |
-            ai-research
-            needs-human-review
