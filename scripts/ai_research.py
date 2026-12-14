@@ -281,9 +281,17 @@ def call_gemini(prompt, api_key):
     context_metadata = candidate.get("urlContextMetadata") or candidate.get("url_context_metadata") or {}
     metadata = context_metadata.get("urlMetadata") or context_metadata.get("url_metadata") or []
     successful_urls = set()
+    if not isinstance(metadata, list):
+        metadata = []
+    print(f"Gemini URL Context returned metadata for {len(metadata)} URLs.", flush=True)
     for entry in metadata:
-        status = str(entry.get("urlRetrievalStatus") or entry.get("url_retrieval_status") or "").upper()
+        status = str(entry.get("urlRetrievalStatus") or entry.get("url_retrieval_status") or "STATUS_MISSING").upper()
         retrieved_url = entry.get("retrievedUrl") or entry.get("retrieved_url") or ""
+        retrieved_host = (urllib.parse.urlsplit(retrieved_url).hostname or "") if retrieved_url else ""
+        print(
+            f"URL Context status={status}; host={retrieved_host or 'unreported'}",
+            flush=True,
+        )
         if "SUCCESS" in status and safe_public_url(retrieved_url):
             key = normalized_url(retrieved_url)
             if key:
@@ -330,6 +338,9 @@ def main():
     # evidence of a successfully retrieved article.
     selected_news = []
     seen_urls = set()
+    selected_hosts = set()
+    host_counts = {}
+    max_per_host = 2
     resolution_counts = {}
     for item in recent_news:
         resolved_url, resolution_status = resolve_google_news_url(item["url"])
@@ -347,7 +358,12 @@ def main():
         key = normalized_url(resolved_url)
         if not key or key in seen_urls:
             continue
+        host = (urllib.parse.urlsplit(resolved_url).hostname or "").lower().rstrip(".")
+        if host_counts.get(host, 0) >= max_per_host:
+            continue
         seen_urls.add(key)
+        host_counts[host] = host_counts.get(host, 0) + 1
+        selected_hosts.add(host)
         selected_news.append(item)
         if len(selected_news) >= MAX_ARTICLE_URLS:
             break
@@ -359,7 +375,8 @@ def main():
     )
     print(
         f"Prepared {len(selected_news)} unique direct public article URLs "
-        f"from {len(recent_news)} recent news entries.",
+        f"from {len(recent_news)} recent news entries across "
+        f"{len(selected_hosts)} publisher domains: {', '.join(sorted(selected_hosts))}.",
         flush=True,
     )
     if len(selected_news) < 2:
