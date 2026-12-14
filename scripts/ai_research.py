@@ -204,11 +204,14 @@ def call_gemini(prompt, api_key):
     if not response_text.strip():
         raise RuntimeError("Gemini returned an empty response.")
 
-    metadata = candidate.get("url_context_metadata", {}).get("url_metadata", [])
+    # Gemini REST responses use lowerCamelCase for response metadata even
+    # though request fields use snake_case. Accept both forms defensively.
+    context_metadata = candidate.get("urlContextMetadata") or candidate.get("url_context_metadata") or {}
+    metadata = context_metadata.get("urlMetadata") or context_metadata.get("url_metadata") or []
     successful_urls = set()
     for entry in metadata:
-        status = str(entry.get("url_retrieval_status", "")).upper()
-        retrieved_url = entry.get("retrieved_url", "")
+        status = str(entry.get("urlRetrievalStatus") or entry.get("url_retrieval_status") or "").upper()
+        retrieved_url = entry.get("retrievedUrl") or entry.get("retrieved_url") or ""
         if "SUCCESS" in status and safe_public_url(retrieved_url):
             key = normalized_url(retrieved_url)
             if key:
