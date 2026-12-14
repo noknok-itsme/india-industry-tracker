@@ -26,6 +26,14 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Restore suggestions from the existing review branch
+        run: |
+          if git fetch origin ai-research/weekly-suggestions; then
+            git show FETCH_HEAD:data/ai_suggestions.json > data/ai_suggestions.json
+            echo "Restored pending and previously reviewed AI suggestions."
+          else
+            echo "No previous AI research branch; starting a fresh suggestions file."
+          fi
       - name: Generate evidence-linked suggestions
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
