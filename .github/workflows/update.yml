@@ -1,7 +1,7 @@
 name: Update tracker data
 on:
   schedule:
-    - cron: "17 */3 * * *"   # every 3 hours (UTC), minute 17 avoids the busy top of the hour
+    - cron: "*/5 * * * *"   # every 3 hours (UTC), minute 17 avoids the busy top of the hour
   workflow_dispatch: {}      # lets you run it by hand from the Actions tab
 permissions:
   contents: write
