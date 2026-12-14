@@ -19,6 +19,8 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -46,7 +48,17 @@ def read_json(path, default):
 def parse_date(value):
     if not value:
         return None
-    value = str(value)
+    value = str(value).strip()
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return (parsed if parsed.tzinfo else parsed.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)
+    except ValueError:
+        pass
+    try:
+        parsed = parsedate_to_datetime(value)
+        return (parsed if parsed.tzinfo else parsed.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)
+    except (TypeError, ValueError, OverflowError):
+        pass
     for fmt in ("%Y-%m-%d", "%Y-%m", "%Y"):
         try:
             return datetime.strptime(value, fmt).replace(tzinfo=timezone.utc)
@@ -96,13 +108,14 @@ def safe_public_url(value):
 
 
 def normalized_url(value):
+    """Stable article identity: ignore scheme and tracking query/fragment variants."""
     try:
         parsed = urllib.parse.urlsplit(str(value))
         host = (parsed.hostname or "").lower().rstrip(".")
         port = parsed.port
         netloc = host if port is None else f"{host}:{port}"
-        path = parsed.path.rstrip("/") or "/"
-        return (parsed.scheme.lower(), netloc, path, parsed.query)
+        path = urllib.parse.unquote(parsed.path).rstrip("/") or "/"
+        return (netloc, path)
     except (TypeError, ValueError):
         return None
 
@@ -148,6 +161,59 @@ def resolve_google_news_url(value):
         return "", f"resolution_error:{type(exc).__name__}"
 
 
+def load_research_feed_items(feeds, cutoff):
+    """Fetch direct publisher/official RSS feeds for AI research only; never touches news.json."""
+    collected = []
+    for feed in feeds:
+        name = str(feed.get("name", "Research feed"))
+        try:
+            request = urllib.request.Request(
+                feed["url"],
+                headers={"User-Agent": "Mozilla/5.0 (compatible; IndiaIndustryTrackerResearch/1.0)",
+                         "Accept": "application/rss+xml,application/atom+xml,application/xml,text/xml"},
+            )
+            with urllib.request.urlopen(request, timeout=25) as response:
+                root = ET.fromstring(response.read())
+            entries = list(root.iter("item"))
+            atom_ns = "{http://www.w3.org/2005/Atom}"
+            entries += list(root.iter(atom_ns + "entry"))
+            added = 0
+            for entry in entries:
+                if entry.tag.endswith("entry"):
+                    title = entry.findtext(atom_ns + "title") or ""
+                    link_node = entry.find(atom_ns + "link")
+                    link = link_node.get("href", "") if link_node is not None else ""
+                    date_value = entry.findtext(atom_ns + "published") or entry.findtext(atom_ns + "updated")
+                    summary = entry.findtext(atom_ns + "summary") or entry.findtext(atom_ns + "content") or ""
+                else:
+                    title = entry.findtext("title") or ""
+                    link = entry.findtext("link") or ""
+                    date_value = entry.findtext("pubDate") or entry.findtext("date")
+                    summary = entry.findtext("description") or ""
+                title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", title))).strip()
+                link = html.unescape(str(link).strip())
+                date = parse_date(date_value)
+                if not title or not safe_public_url(link) or not date or date < cutoff:
+                    continue
+                host = (urllib.parse.urlsplit(link).hostname or "").lower()
+                if host in {"news.google.com", "www.news.google.com"}:
+                    continue
+                summary = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", str(summary)))).strip()[:700]
+                digest = hashlib.sha256(link.encode("utf-8")).hexdigest()[:10]
+                collected.append({
+                    "id": "rf" + digest, "kind": "research_feed", "title": title[:240],
+                    "category": str(feed.get("category", "Technology")),
+                    "sector": str(feed.get("sector", "General")),
+                    "date": date.strftime("%Y-%m-%d"), "source": name[:100],
+                    "summary": summary, "url": link,
+                })
+                added += 1
+            print(f"Research feed {name}: collected {added} recent direct article URLs.", flush=True)
+        except Exception as exc:
+            print(f"Research feed {name} unavailable: {type(exc).__name__}: {exc}", flush=True)
+    return collected
+
+
 def make_prompt(evidence, article_urls, curated_context, existing_titles, today):
     payload = {
         "research_date_utc": today,
@@ -166,8 +232,8 @@ def make_prompt(evidence, article_urls, curated_context, existing_titles, today)
         "STRICT EVIDENCE RULES:\n"
         "1. Do not claim to have read a URL unless URL Context successfully retrieved it. "
         "Use only source IDs whose URLs were successfully retrieved by the tool.\n"
-        "2. Every suggestion must cite at least two distinct successfully retrieved recent-news "
-        "source IDs. Cite only IDs present in recent_news_metadata.\n"
+        "2. Every suggestion must cite at least two distinct successfully retrieved articles "
+        "from at least two different publisher domains. Cite only IDs present in recent_news_metadata.\n"
         "3. Separate reported facts from inference. Label opportunity claims as hypotheses, "
         "not established market facts. Explain what needs validation.\n"
         "4. Never invent facts, numbers, company names, policy status, dates, import shares, "
@@ -331,11 +397,14 @@ def main():
         url = str(item.get("u", ""))
         if date and date >= cutoff and item.get("t") and safe_public_url(url):
             recent_news.append(compact_item(item, "recent_news"))
+    research_feeds = read_json(ROOT / "research_feeds.json", [])
+    if not isinstance(research_feeds, list):
+        raise RuntimeError("research_feeds.json must contain a JSON array.")
+    recent_news.extend(load_research_feed_items(research_feeds, cutoff))
     recent_news.sort(key=lambda item: item["date"], reverse=True)
 
-    # Resolve Google News RSS wrappers before sending links to Gemini. Keep
-    # only direct public publisher URLs; never treat an unresolved wrapper as
-    # evidence of a successfully retrieved article.
+    # Google News wrappers are skipped. Research-only direct feeds supply
+    # publisher and official URLs without modifying the existing news collector.
     selected_news = []
     seen_urls = set()
     selected_hosts = set()
@@ -343,7 +412,11 @@ def main():
     max_per_host = 2
     resolution_counts = {}
     for item in recent_news:
-        resolved_url, resolution_status = resolve_google_news_url(item["url"])
+        source_host = (urllib.parse.urlsplit(item["url"]).hostname or "").lower().rstrip(".")
+        if source_host in {"news.google.com", "www.news.google.com"}:
+            resolution_counts["google_news_wrapper_skipped"] = resolution_counts.get("google_news_wrapper_skipped", 0) + 1
+            continue
+        resolved_url, resolution_status = item["url"], "direct"
         resolution_counts[resolution_status] = resolution_counts.get(resolution_status, 0) + 1
         if not resolved_url:
             print(
@@ -403,6 +476,8 @@ def main():
         item for item in selected_news
         if normalized_url(item["url"]) in successful_urls
     ]
+    matched_identities = {normalized_url(item["url"]) for item in selected_news}
+    print(f"Successful URL Context identities not matched to submitted articles: {len(successful_urls - matched_identities)}.", flush=True)
     print(
         f"Gemini URL Context successfully retrieved {len(retrieved_news)} "
         f"of {len(selected_news)} submitted article URLs."
@@ -440,14 +515,19 @@ def main():
             continue
         source_items = []
         seen_source_urls = set()
+        seen_source_hosts = set()
         for source_id in source_ids:
             item = evidence_by_id.get(str(source_id))
             if not item or item["url"] in seen_source_urls:
                 continue
+            source_host = (urllib.parse.urlsplit(item["url"]).hostname or "").lower().rstrip(".")
+            if not source_host or source_host in seen_source_hosts:
+                continue
             seen_source_urls.add(item["url"])
+            seen_source_hosts.add(source_host)
             source_items.append(item)
         if len(source_items) < 2:
-            print(f"Skipping '{title}': fewer than two successfully retrieved full articles were cited.")
+            print(f"Skipping '{title}': fewer than two successfully retrieved articles from distinct publisher domains were cited.")
             continue
 
         category = clean_text(candidate.get("category"), 40)

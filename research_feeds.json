@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Press Information Bureau (Government of India)",
+  "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+  "category": "Government",
+  "sector": "General"
+ },
+ {
+  "name": "ET Auto - Industry",
+  "url": "https://auto.economictimes.indiatimes.com/rss/industry",
+  "category": "Investments",
+  "sector": "Automotive"
+ },
+ {
+  "name": "ET Auto - Auto Components",
+  "url": "https://auto.economictimes.indiatimes.com/rss/auto-components",
+  "category": "Technology",
+  "sector": "Auto Components"
+ },
+ {
+  "name": "The Hindu - Industry",
+  "url": "https://www.thehindu.com/business/Industry/feeder/default.rss",
+  "category": "Technology",
+  "sector": "Manufacturing"
+ }
+]
