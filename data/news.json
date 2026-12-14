@@ -1190,6 +1190,34 @@
   "auto": true
  },
  {
+  "id": "nc9bdf00bfc",
+  "c": "Government",
+  "s": "EV",
+  "t": "Transport dept seeks public feedback on future EV policy - The Hans India",
+  "m": "Via The Hans India",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-14",
+  "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1g2YzRLcVcwMjZWd3RTUUhuWDJic2hWc2hmcE5VZC1KV3dTTjVVNERBOFROdmVXXzA1RlZHSFZxNWt3UXNPXzBsVjdJUFNNSDB3YWJBb1d6Z3M4VHRVSXJfWnJYZXhuMFZlc19kRDJaajIySTJHdUdUVXd0SnFhTVNkOE5FZzViaVZMTDkyNHpyRDJYdkVZYkFsMmFfS0tjeXlkdXpNUDB1Z1BWSVd6MWVDcWQ0QdIBuwFBVV95cUxNZHVzWEJyamhXb2NsdlNWM1dRdlJPZ3dnTG9ESHFZa3B3Nm04RjBITEszX0JZUDVBbUx0OXhhdEFHV1Vnb2NmM1VKQVVlWDV1Q21iaWJqekpLRnpubW9UVENObjltZW5YTGE3SEtGRHdHcGJENGNZNmhjdzBhdzhzQnZBbV9nZ01kdjM3bWhYNGp4a3c4SUh3Ym9WYnVYWnlSWjVVaWFYeDVqTzlXcXoxdEdJSFBMUU5LMkU4?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "nd994cd64dc",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Precision Manufacturing Ecosystem Emerging as Key Enabler for India’s Semiconductor Industry - Press Information Bureau",
+  "m": "Via Press Information Bureau",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-14",
+  "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSSjVJSkprdVFSLW9pOURSM3JRVFJaTnp2WkE2V3VVUnJtVnZhV29rYy1EVzFVYW5wZnBuOXQwelkwdTdDdUtMVHFSbm0tSnN5NUdOT2h1d2tlSnJOakM5ZmxqX3JyMDBLcVp4ZjdSN2wzMTJrLXhhZHRXV3Y?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
   "id": "n03639882f5",
   "c": "Investments",
   "s": "Semiconductors",
@@ -3497,6 +3525,20 @@
   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN3pMOHBEYnc2MjRIeDFnSUJiQkRpLVhGRVBKakxhS2t2M1RyRWNSNjBETjFjYmFLM3FsM2lPRC1oc0QtdkV3TFVEVzdzbi0wd2ZUX013V3VlU0ZmU0VoaUxxTEtyNF9PNXdPWmNwTzFYQ0FkV3Z4RkpEOVpLZVhUSnY3Y0RrLUtYMEZNR1pSWFBGVTVGeVR2cXN1S1RjUTgzdm9RNUhLWU9IaTBLdFZIZnQtaWYyaU9ldzU5ZjdIRQ?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "n8f4c4b57d8",
+  "c": "Government",
+  "s": "EV",
+  "t": "Maharashtra's EV power demand seen at 20,199 MU by FY36, opening new opportunities for MSEDCL: Crisil - ANI News",
+  "m": "Via ANI News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-11",
+  "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUFVqMHBsVW5QWjBfT1BfX0d0RldmUjVpVW0xUWtMRFNRWkZfbHBfdVI2WENITGdaQXJGZFFFTkI0LVVLX0J5cnN5dm5NVGZIaHcyemhkanVxMVpGOTJRWElvNVFvcXFnckR3YlVwV0xyeVRBTXJWZ3R2NERkZlJMNTlnamZkaXk2YzdoSUxKLUlvTVFZLTdReUpWSk8tbXhpVUZjV3dsZmppSk1xQ0RCMWdqS0tFaVprR2NWRFA2OW5xT2FTVU1UdjZuTk4wT3oxMnRJZ1ZSYWRidlVFdnI4UEsyUQ?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
   "auto": true
  },
  {
@@ -7485,6 +7527,20 @@
   "st": "News",
   "d": "2026-12-08",
   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOXBMMHFCa0F3eUtHTjM4NkJwZnpLTElYODhGWEtvcDNwbXpwNFhZVFljcEwtSVFTN1lUb3BHaXhrdVBIQkRWY1UzTWZOeEdkZTBxLUVyYndQLUVkRmgxWldTOVR2MmZlZzZYODluemN0UmY1MlBFNU1uZ3VzZkRjRnBGOVBHUEVkNHJMTkdYWmdqRkFMcENYemJRM1pvbF9Va2lzZDA5dU9Ua0xjNnplQUhRX3J1WmxhNUJjT3JCckVOR1lUdTZsYms3Z21mY1FmUnVuR2xUcmpsZw?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "nad4335f9b6",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "L&T, Torrent Power form JV for green hydrogen project; Torrent to invest ₹129.72 crore - Fortune India",
+  "m": "Via Fortune India",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-08",
+  "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm10QUpLWnJVcXZ0TzJnQ2hOVU9YcGNJUGdVd1NuLURwckNrN1FodEhGXzZYSS1JUHNmRXdLWG1FZ2lBWVZKcjVmRmw2eWVpWUtoNzdvaGJlbXA0NVB6TjFua1RjR3VIQTFuTmc3RkNNN043dUNWYlgtei04UzRDMnNsQ3FrUWRVNlNCcC1Hem9SSmpxWTlUWUR6TzNXU1o0T2lUc19taWhhc3FsQklua2c0TXA1NHBzcXlHeWRpektuYVpiWnZUYUFVRdIB2AFBVV95cUxPbnZGTDBNcHl0NGZ5bkZpRFZ3Q2dJTmxiUm1UQjZja0VTYzV6cDc2UjhDRUkwbFllSDdYTGR4eUlnWmZZU2owMWU3Tm1ERTJoRTZHeUExSXo1VkdSRDFmMk5aS0pWaXhXeHp2RDVJQmlMb2U1OWZWYmY2ZW9oSlNROXpjcmtsaTE2TElsTFJ1eTgwWlZTSHlMQkMxcVJrZ3drb2VHdUQ2Vmw4blJ2OVlabTc1TmtZUnVLNkFDSVJiaFJ1NkQzV0psNzV6S2JjYzdPeVRpNUEwV1k?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
   "auto": true
