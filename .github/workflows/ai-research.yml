@@ -1,0 +1,63 @@
+name: Weekly AI industry research
+
+on:
+  schedule:
+    - cron: "23 2 * * 0" # Sunday 07:53 IST
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: weekly-ai-research
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore suggestions from the existing review branch
+        run: |
+          if git fetch origin ai-research/weekly-suggestions; then
+            git show FETCH_HEAD:data/ai_suggestions.json > data/ai_suggestions.json
+            echo "Restored pending and previously reviewed AI suggestions."
+          else
+            echo "No previous AI research branch; starting a fresh suggestions file."
+          fi
+      - name: Generate evidence-linked suggestions
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.8-flash
+        run: python scripts/ai_research.py
+
+      - name: Open or update research review pull request
+        if: success()
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: ai-research/weekly-suggestions
+          delete-branch: false
+          add-paths: data/ai_suggestions.json
+          commit-message: "Add weekly AI industry research suggestions"
+          title: "Weekly AI industry research suggestions"
+          body: |
+            ## AI-generated research suggestions
+
+            This pull request contains proposed research leads generated from recent tracker news and existing curated context.
+
+            - These are suggestions, not verified facts or investment recommendations.
+            - Review the linked source evidence and validation checklist for every item.
+            - Merge only after human review.
+            - The workflow does not modify data/curated.json or data/news.json.
+
+            Merging this pull request publishes the suggestions in the AI Research section of the website.

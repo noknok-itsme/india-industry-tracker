@@ -26,7 +26,7 @@ input[type=search]{flex:1;min-width:180px;cursor:text}.on{background:var(--acc)!
 <h1>India Industry <span>Tracker</span></h1>
 <p class="sub" id="upd">Loading…</p>
 <div class="bar"><input type="search" id="q" placeholder="Search…">
-<select id="src"><option value="all">Curated + auto news</option><option value="cur">Curated only</option><option value="auto">Auto news only</option></select>
+<select id="src"><option value="all">Curated + auto news + AI</option><option value="cur">Curated only</option><option value="auto">Auto news only</option><option value="ai">AI suggestions only</option></select>
 <select id="sort"><option value="new">Newest</option><option value="amt">Largest amount</option></select>
 <button id="so">★ My ideas</button><button id="vw">Timeline</button></div>
 <div class="tabs" id="tabs"></div><div class="chips" id="chips"></div><div class="stats" id="stats"></div>
@@ -43,14 +43,15 @@ try{S.stars=JSON.parse(localStorage.getItem("indtrack.stars")||"{}")}catch(e){}
 var base="";(function(){var h=location.hostname,p=location.pathname.split("/")[1];if(/\.github\.io$/.test(h)&&p)base="https://raw.githubusercontent.com/"+h.split(".")[0]+"/"+p+"/main/"})();
 function local(f){return fetch(f,{cache:"no-store"}).then(function(r){return r.json()}).catch(function(){return[]})}
 function get(f){if(!base)return local(f);return fetch(base+f,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return local(f)})}
-Promise.all([get("data/curated.json"),get("data/news.json")]).then(function(r){
- S.data=r[0].concat(r[1]);
- $("upd").textContent=r[0].length+" curated entries · "+r[1].length+" auto-collected news items"+(r[1].length?" (latest "+r[1][0].d+")":"");
- render()});
+Promise.all([get("data/curated.json"),get("data/news.json"),get("data/ai_suggestions.json")]).then(function(r){
+ var curated=r[0],news=r[1],ai=r[2];
+ S.data=curated.concat(news,ai);
+ $("upd").textContent=curated.length+" curated entries · "+news.length+" auto-collected news items · "+ai.length+" AI suggestions";
+ render()}).catch(function(){ $("upd").textContent="Could not load tracker data."; });
 function view(){var q=S.q.toLowerCase();
  var l=S.data.filter(function(e){
   if(S.cat!="All"&&e.c!=S.cat)return false;if(S.sec!="All"&&e.s!=S.sec)return false;
-  if(S.src=="cur"&&e.auto)return false;if(S.src=="auto"&&!e.auto)return false;
+  if(S.src=="cur"&&(e.auto||e.ai))return false;if(S.src=="auto"&&(!e.auto||e.ai))return false;if(S.src=="ai"&&!e.ai)return false;
   if(S.star&&!S.stars[e.id])return false;
   return !q||(e.t+" "+e.s+" "+e.m+" "+(e.g||"")).toLowerCase().indexOf(q)>=0});
  return l.sort(function(a,b){return S.sort=="amt"?(b.amt||0)-(a.amt||0):(b.d||"").localeCompare(a.d||"")})}
@@ -66,8 +67,8 @@ function render(){
    h+='<div class="ti" style="--k:hsl('+(CATS.indexOf(e.c)*47+15)+',65%,48%)"><div class="td">'+esc(e.d)+" · "+esc(e.c)+" · "+esc(e.s)+"</div><b>"+esc(e.t)+"</b> "+(e.amt?'<span class="amt">'+money(e.amt)+"</span>":"")+"</div>"});
   $("tl").innerHTML=h||'<div class="empty">Nothing matches.</div>';return}
  $("grid").innerHTML=l.length?l.slice(0,200).map(function(e){var u=/^https?:\/\//.test(e.u||"")?e.u:"";
-  return'<div class="card"><div class="meta"><span class="tag">'+esc(e.c)+'</span><span class="tag">'+esc(e.s)+"</span>"+(e.auto?'<span class="tag new">auto</span>':(e.ver?'<span class="tag new">✓ verified '+esc(e.ver)+"</span>":'<span class="tag">unverified</span>')+"<span>"+esc(e.st)+"</span>")+"<span>"+esc(e.d)+"</span></div><h3>"+esc(e.t)+(e.amt?' <span class="amt">'+money(e.amt)+"</span>":"")+"</h3><div>"+esc(e.m)+"</div>"+
-  (e.g?'<div class="gap"><b>Gap / idea:</b> '+esc(e.g)+"</div>":"")+'<div class="row"><button data-star="'+e.id+'">'+(S.stars[e.id]?"★":"☆")+"</button>"+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(e.src||"Source")+"</a>":"")+"</div></div>"}).join(""):'<div class="empty">Nothing matches.</div>'}
+  return'<div class="card"><div class="meta"><span class="tag">'+esc(e.c)+'</span><span class="tag">'+esc(e.s)+"</span>"+(e.ai?'<span class="tag new">AI suggestion · pending review</span>':(e.auto?'<span class="tag new">auto</span>':(e.ver?'<span class="tag new">✓ verified '+esc(e.ver)+"</span>":'<span class="tag">unverified</span>')+"<span>"+esc(e.st)+"</span>"))+"<span>"+esc(e.d)+"</span></div><h3>"+esc(e.t)+(e.amt?' <span class="amt">'+money(e.amt)+"</span>":"")+"</h3><div>"+esc(e.m)+"</div>"+
+  (e.g?'<div class="gap"><b>'+(e.ai?"AI research lead (review before relying): ":"Gap / idea: ")+'</b> '+esc(e.g)+"</div>":"")+(e.ai&&Array.isArray(e.sources)?'<div class="meta"><b>Evidence:</b> '+e.sources.map(function(s){return '<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.source||s.title||"Source")+"</a>"}).join(" · ")+"</div>":"")+'<div class="row"><button data-star="'+e.id+'">'+(S.stars[e.id]?"★":"☆")+"</button>"+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(e.src||"Source")+"</a>":"")+"</div></div>"}).join(""):'<div class="empty">Nothing matches.</div>'}
 document.addEventListener("click",function(ev){var d=ev.target.dataset||{};
  if(d.c){S.cat=d.c;S.sec="All"}else if(d.s)S.sec=d.s;
  else if(d.star){if(S.stars[d.star])delete S.stars[d.star];else S.stars[d.star]=1;try{localStorage.setItem("indtrack.stars",JSON.stringify(S.stars))}catch(e){}}
