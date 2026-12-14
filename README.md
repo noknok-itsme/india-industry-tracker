@@ -25,11 +25,14 @@ Append to `feeds.json`, e.g. a Google News query:
 
 The optional AI research pipeline is isolated from the original collector:
 
-- `scripts/ai_research.py` reads recent `data/news.json` items and `data/curated.json` context.
+- `scripts/ai_research.py` reads recent `data/news.json` items and existing `data/curated.json` context.
+- It submits at most 20 unique, public article URLs per Gemini request and enables Gemini URL Context so the model can retrieve the supplied webpages and PDFs.
+- The script checks Gemini's URL retrieval metadata and only accepts sources explicitly reported as successfully retrieved. If fewer than two articles are retrieved, it skips publishing suggestions.
+- Some websites block automated retrieval, require login, or use paywalls. Those articles are not bypassed and cannot be treated as read.
 - It writes only `data/ai_suggestions.json`; it never edits the manually curated or automatically collected news files.
 - `.github/workflows/ai-research.yml` runs weekly (Sunday 07:53 IST) and can also be started manually from Actions.
 - Suggestions include evidence links, a confidence label and a validation checklist. They are proposals, not verified facts.
-- The workflow opens/updates a pull request for human review. Merge the PR only after checking the sources and claims. Merging publishes the AI suggestions in the separate AI section of the website.
+- The workflow opens/updates a pull request for human review. Merge the PR only after checking the sources and claims. The workflow does not merge suggestions automatically.
 
 ### Enable the AI workflow
 
