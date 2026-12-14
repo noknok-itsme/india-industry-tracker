@@ -37,7 +37,7 @@ jobs:
       - name: Generate evidence-linked suggestions
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.8-flash
+          GEMINI_MODEL: gemini-3.6-flash
         run: python scripts/ai_research.py
 
       - name: Open or update research review pull request
