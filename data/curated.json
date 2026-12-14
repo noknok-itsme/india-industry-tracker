@@ -43,12 +43,13 @@
   "c": "Government",
   "s": "Green Hydrogen",
   "t": "National Green Hydrogen Mission",
-  "m": "Targets 5 million tonnes of green hydrogen a year by 2030, with incentives for electrolyser manufacturing.",
+  "m": "Approved Jan 2023 with ₹19,744 crore through FY2029-30 (₹17,490 crore of it for SIGHT incentives); target 5 million tonnes a year by 2030. Awarded so far: 3,000 MW a year of electrolyser manufacturing capacity to 15 companies and 756,100 tonnes a year of hydrogen production. Only about ₹292 crore (under 1.5%) had been spent by August 2026. Green ammonia supply deals cover 670,000 tonnes a year for 11 fertiliser units, plus 30,000 tonnes a year of hydrogen for refineries.",
   "amt": 19744,
-  "st": "Active",
+  "st": "Active (slow)",
   "d": "2023-01",
-  "u": "",
-  "g": "Electrolyser components, storage and transport of hydrogen, and ammonia export logistics."
+  "u": "https://www.business-standard.com/industry/news/govt-spends-292-crore-under-national-green-hydrogen-mission-so-far-mnre-126081201853_1.html",
+  "g": "DRAFT: Awarded capacity is far ahead of what is built, and demand is the bottleneck. Business Today (Oct 2026) reports L&T put its electrolyser expansion on hold and the SIGHT incentive largely unclaimed. Look at demand-side deals, storage and transport before betting on manufacturing.",
+  "ver": "2026-12"
  },
  {
   "id": "c4",
@@ -68,24 +69,26 @@
   "c": "Government",
   "s": "Critical Minerals",
   "t": "National Critical Mineral Mission",
-  "m": "Exploration, processing and recycling push for lithium, rare earths and other critical minerals.",
+  "m": "Approved 29 Jan 2025 for FY2024-25 to 2030-31: ₹16,300 crore of government spending plus ₹18,000 crore expected from public sector companies. Linked schemes since: ₹1,500 crore recycling incentive (Sept 2025, targets 270 kt a year of recycling capacity), ₹7,280 crore rare-earth magnet scheme (Nov 2025) and a ₹2,814 crore processing capex scheme (Nov 2026).",
   "amt": 16300,
-  "st": "Approved",
+  "st": "Active",
   "d": "2025-01",
-  "u": "",
-  "g": "Midstream refining and recycling is where India is weakest."
+  "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc202596629501.pdf",
+  "g": "DRAFT: The mission is being built out piece by piece. Recycling (e-waste, battery scrap) and refining are where private players can apply; read each linked scheme’s eligibility rules.",
+  "ver": "2026-12"
  },
  {
   "id": "c6",
   "c": "Government",
   "s": "Deep Tech",
   "t": "Research, Development and Innovation scheme",
-  "m": "Long-term low-cost financing for private R&D in strategic sectors.",
+  "m": "₹1 lakh crore over six years, approved by the Cabinet on 1 July 2025 and launched by the PM on 3 Nov 2025. Money flows through second-level fund managers as long-tenor, low-interest financing, mostly unsecured. First cohort of 19 managers (14 funds and 5 research organisations) approved on 8 Oct 2026 with ₹7,131 crore committed; TDB and BIRAC were nominated earlier. Targets technology at readiness level 4 and above.",
   "amt": 100000,
-  "st": "Approved",
+  "st": "Active",
   "d": "2025-07",
-  "u": "",
-  "g": "Check how funds are routed: startups that look like fund-managers' target sectors may get easier access."
+  "u": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2322295",
+  "g": "DRAFT: Companies and startups apply through the fund managers, not to the main fund. Find each manager’s sector focus. The readiness-level-4 rule favours teams that already have a working prototype.",
+  "ver": "2026-12"
  },
  {
   "id": "c7",
@@ -117,12 +120,13 @@
   "c": "Startups",
   "s": "Deep Tech",
   "t": "New Fund of Funds for startups",
-  "m": "Budget 2025 announced a new fund of funds to back startups.",
+  "m": "Cabinet approved Startup India Fund of Funds 2.0 on 14 Feb 2026 with a ₹10,000 crore corpus, implemented by SIDBI. The first fund committed its full ₹10,000 crore to 145 venture funds, which invested over ₹25,500 crore in 1,370+ startups. The new one has four segments, including deep tech and tech-driven manufacturing startups.",
   "amt": 10000,
-  "st": "Announced",
-  "d": "2025-02",
-  "u": "",
-  "g": "Deep-tech and hardware startups can use this; track which AIFs are drawing from it."
+  "st": "Approved",
+  "d": "2026-02",
+  "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2227994",
+  "g": "DRAFT: Government money goes into venture funds, not directly to startups. Watch which funds receive FoF 2.0 commitments and what they focus on.",
+  "ver": "2026-12"
  },
  {
   "id": "c10",
@@ -346,6 +350,32 @@
   "d": "2026-07",
   "u": "https://www.business-standard.com/industry/news/cabinet-clears-india-semiconductor-mission-2-mobile-manufacturing-126071500754_1.html",
   "g": "DRAFT: Phone assembly is already large. Component and materials suppliers feeding it are the thinner layer.",
+  "ver": "2026-12"
+ },
+ {
+  "id": "c28",
+  "c": "Government",
+  "s": "Critical Minerals",
+  "t": "Capex support scheme for lithium and nickel processing, ₹2,814 crore",
+  "m": "Approved by the Cabinet on 4 Nov 2026 for FY2026-27 to 2030-31. Gives a 30% capital subsidy for four plants: two lithium (at least 30 kt each) and two nickel. Beneficiaries are chosen in two stages, with the final pick by lowest subsidy asked.",
+  "amt": 2814,
+  "st": "Approved",
+  "d": "2026-11",
+  "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332476",
+  "g": "DRAFT: Only four plants will be funded and the lowest bid wins, so large players will dominate. Opportunities may lie around them: equipment, reagents and feedstock supply.",
+  "ver": "2026-12"
+ },
+ {
+  "id": "c29",
+  "c": "Government",
+  "s": "Critical Minerals",
+  "t": "Rare-earth permanent magnet scheme, ₹7,280 crore",
+  "m": "Incentive scheme approved in Nov 2025 for domestic sintered rare-earth magnet manufacturing, aimed at about 6,000 tonnes a year of capacity (per a policy brief). China produces around 90% of refined output and magnets. Rare-earth corridors were announced for Tamil Nadu, Kerala, Odisha and Andhra Pradesh.",
+  "amt": 7280,
+  "st": "Approved",
+  "d": "2025-11",
+  "u": "https://www.kotakneo.com/investing-guide/articles/budget-2026-india-rare-earth-strategy",
+  "g": "DRAFT: Magnets need rare-earth oxides, and India’s oxide capacity is only 400-500 tonnes (same policy brief). The upstream oxide and metal step looks like the gap. Two secondary sources only; check the Cabinet notice.",
   "ver": "2026-12"
  }
 ]
