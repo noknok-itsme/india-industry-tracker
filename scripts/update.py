@@ -38,8 +38,14 @@ def fetch(url):
 
 def items(root):
     for it in root.iter("item"):
-        yield (clean(it.findtext("title")), (it.findtext("link") or "").strip(),
-               clean(it.findtext("description")), it.findtext("pubDate"))
+        src = clean(it.findtext("source"))
+        title = clean(it.findtext("title"))
+        desc = clean(it.findtext("description"))
+        link = (it.findtext("link") or "").strip()
+        # Google News descriptions just repeat related headlines, so use the outlet name instead
+        if "news.google.com" in link or desc.lower().startswith(title.lower()[:40]):
+            desc = ("Via " + src) if src else ""
+        yield (title, link, desc, it.findtext("pubDate"))
     ns = "{http://www.w3.org/2005/Atom}"
     for it in root.iter(ns + "entry"):
         link = it.find(ns + "link")
