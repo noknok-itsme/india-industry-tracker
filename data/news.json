@@ -266,6 +266,48 @@
   "auto": true
  },
  {
+  "id": "n859e298684",
+  "c": "Startups",
+  "s": "Fintech",
+  "t": "Fibe IPO: Issue Oversubscribed 1.47X On Day 3 So Far",
+  "m": "Lendingtech company Fibe’s initial public offering (IPO) sailed through during the early hours of the final day of bidding. As…",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-14",
+  "u": "https://inc42.com/buzz/fibe-ipo-issue-oversubscribed-1-47x-on-day-3-so-far/",
+  "g": "",
+  "src": "Inc42",
+  "auto": true
+ },
+ {
+  "id": "n3390f10f24",
+  "c": "Startups",
+  "s": "General",
+  "t": "PRISM IPO: Issue Subscribed 61% On Day 2 So Far, Retail Quota Oversubscribed",
+  "m": "OYO parent PRISM’s initial public offering (IPO) has been subscribed 61% on the second day of bidding till now, with…",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-14",
+  "u": "https://inc42.com/buzz/prism-ipo-issue-subscribed-61-on-day-2-so-far-retail-quota-oversubscribed/",
+  "g": "",
+  "src": "Inc42",
+  "auto": true
+ },
+ {
+  "id": "n4f6508f88c",
+  "c": "Startups",
+  "s": "General",
+  "t": "Atomberg IPO: Issue Subscribed 9X On Day 2 So Far",
+  "m": "Consumer tech company Atomberg’s ₹1,329.4 Cr IPO continues to see strong investors’ interest on the second day of bidding. The…",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-14",
+  "u": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/",
+  "g": "",
+  "src": "Inc42",
+  "auto": true
+ },
+ {
   "id": "n03639882f5",
   "c": "Investments",
   "s": "Semiconductors",
@@ -1344,6 +1386,20 @@
   "auto": true
  },
  {
+  "id": "n027debd9c4",
+  "c": "Government",
+  "s": "EV",
+  "t": "Who Decides What Powers Your Car? - MillenniumPost",
+  "m": "Via MillenniumPost",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-12",
+  "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQcVdKcWQ5eHlpdU9KNGpiekNlTWRrZWxwVS1oQkhiMFJ2U3ZsaVA2RmpiYlh1ZmdaNTA4Ui1aaENIZTl4RlAzbGx0RXM5QkJQZC01MUxtNTlQdnBWWkxnLUUydW83SjRFZ2o3UWIzejJHVkJfTUEwZ0xpa0U1d3fSAYQBQVVfeXFMT3VmNUZ2T3hXQ0V1UGFQREVHdDd1djFBOXpMcml3N1IzMTVDcTczcWNVZGFjVlZMcGcxQXAyU0Y2OU1JcmlKeTFObm9sdk5UODktb0hMdjVkMUlQUEVPZFByckxIbzVDM0NLZTl3TUhPSTdPUFh1alFMcVJ1WUx5UkhDZFVF?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
   "id": "n63ea1acfa1",
   "c": "Government",
   "s": "EV",
@@ -2405,6 +2461,76 @@
   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVUZ1YlY1UmNMbTVQYWJIRjhnYW9Qd3dHbk5VNXMyVzc5eHpNMmdrVUNQZ0dLcVFUVDVYdkQxZzVQT252QTBBSVNRQTZTS0thQ0x5VWt1NkttRFpKUWdpdC1ZODNjQnlBZ3dneVZWc1ZHbmtxdmg1endmaGZNMFpkVnJsVTJlRXc0b19YaWVn?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "nf60d0b0daf",
+  "c": "Investments",
+  "s": "EV",
+  "t": "JSW overtakes SAIC as largest MG Motor India shareholder - Yahoo Finance",
+  "m": "Via Yahoo Finance",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-11",
+  "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNnlxTDg0VkJ6eGZpeEhNNC1Ua1MzcW0xdi0zTmM2T2NWd0RNMUMxanp2WWoxMjVYSGlWVXVyZm5LTmJ3bVcxT0hjRXRwODd4NXFTdndYQWh1Sm9aV1FYNkZQbFdwdF9ReHBFLWhvcGNUWTdFOE1mRXRaaEhVdG04UGJ0Q21BcjMwV3FDQmR2WTVySnBHRzBSaFlR?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "n1bcc911c5b",
+  "c": "Investments",
+  "s": "EV",
+  "t": "eNeg Mobility signs Rs 700 cr MoU with Gujarat govt to build passenger EV manufacturing facility - Moneycontrol.com",
+  "m": "Via Moneycontrol.com",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-11",
+  "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRHBwY0Fuc3hNN0UtTjhaSlNZZ21OOU5QcDI3dGVqNTUzcjdVc2JBaHg0cnZIM21kWjk0MkdtanM0QjF1cU1WblFsNHZBTnlUWWdTVHVLTzJvVXNSM25aakVEaHJqMFNzWjMyeS1CTE9lQlZJUGIxLU1RWWxmY054ZzhMM245VkloMDlxekVDNzhoYjgyV25WblZNaGJmZUFvWXhkeVlkN1BmVG9nQmtnZDlUMzdhZlpzN1B1SFpOZlp4LVpFSXM3ei1sTzE5QTIyQi1yc2lWcUpwODd6VDZ3UndPeUhEMkkzVGxZZU9nakxldmRBMmfSAfsBQVVfeXFMUDE2SU9iRW9NbHRuMDA0QzZwUkNibl8yTnZaZW1xQ25qSWQwVENUTFBxTVY3RWhQSW1MODdRckJ1bEdhbGpXbE1meEpnYmtGajRfX2V1ejVCRjk0LVhzM3pxdU4waXJfMmZsakl4Q0hfTTVPWFhmdUpMNmFJWGxHclpVSEtWamRlcXdiX01zT3Nhb2JxZG5yUjd4VDNYV2xfMmNaOVg3T0otRFdtQ01RZDFkeTc1bnlFaFpxVVlfRFV4TmJoNTE4VVhhdmJzNzk2dTk5R0RtZ1Z5Wi1EVjl5Mnpad04zd3d0cFd5bU9NTnFJdHVOdFhrX2Z0OWs?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "n4433c3124d",
+  "c": "Investments",
+  "s": "EV",
+  "t": "Lalbaba Engineering to invest Rs 300 crore in Haldia tube plant expansion - The Times of India",
+  "m": "Via The Times of India",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-11",
+  "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZkRVN0lfUXBTN1hqbDMwb1l0RUxPajRScEN0Qlc0NE1rcXN6dGF4ZVRBWHJhZFMyTDZ2eEl5dTRwck56V05INzgwamhqRGhGRzNvdlJIaTlzc2Nralh5cjg5LXRheFFNcm1sNk9VZ2Y1V2FHYVBFM1lTMUgyLXZxM3NwVU1FMmprbFZ1WmFrRXhmUl9lc1dDNHhUNjREUVNZaWQ3aFBSYVVpX0s3cWtEWFA3T0xCN3l2eGJva0YwNVB5ZjIzNVFxN2lpRDhCam9Da0o5MGFBdGc1Z09GN2QxX1dn0gHnAUFVX3lxTE5kOW5rc29XRV9QOGl6VzlzNHVFS0dJTmxRXzdOQ2pIaXdQRWxud09yYnJMenB1ZXkyMmtDeVRrQko5TndjUmd2TXRLdXdpRjNLMEJsYWtoT2FHS09xR3g0WEhWZVk0U2hPNnVIUS1aY1Vud25iNXpMc2kyM2dIclBvaXNDQTJvSFgtdDFJZ0RWU1kxcFFNVlZQLTRaaFRQQlhYYTR3Rl9HUWJFX1oydURuOTE1bEJwN1FxNi1xRThCck1USXg2OUJFeUZWWk9lS0g3alFWQnZmcGdYdi1DWVJoN1FEWWZrWQ?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "n78478ffc5a",
+  "c": "Investments",
+  "s": "EV",
+  "t": "Nepali Company Expresses Interest in Investing in Major Infrastructure Projects - Ratopati",
+  "m": "Via Ratopati",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-11",
+  "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb3lxMm40MG9pRjRQTGZDQUl3a1VNS2RpUm9nTE9oY2wxUEk2QllOTTJ6T1hDeFJ0dEtvX2dBajJXOTV2MWxjV1FkbEZnVDFVcHRTYndnampJVWdYVF9PT0JZWFBtWW5fVXRjbWxXSWJaUkExSEFpU1FSelFuaEVXblFZbGNsRXVGdXVTZjJ4MnRENXdzaHBSeW5CUm9GVXlWNjRlRG5oQzVUeU13MTgzWlQzTy0zeTJFZ180N3FpX3hrU3lIU251cThnemU?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "nf916088add",
+  "c": "Infrastructure",
+  "s": "General",
+  "t": "ADB approves $500 million credit-enhancement support for India's infrastructure bonds - bfsi.economictimes.indiatimes.com",
+  "m": "Via bfsi.economictimes.indiatimes.com",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-11",
+  "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRG5HazlHeXVCV3JmVHhsN21FMnQtN3Uwb0M0a0UweF9sV0R2WmkwZ2pTelhGRWVKUjdQQ2tiRmNlMkpkeWI2azg2WXdVazU3MUNfOEhjdU43Tm9oZWF2YW5la2Zacm5nZUlTSWNtNXdXVzdmYTBLTnIyUEptc0cyQmVuUVM0LWRSRlNsRGNBNDRlbzdKZnBkM0I4eWdCd0tVSF93N256NmJqUTZzMlVLQXphVzBDZzMtS3F5dHNnajN3SWU5YnFjaGppVUFBeU00MDdNM2otWmN6WWpx0gHiAUFVX3lxTFBpSW1kc3RfYTh6RzYtbjBGTDBkYnpHMTBEYk1rS2pxV3R5RnQxZTh6VmdjU1JYNFBDT2NEQlNGQVEtRG1LSGkyOVQyaFIzQmdzamFTSXM3anlibXFqc2drblA1M0Rkb3lWcDkwenNYYS1NYjNwVVM4aGRuMm1Xb1paZ3lZTXFyUzFJLW82QXRDWWk0T2I0Mjdodzd5MlFodE5PQ2hTMzk1dTAyRzN5VEEtaFlMOUh2V3lEeVJRaGdVOWtkdFpzX1BEY1VaeGxnOTdtVlhjSXJCZUtNRklMRGlCTUE?oc=5",
+  "g": "",
+  "src": "GNews: Infrastructure",
   "auto": true
  },
  {
@@ -3623,6 +3749,20 @@
   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONGZMMk4wejNuOVNQSFpUbEo4NUdjelgxTzlXaEFsMXpsNW5iNERGSEdUWUdqckRHQTlYdm1WQ08tOGR6RDVRaVQwazdsb2xVdGlfVzA2SHJsLW5LTS1WSUowR1NldVZidWNUX3N0ZzZvMzZqQzh4eXE5UkI3bTBUYktfU2lLTG5oUUxsMVUzU1o5RzhDblhWQjJ5OTdVM0F1Z00yMnBrV3pkbEVSZU5FM3dUQ2NpdE43WWN0NGZDWlZjRXppeGZOLUJhcFhBdEQxdlYwb1QyS0dQemJQcVHSAd4BQVVfeXFMTjRmTDJOMHozbjlTUEhaVGxKODVHY3pYMU85V2hBbDF6bDVuYjRERkhHVFlHanJER0E5WHZtVkNPLThkekQ1UWlUMGs3bG9sVXRpX1cwNkhybC1uS00tVklKMEdTZXVWYnVjVF9zdGc2bzM2akM4eHlxOVJCN20wVGJLX1NpS0xuaFFMbDFVM1NaOUc4Q25YVkIyeTk3VTNBdWdNMjJwa1d6ZGxFUmVORTN3VENjaXRON1ljdDRmQ1pWY0V6aXhmTi1CYXBYQXREMXZWMG9UMktHUHpiUHFR?oc=5",
   "g": "",
   "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
+  "id": "nf1cedc75f5",
+  "c": "Infrastructure",
+  "s": "General",
+  "t": "Steel Exchange India Limited Announces ₹5,194 Crore Green Steel Plant Expansion Backed by ₹1,715.50 Crore Andhra Pradesh Govt Incentives - Dailyhunt",
+  "m": "Via Dailyhunt",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-10",
+  "u": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPNGlWMU1YMG15d3BHeWVCMVNzYnc1RmVlQVlTX3o2YkI3aVBlYXpHeWNFTEd6U2xBWnp6MkExQ1VUVF83LU40ejRnSmFHXzh4b3RSTXB5OVZwaXV3d2xyRktZeGhmRTRtOEdyZ2pfbkZlek9vSW8xSnZWVWFlR0ZFMTlYVzFBTDZXb2RkeWxsNEVoaXZTZnhEUGlPX19QNHdBd2VNalQ3MmltQXRvc2JKOTB4VTEzWDlsN1dmNFdMMkxiY2VZcGx1d2hOQl81ZHZjYk1SN2l4QzJWTmxpNFRUeGpvaGd0dEUtSWJVUVFEdmdYODNabVBkMUZIZ1JKTE5FQ1MtZ0RVd0VvbWtZTTNRWDNxZFU0Wnl2WlV5TFZOQ3llMF9pekd0UVZDdHRoelNUM0o2ZXZnSWJmTjl3Zm1JaDJLSQ?oc=5",
+  "g": "",
+  "src": "GNews: Infrastructure",
   "auto": true
  },
  {
@@ -5373,6 +5513,20 @@
   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPek9ZSHZRVDhoUHlrOUZGbUktX2tlcDhfWlRnV3BCeFQ1b1QwX3gzYjUyaEJZb1RXUjNOaGtFNW1aVzdwNkxieElndWZVZzBsN2VJVTRZTmIybDI1eWxkTG1lM1Q5a2p6U2FxYnplM0N0ZEdJMm10ZlBILXN6cXhYWmM0aDVraGs0S2ozYzVGY05IRDlpN2NXcDRTTDJlSGgzWV9xUXZXdUpNNGdrdXZFZzNUTVhHcGxlS0xyN3BabGxDcDNKYmVPekJjSzVjOEtGQjV3SEd30gHbAUFVX3lxTE4zNGl3VDhnZ21IdVN3LVU3bGtRYUV5U1lsY0ZWdkxTOUd6TGZZVVVmX2ZCWnB4elU2TXNBc21ON2x3ZHNkNWVkTThoQWFVSEVhT1RzZFNSclU4a095aTFRdFhkejR1V0NvclBXR092aFExRkVoTU9HTnJKN3l5eElLZ2ZWeEdwc3V1bkNfNENNdHg1Um10V0RBNUpjNnVycFExVmMxN1RsN3ZNNW1Ka3kwZ19zYnpxWWwydU5WYlRNRjJ0TWlvX3VJbFdVU2NGSDV0aVhNekRPRHRNZw?oc=5",
   "g": "",
   "src": "GNews: Infrastructure",
+  "auto": true
+ },
+ {
+  "id": "nce65f14b24",
+  "c": "Government",
+  "s": "General",
+  "t": "Union Cabinet approves Sagarmala 2.0 scheme with Rs 8,872 crore outlay - Mid-Day",
+  "m": "Via Mid-Day",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-09",
+  "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaTRxVjJwQlpoSXEtZFhXdEhlbGhSQXJCbmROc2NKY1pqWlpjYVYzMHp0bmNkZjQ1VVd4N3RoV0ZnbEw2LW5rWjZQOG9Vd0dkeDVUTWdnT3paWHV5M0ViaUFpZHFaZzB4UDZtWllWUExSbXFnWnFtTUx5cDZmaUZISW5ZU0YybHN1dE42NkRQLWhSeG9sT1pReUF6UUsyZG1LUEt2bHlQUER1ZFl4WUdROHpYYjRFTkZlaGZwV1JjdU9NTk9TZkE?oc=5",
+  "g": "",
+  "src": "GNews: Cabinet approvals",
   "auto": true
  },
  {
