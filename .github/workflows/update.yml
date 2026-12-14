@@ -1,13 +1,17 @@
 name: Update tracker data
 on:
   schedule:
-    - cron: "*/5 * * * *"   # every 3 hours (UTC)
+    - cron: "17 */3 * * *"   # every 3 hours (UTC), minute 17 avoids the busy top of the hour
   workflow_dispatch: {}      # lets you run it by hand from the Actions tab
 permissions:
   contents: write
+concurrency:
+  group: tracker-update
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,4 +23,10 @@ jobs:
           git config user.name "tracker-bot"
           git config user.email "tracker-bot@users.noreply.github.com"
           git add data/news.json
-          git diff --staged --quiet || (git commit -m "Update news data" && git push)
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update news data"
+            git pull --rebase origin main
+            git push
+          fi
