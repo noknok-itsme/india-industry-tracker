@@ -30,7 +30,7 @@ API_ROOT = "https://generativelanguage.googleapis.com/v1beta"
 MAX_ARTICLE_URLS = 10  # Keep URL Context requests focused and reduce timeout risk.
 GEMINI_TIMEOUT_SECONDS = 300
 GEMINI_MAX_ATTEMPTS = 3
-MAX_NEW_SUGGESTIONS = 6
+MAX_NEW_SUGGESTIONS = 2
 RECENT_DAYS = 14
 VALID_CATEGORIES = {
     "Government", "Technology", "Investments", "Startups",
@@ -270,7 +270,8 @@ def make_prompt(evidence, article_urls, curated_context, existing_titles, today)
         "Use one of these categories: Government, Technology, Investments, Startups, "
         "Infrastructure, Opportunities, Global. Return at most "
         + str(MAX_NEW_SUGGESTIONS)
-        + " suggestions. Keep text fields concise but substantive. "
+        + " suggestions. Limit each text field to at most 2 short sentences (about 250 characters); "
+        "validation_checklist must contain at most 3 short items. Avoid long background summaries. "
         "The global_comparison field may say 'Insufficient evidence in retrieved sources'.\n\n"
         "INPUT DATA:\n"
         + json.dumps(payload, ensure_ascii=False)
@@ -337,10 +338,25 @@ def call_gemini(prompt, api_key):
     if not candidates:
         raise RuntimeError("Gemini returned no candidates.")
     candidate = candidates[0]
+    finish_reason = str(candidate.get("finishReason") or candidate.get("finish_reason") or "UNKNOWN")
+    usage = result.get("usageMetadata") or result.get("usage_metadata") or {}
+    print(
+        "Gemini generation diagnostics: "
+        f"finishReason={finish_reason}; "
+        f"promptTokens={usage.get('promptTokenCount', usage.get('prompt_token_count', 'unknown'))}; "
+        f"candidateTokens={usage.get('candidatesTokenCount', usage.get('candidates_token_count', 'unknown'))}; "
+        f"thoughtTokens={usage.get('thoughtsTokenCount', usage.get('thoughts_token_count', 'unknown'))}.",
+        flush=True,
+    )
     parts = candidate.get("content", {}).get("parts", [])
     response_text = "".join(part.get("text", "") for part in parts)
     if not response_text.strip():
-        raise RuntimeError("Gemini returned an empty response.")
+        raise RuntimeError(f"Gemini returned no usable text (finishReason={finish_reason}).")
+    if finish_reason == "MAX_TOKENS":
+        raise RuntimeError(
+            "Gemini stopped at MAX_TOKENS and returned incomplete JSON. "
+            "The run is intentionally rejected; no partial suggestions will be published."
+        )
 
     # Gemini REST responses use lowerCamelCase for response metadata even
     # though request fields use snake_case. Accept both forms defensively.
