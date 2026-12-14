@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MODEL = os.getenv("GEMINI_MODEL", "gemini-3.6-flash")
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 API_ROOT = "https://generativelanguage.googleapis.com/v1beta"
 MAX_ARTICLE_URLS = 20  # Gemini URL Context limit per request.
 MAX_NEW_SUGGESTIONS = 6
