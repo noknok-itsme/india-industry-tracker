@@ -132,8 +132,8 @@ def resolve_google_news_url(value):
             # redirecting. Accept only an explicit canonical publisher URL.
             page = response.read(512 * 1024).decode("utf-8", errors="replace")
             patterns = (
-                r'<link[^>]+rel=["\\']canonical["\\'][^>]+href=["\\']([^"\\']+)',
-                r'<meta[^>]+property=["\\']og:url["\\'][^>]+content=["\\']([^"\\']+)',
+                r"<link[^>]+rel=['\"]canonical['\"][^>]+href=['\"]([^'\"]+)",
+                r"<meta[^>]+property=['\"]og:url['\"][^>]+content=['\"]([^'\"]+)",
             )
             for pattern in patterns:
                 match = re.search(pattern, page, flags=re.IGNORECASE)
