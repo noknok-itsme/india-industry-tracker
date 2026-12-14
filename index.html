@@ -40,7 +40,9 @@ function $(i){return document.getElementById(i)}
 function esc(x){return String(x==null?"":x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function money(n){return !n?"":n>=100000?"₹"+(n/100000).toFixed(2).replace(/\.?0+$/,"")+" lakh cr":"₹"+n.toLocaleString("en-IN")+" cr"}
 try{S.stars=JSON.parse(localStorage.getItem("indtrack.stars")||"{}")}catch(e){}
-function get(u){return fetch(u,{cache:"no-store"}).then(function(r){return r.json()}).catch(function(){return[]})}
+var base="";(function(){var h=location.hostname,p=location.pathname.split("/")[1];if(/\.github\.io$/.test(h)&&p)base="https://raw.githubusercontent.com/"+h.split(".")[0]+"/"+p+"/main/"})();
+function local(f){return fetch(f,{cache:"no-store"}).then(function(r){return r.json()}).catch(function(){return[]})}
+function get(f){if(!base)return local(f);return fetch(base+f,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return local(f)})}
 Promise.all([get("data/curated.json"),get("data/news.json")]).then(function(r){
  S.data=r[0].concat(r[1]);
  $("upd").textContent=r[0].length+" curated entries · "+r[1].length+" auto-collected news items"+(r[1].length?" (latest "+r[1][0].d+")":"");
