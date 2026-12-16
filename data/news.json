@@ -392,6 +392,34 @@
   "auto": true
  },
  {
+  "id": "nc5f3653840",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "Numaligarh Refinery Honoured at IHFC-2026 for Green Hydrogen Initiative, Expands Clean Energy Plans - Indian Masterminds",
+  "m": "Via Indian Masterminds",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-16",
+  "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM1hIc2tMNGRQNHBxbWFpbGtLcGQyelQwYnU2ZFYwSEhYLVh3R0ZYaFA4VDExNHdOU2RJWE5IZWtCRHloVVZOT1VBTnk4RXNrcWtlN2stOWVHOXlrU09ILXBWSkMxWUkyMVRWbXktZ1diNVNZcGxpYmdTUThJRlJNR1hRYS0wbW9icFpXWFAzOEZhSjg0eDg4NUNLcWhJbGhvaEF5Sg?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "nd588491fd3",
+  "c": "Startups",
+  "s": "EV",
+  "t": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
+  "m": "Bengaluru-based power electronics startup Dynolt has raised $5 Mn (about ₹46 Cr) in a Pre-Series A funding round led by…",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-16",
+  "u": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
+  "g": "",
+  "src": "Inc42",
+  "auto": true
+ },
+ {
   "id": "n2db421a7d8",
   "c": "Startups",
   "s": "General",
@@ -3049,6 +3077,20 @@
   "u": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPLUZJZ0E0dWxCY254UFZ3Z0Juc25oTUprTWhjVDlmSVdIb003ZjBZX0kweEpFbTVoSWRXdjNEcVRSemdXOGx4VElZRG56RUpUOGd3Ni14cUxQLVZNWXlpOEU5WTc2RTZsaDF2LUJWZWdMc1VwQkJTWHd1MkQ0akhxbjhveVJvSUhhZ193eHdhcFliUHRTcENrdWhMOVktMUZNeTY1ai1ibnd1Z2tFNFBKUEYzckNnQVV6QUI1RUZuM0hIdFlqUW5PblVlZnNhUUdERURDNS00R191bkhNMGdlYnd0cGw2ekFMZXU4R1kxc1pNVE5nTG5FbDlSbmlwN21mVi1CdkI4bjQwSUJzWktqOENoamVrclRKZWtRQWlZMmJLcDE2ejhOc3RneThrRHdoanRDLXMweFJON2fSAcACQVVfeXFMTjRfb1JVQjlLcnpBamVhQ2JrYU9MbkFIQ1J1eXpVZFQ2Tl9oTmNvcGp3azg1LUIzTVNXNkNFT0w1WnpLQzNucmJ5NHV5UGY2SUN6cEZLY3BhOUtfODJfM0xCd0tQM3V5dEszcWdEVUd1NDdEaEI3MVJaMzdWV0I3RUIzR3lvRVQ1d25CYnBzSHFMZzFkZVVZRGM5NzdwY2tKY1pzdjBKSk1mZnhpdlJBZUJVTnJINGpvNEU4aXJCVEhCNHdMN3c0X0JPSXVoek5pWUl3RjVIV2txM253VmtMXzNyU2ItOGNGZzlfVGNGSVVyVElBUFhvMW5FSTVDZG9vR3B6bzVMS3Y4d1RWMWd0NUI0c2EyWGphYUNUVjNSZG1ZYkNsNTRQV093eGhscC04YllwRkI4ZEF2ZHQ2Yi0tSnc?oc=5",
   "g": "",
   "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "n1d689dd8c8",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "India’s semiconductor push is drawing specialty chemical makers - ET Chemicals",
+  "m": "Via ET Chemicals",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-14",
+  "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORS1tMGFra1NqZl9KQjNNM2FpUHROOElGWGd0RERNTGRrVkJkdHNtcXBhYjR0MWthLVNRN29qN2o2R3Y2ckw4Ukp2OTg2amM3TnNLSFpjMnpMVjJfeUlLdlVnN1dMbWxsNnF5OXVQYnhFOW5DT0lBWVZQSktFOUdYcVdvYmc1UzBVZmVBSTJxWUtyLWFueWlVUmJTU0ZuZDhsQmJJbkE4Yno3RVdnR25GTllfY2NRem5vbGJaMW9RTDl5R2ZBWkhqMFlrQnpOUHFuNXZKdF9jZUkyWDdD0gHiAUFVX3lxTE00R2tuYTRmSFBGSFI3elVtcm10OUJiczF0bWY1X1lLVTlRc2h0OHdNVXI3NjdDUzNYUXo3ejRWbWw1X1pxT3kxczgzWnFFRlBXZjFOZDNEcXE5aEFheUVQWGhkQzRMVlN1eHoxMWIwbGNZWXBYT05uenhkZ0pOTGdsQnBRUUFIOFZQWTc4OHo3VEV5Nm9ncXdWSTA5WU9FSjlmY1FZTXNjRGxiQ0hBblFMZENZRHdOM2pkX1g0dUIwR3VTLWhnVFN2QnBwZGlZUS1FUXhlZU8tRmZFakt3WUN0Snc?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
   "auto": true
  },
  {
@@ -5880,6 +5922,48 @@
   "auto": true
  },
  {
+  "id": "n39ea98e282",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Carborundum Universal shares zoom 13%: All you need to know about its $141 million semiconductor foray - Upstox",
+  "m": "Via Upstox",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-11",
+  "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOd0dCVEJySDlSdmFDcWs0RHozNXVPbGRfQTBMbTJ6cjNlZlduM1R0aVZyLVNTUmNRRzc1OWhvQ04wN1NqMmwxanR1eE5kbDFEOXR1X3ZXeU8wcmJCMHZNUGVrT3lMcjZ3NkNXQzBidlktcXZzZTF3WkVkaVdISFpEdm1WVGdDUV9kdmdyUmhHQXRwaUhyck5KWklBZ3lRbXlSdnl0X3JMdURHLTZyQ0NzaU0xTm1iTC1XSWlFdXFTdGlwNzhtd3V3aHhhQjRYdmw2WTU0cmlHb19XWjJWMlVSSjdpTHZZYXVpSmxPYVpHRXlnUW1uaEtXM2hhRQ?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
+  "id": "na74f0aac9c",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "CUMI Shares Surge 15% on Infineon SiC Substrate Partnership; Roughly ¥23 Billion to Fund India's Largest Plant - BigGo Finance",
+  "m": "Via BigGo Finance",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-11",
+  "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14MHdHVlBNaWJtOEEwZld5MWlwNGZFZTlyQjNQNnBma3Bmd0RxM2c1d1BQRjRWSFBrTWtiSnNNLVRvYk1IdEttcVh4bDJibkZWN3owaWZNWUFTalJuOE1BOVZBYXYzanc2S2xIRFdlVzl5NldhSlE?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
+  "id": "n4ba2cf1387",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Here's why Carborundum Universal shares will be in focus on Friday - CNBC TV18",
+  "m": "Via CNBC TV18",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-11",
+  "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcWNfRkpnbWk3Z25TMTh6Y255OXJCRVhHdW1CU21vSTZoWVJ6V0dySmRXOTdfWEo4dEppSHJYSTB2MFdLZUVreG9MMWJFMks2THcxTDc1Qnl1emNoTDZCQzB2R3JKcnNqcEJuS096dzZyTUd4eUZreDFGWng1N3M2QWhKQU5XUkZqeHNadWVaaF9CZUpLU2V0c2lMdU8ycVZqZXZKNlJUdnFKZWpRQWd0b3dBRk55UTBfMWFza2p4dEZ3ZE1WbUVkY2pDenpsUk92RWJqeFVrdGtBWFUxdklNaDNpTjV4ZTZNYVHSAeoBQVVfeXFMT3FjX0ZKZ21pN2duUzE4emNueTlyQkVYR3VtQlNtb0k2aFlSeldHckpkVzk3X1hKOHRKaUhyWEkwdjBXS2VFa3hvTDFiRTJLNkx3MUw3NUJ5dXpjaEw2QkMwdkdySnJzanBCbktPenc2ck1HeHlGa3gxRlp4NTdzNkFoSkFOV1JGanhzWnVlWmhfQmVKS1NldHNpTHVPMnFWamV2SjZSVHZxSmVqUUFndG93QUZOeVEwXzFhc2tqeHRGd2RNVm1FZGNqQ3p6bFJPdkVianhVa3RrQVhVMXZJTWgzaU41eGU2TWFR?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
   "id": "n0fca06a113",
   "c": "Government",
   "s": "EV",
@@ -7515,6 +7599,48 @@
   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOa21pQVlKbkZSWnRCNVlLUmtDUzZhbVFsM1NzSmRVRmJrWU0tYTVCc2NPNXRGZU5HbHd2S2ZVZ3JUV2xMWDhYWXdXbFlJZlR5MUo0ZE5EdGNoU20zbDRHY3dIRE9Ia1o3QmJEU21zT3VSUGhycThybjFyUE8xelZXVHoyMHNwN3pJLXF4bVd1V3VYbTN5c1ZDSjJWTE8za0xmSXdLUF9HUWJXSlhUSlYxSXdJd0VZLTVxOHNUeDRVdElFWlphT0pZX2d4UE50N0phQXRoWEtfMHZKa1kyOTVIYUo4NXA2SEVVZzRaSER0dkN6S0ZaOUVLSA?oc=5",
   "g": "",
   "src": "GNews: Cabinet approvals",
+  "auto": true
+ },
+ {
+  "id": "n5faee7bf4f",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Carborundum Universal, Infineon to set up $141 million silicon carbide fab in India - BusinessLine",
+  "m": "Via BusinessLine",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-10",
+  "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWXdua256Yi01VGJlUWppbWxDbGEwV0ZIeWRUaVhjX3kwdFplNlBRc2N3eWpCMzNrOUZyMDRlSThrVnExZmJER3M5bjJGX3FyR3VzUU9PNzRzMHp0MUQtck51c25QR191aS0xcldWTnp5TGdXV2JzZzZXeVZCd0cwbTdHLS1sd184S3JKaXc5dU83U1RydFZ1dDJFZFlmYUVvVnQxTjlBVU1RM3JJWm51RFlpY0lpN1R0OE96MC1Sa0ZyVWl3RDd6cWZMWGVvTEVxall6dnlJNEIxLU12VkoxbFJLRUc5ZFhkVlBB0gHyAUFVX3lxTE9kRWtaQTlFVzNVQzZDcHMyM25RbHBLVkRPT3Zaa3FXWVdsSE42d21MZmhtclJRSzVrcGhPNzJkcnkyZk1YZG1XakFHUnJWNGpXVTROZzdneHVlVHZQTGZnRWpvRkp1YUZqVHdxd2RmMC01cFB6Wnp4UFBHUVh2dXhFRHg4aTQwcENQZXJLWnVKSGlIRDFSN3ZZekVZc1c4QzBYY3hFZGZvVVR1R1F2Q2ZDeXBYUUxHX0YtVE1ZbFR0blpWS3E0a3NSbTk4bng3X0s0WnU3QzlOSXBxV21kTlBOSzhFcEE2aFRZZURqN0JZeVln?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
+  "id": "nf5835656de",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Systemair secures SEK 30 million order for Indian semiconductor facility - Yahoo Finance",
+  "m": "Via Yahoo Finance",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-10",
+  "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaG9nbDJiaEJFTGZXT1U5TGFUVGlDcmMtX2RkNFJuNEoyX1RIUEcycGNQVDREa0NPM0k4anI3TTdCSVpydEJIeFh5UmtPbFlJWmZTSDQxa1VvRGw1aTVfNTFocHFoVVJvdllld3A1d3hiMzNuanUtZmlWajIybF82WFpLS2lUanFGOVFvWWJtcXBxZG1JekFFdw?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
+  "id": "n5f0406e72a",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Vaishnaw engages with Japanese tech leaders to build India's semiconductor supply chain; tells world to - Big News Network.com",
+  "m": "Via Big News Network.com",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-10",
+  "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVGdhbDNPbnVRSzliMGhQMXRJZWVqR1ZJcEhHRDcwZm1UYVlFd0tzZDl4Qlh1RDY0SDlhZi1YdnFOUTBGY1VBMEtwV2RnNUpJbndUbmU0UjM4XzI0WjMzYlZqbVVRUTAwVEdvdDZLd3lqSnFDbjRNREF2Qk9CbWgzam5meDI1VmxSenM2dDNLdlBQaEhHb2I2TENUbGRNbGhjdm9NM2RGa0owWFRialU2QWhrNEJTWnZJaWhlT2U4aW5fa3VGcUJRTk91TTBFelN0X2VaY29kLUx6YkI1NmNZTmlKbFpvQS1UUHVKSlVB?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
   "auto": true
  },
  {
@@ -9503,6 +9629,34 @@
   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ2d1MjVWUGJ6enZWQmpNZUFiejNDZWVMVkRVT2RRbm9PaVhOYVJkWEZKSFBHZ3NaVmJpdjAzb1lqQjU0UVBJS3N3eURDS1JRNE1pVGEyU0VmWGtkajVmODJIaDhNbWZfdUhQU2lpZUhfNXZyXzZtSzcwbHRCVzdJWmVvVW95LVVzUVZSVWQ2dVNFdTlCbk1Td2xNMmZXQWJnWE9QYnkyeXNkMlRGVV9PcGVDTTY3cHFhV0NraGNJd3Jma1lKUWlvUEtiRkRfWXpVVERRUEdB?oc=5",
   "g": "",
   "src": "GNews: Infrastructure",
+  "auto": true
+ },
+ {
+  "id": "nf49e42948f",
+  "c": "Investments",
+  "s": "EV",
+  "t": "Egypt Secures $1B Chinese Investment For Tire Factory - Forbes Middle East",
+  "m": "Via Forbes Middle East",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-09",
+  "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY2J0VjAtOXdzeWRkdzNlVU1iSVNpYnFDS3prWXM5Nld1Q0hWbUw1VkNwRVRMeXJKb0JSRW1QdmhfMjNaX1JtWWRVbDZ6N1U0bXF4Ym9BYjNNNXRYT1RYbDZtbEFtS2RmZkdMMXBZd3BNZkdaZXM0Yl9NWlBwUEZHREZoQkc2aVdyc3BweU9wXzZqaVRoalRSbnBISnVDamJpdnhsejNPQWhROUhvRURybHR2MDZUV3QzQkFSY0hXeVd0MWl5S2RWRkhjMA?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "naa3aeaa4c1",
+  "c": "Global",
+  "s": "Semiconductors",
+  "t": "Foundryecosystem Report: Rankings, China, Rapidus delays? - Semiecosystem",
+  "m": "Via Semiecosystem",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-09",
+  "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mZWIxR185eWJpYkprUTBDYWJzSU5CNGFoSHlfWEdOSk1JdUtRSkVIZVNUbDBGOFprTFF1Ui05cnBoSjZJOHFHUDZFRFIyVlF1cWJTUm44a3BPNmNXdUNyM2hqVXJ3LTU0LXNocW4zb3hFZU94a0E?oc=5",
+  "g": "",
+  "src": "GNews: Global chips",
   "auto": true
  },
  {
