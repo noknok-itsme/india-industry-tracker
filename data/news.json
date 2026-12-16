@@ -70,6 +70,48 @@
   "auto": true
  },
  {
+  "id": "ncdc36f0cee",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "India Steps Up The Push For Semiconductor Ancillary Manufacturing - BW Businessworld",
+  "m": "Via BW Businessworld",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-16",
+  "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVEFVMVpnNWdYRjN6b3Q3NW9tOWptYkx1RUdpRGJveXhVRHJ0ZFlwbC1XdEhMNlJYNzZRVWVXVU0yLVFhemp6WHhkRjlhc1l5cE1ra3FfYzBVYjJCNjJKcmNqQ2MwMFpheUR2ai1zU2V4cHRiRF9FWEJFelg4U2xzQUttTGM5S2JFeS1JN25VU2RnM2NvVU5ucF9fX1RwYVVxUU9zSw?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
+  "id": "nbd9378d5d8",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "Why Andhra Pradesh has the potential to become India’s green energy hub - The Week",
+  "m": "Via The Week",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-16",
+  "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS3l0WnBIYVdRWjAzX2VQWnNqcWFqYmF3Z3I3WWRqWGhtMDZBakt1NGdxdnNlOWxRdDFRbHVOci1aZDNPbENqbTVIcXBONDJjRFVtWkw2NG5jLWlERk9ubVo5cjJwaWo1clI0WFFUN1lvZ1ZBQUNicWhnMUdfMm9jQ18tU2RsREl5WnUyMEdaTkxCSk9nSWpSV1V1WXVVOVVCT0xJVHFmSnJJdExjZjRRQlJtTGJJd9IBuwFBVV95cUxQRkVzRzUwVm5aWk5BUk9QQkp1c1QtMktKcC1oWG9hcHoydkE4M05hUk1jYlEwY2Jtb1dfQ0pNSS1vVmM4OVVqOTZpLWRNRUFtRHZOdGh6ZHo2NDY3QVZCbjdNQkk1OHZnM0ZiN0c0U1ROVXJGMHlYcjZXcktTN2sxaFhfaTFzVURSbEtwbHdHNXlZaElJQWd5WTdmYXlrX0RDUjVwWnFpNkJ1aW5oVDgtUmk4U2hmcF96bkdJ?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "nf44c1c8502",
+  "c": "Startups",
+  "s": "Fintech",
+  "t": "PhonePe’s New Tune, Flipkart’s Shopsy Faces Cut & More",
+  "m": "PhonePe’s 2026 Credit Check A year ago, PhonePe’s over-reliance on payments looked like a problem. In 2026, it pivoted to…",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-16",
+  "u": "https://inc42.com/buzz/phonepes-new-tune-flipkarts-shopsy-faces-cut-more/",
+  "g": "",
+  "src": "Inc42",
+  "auto": true
+ },
+ {
   "id": "n2db421a7d8",
   "c": "Startups",
   "s": "General",
@@ -1089,6 +1131,34 @@
   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR01ZdEFENnc4ZGdMd09BODExekF3R21GTkd0NlNtNkRMaUQ1NG5HUFBLcXZJSFN1UW00V0RvZzdXQjFsU2JsakdIQUJUY2U2MXpvQ2pfVG9ESHdjYlNLTUhJcWFDVXd2ZEZkdGp2ZTA4ek54NVlPQ2J4cVo3TGNOMElDTzd1dTRjOF8yZkhqVDVHYktVOXVWc05tTVBzSFljU28wVXUwSVpTakUwTEYwU3lCU01VSkpLYlE?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "n8b53cc7c56",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Navitas and X-FAB Announce Long-Term Strategic Partnership - Electronics Media",
+  "m": "Via Electronics Media",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-15",
+  "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUHZjQXhKRTY1NWdZNUlFOGFlMS1qa2ctYV9sOWdrd0RZUkxUa0dvOVJOdnRpcWp6TVhoMG5lV1gweE5TRmZ2ZVBpaERPMWc1dEVjaGRhb29IWDVvczFTZ1hvMnJzT3pzTGZQSGF1M1M1U1hRUENsbFlTNUY2VTVDM01ZYldBLVRyZ0ZoQXB3OGVpTmhtNG5ZZlJOQmNicEgyRmpxUWk2Yw?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
+  "id": "n14c0d28336",
+  "c": "Government",
+  "s": "General",
+  "t": "Cabinet approves Rs 53,428 crore social assistance programme, expands disability pension eligibility - DD News",
+  "m": "Via DD News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-15",
+  "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWFnWEF3aTIteUFYTWFEYUI5SU84Zl9sa3ktaU1zWGZqYW9WdVVCNHhZeGxRYktIZVZ1SGFUWEhZUDlNVDVCRHo1ejZhS3paOXZocllTTU9mSkZLVkNORWo1MjEwTm5KM081XzkxZkhwSzVkOGVleDM3NGFzTjlxd19JOF9rZWU1SEJ4VUJ6d0VWd0dnUDVlSk1KYVB5cjFnLUwyYjl4UFpiTV9PMExWemswc05TM2p4dDd4TkM2ckFWUQ?oc=5",
+  "g": "",
+  "src": "GNews: Cabinet approvals",
   "auto": true
  },
  {
@@ -3091,6 +3161,20 @@
   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR0VnQ0JsZ1l0QkV6NmlZQk92TU1MWEFlM0tsLVdZSzdxT19sX2lNQmJDTktIS21zdVNKXzA2RUxsN3JNT2R5Z1lXYzdKQXRINjU1X0ZqcWhnanliT080WFJJa3ZuR2o0bFJpRENQWmUzdkpVSXJKc2sxSWNYdUpPZjBEY0JtclgtWkMyX3JZSnRVZw?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "n641d084fe1",
+  "c": "Government",
+  "s": "General",
+  "t": "Cabinet Approves Sagarmala 2.0 Scheme with Rs 8,872.85 Crore Outlay for 10 Years - DD News",
+  "m": "Via DD News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-13",
+  "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOUR1THg2X0FHM0pLUUh5UlJneEYtVkZEMGFSSzhDZGQ0Y1BrTDViOGFjSXJPa045MkVMNUtSUkZVb0ozdndLQUp6MWczWC01d21HOUJUSXFnblliQXVuX2dGZG1JdEVEMy1rU2x4QTJPRmllVmI5OWRnUDBiNVlpRUZVUkZEX1dYbjEzTG1yOHVCQVh3aG40RlpkazQzWWY1d1ZJSGwySW8?oc=5",
+  "g": "",
+  "src": "GNews: Cabinet approvals",
   "auto": true
  },
  {
@@ -6958,6 +7042,34 @@
   "auto": true
  },
  {
+  "id": "n56c57feadc",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Ashwini Vaishnaw urges Japanese firms to explore manufacturing more products in India - BizzBuzz",
+  "m": "Via BizzBuzz",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-10",
+  "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSERsR1BNYWJreXZGdWRjZHIxNGVJMUxpZGFWZDBlTDluRktzam9jLUcwenlQYzNnNVM4YUdjdS00Z3BIUkUxamhRc2xWclNiSHVXVGxIQXNNQjJrSFh4VFNNWFlvWDJZX0NJSm5wdE1ibmx3X0h4ZVc5UkV3QlQyZWF0UXZSSkN5UDBIdGl2QlIxeXl1cFhzM0dKZkxfeXczSjhNNDdrZUhoN3ZWQjE3RVc2Y3NuelFHc2VMWXBoQ3g2VHY1dXdRNVR0S0Y2QdIB0wFBVV95cUxPX09DTTFoSno3V3RzcXJpbTNEZktLV3J0LWlCbTVzUXVCUFJ4eS1CR09WMXlmbXdNMHpLa3NMX21VQUhmQkx0REZKYVg2WHkwVFVxOE9LS3QxalBaeUhXa1NqSk5DbXV4QmdiV1dFVlFydHI5ZWpyRUdNUGhLa2lRc2pod0p4a3ZoeVBsX0hveHBJRHdydkhBS0xyUmhuMlhIeXVUdDRzTG9QZ0lJTWQ1WWhZNlQ4WmxlV2VicnMyRjJINnB5azkyRzlZUXFKZ2lPeEtr?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
+  "id": "n4aa725bd7e",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "L&T, Torrent Power team up on green hydrogen, starting with IOC's Panipat refinery - Industry Odisha",
+  "m": "Via Industry Odisha",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-10",
+  "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRjVhS2lsS2NBV3hCaHI1emJLdENna2NuQVg1d3lCbHVTdkc1UmxtUVJ4aVpsdmVlZXpjMlA2RW1xdmZqLWkxanhjSnZWelBxT2xqdkc0RzBid0xIZzI2TEU3Y0ZjQmlGUzlsTDFBSTkxUG1nQnBUanl0eW1HM3BoYnhNR2pDaTJHUk5KWnJFbnh1amZsdDhCTnRVQ2k3Qm1UMEtkUEtsa21DVEt2YWVXQ1Rab3o2V094VmpKWA?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
   "id": "neddc9bb3fd",
   "c": "Government",
   "s": "EV",
@@ -8915,6 +9027,20 @@
   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS054R0FsandnVjZNTEZ0cFJULUhNOU54Qnl6MTROSXY5T2tORnlCUnJYTmtCWEZSb2pVVG9ZNlZmdUN3TWRuWUlBSWJCU3pfRWRKdXZNSUJUWHRkRWRlend0MU1MODFYVURVY3ktNTgyMUlSbVBjMnRwTG9EMWhhSHVjLWljOUtCUjQ2aFpId21KQmoza3NoZ0lKdUY5VUFkR1RhYXp5MXBtaE54Ry1GVE5BLVppREx2VWE3Q1EzTXp6cEJkOVZvMVdnSl9zR1ZHY2VMQVhDZzRMUUdzOFRlMDBn0gHnAUFVX3lxTE1helozSHNid0M1dXhnYzFtZ3NkeDBzOVctcDhnRXJiallVcnBHaThzaHZ1eWZaTnVzLWUtVzBZdEJCdjAtbHY3R1JfaE1jdmdMcFJuQlpUYUNqbTBYLUlzVzRKQ09vQXBiRXVPLUVCc0FGZ2FqdDRMRllucnN4VWx5b2ptOGlWcXY4bThySE9FMFItR2JySjFqU1RsWGFxYmIwWFI5OEtTc0Z4dUFERXRidkZZUFgwT1k5alNuaTZKSmxrM3FNTE1iUDRWVHhSaFBsVXRoc0tuU2h2VUU5VFJnYVE5NHBsSQ?oc=5",
   "g": "",
   "src": "GNews: Cabinet approvals",
+  "auto": true
+ },
+ {
+  "id": "n119c36e748",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "Singapore to start receiving and using green ammonia, hydrogen in 2026 - Singapore Economic Development Board (EDB)",
+  "m": "Via Singapore Economic Development Board (EDB)",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-09",
+  "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUUhFS0drUW5oV3ZrUHRMWXBXbzd6MjdjejNVNHhuVF9WRWEzdzhpLVdOTFQzLW96blBhODFpTXhQNUI3V09JNTlxTm5zZHZ1ZTllZlJ5UmRvQzNIcnBRa29sQmdHZ3BESG85RnVYQW1xUV9EcnpLTDN1S0xLVHZvUVNxM09rN3RwejNINVNTNlZmRFM5Vlo4MnNiZ2NueE8wT3NaOG5TWEtzalZyZkUzMzdjQQ?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
   "auto": true
  },
  {
