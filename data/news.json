@@ -42,6 +42,34 @@
   "auto": true
  },
  {
+  "id": "nda831d8925",
+  "c": "Investments",
+  "s": "EV",
+  "t": "India will buy most of their coal from US: Trump - The Economic Times",
+  "m": "Via The Economic Times",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-16",
+  "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ003NmFzRFdtRHZ1aktyTzhrR1ZRMktnX01zNGV6YkpHU0p6V2JSbW5JZ2VXMkpDTi00NmVlaFE4dGtKSURybE9sb0QzZUwtTEpuYkhPcHp4eTJRTnR6RjVSOEh2SGt6WVE5a0JuS3lDaXNmTmFaNm9fRFh1bC14UUNEcXVPVl9DaktIUUtpWWEtRWRTVnYyNzNGc1d1QWZDNjJDU2M5SEotbVlkWTBaRGJsWWlLZWdVRHRSRU14di1uaThjMHJVUDJ2M1drb0QxN29SU1JB0gHbAUFVX3lxTE5tYVRtZXRZNmctU09pdEh5U2U1S1lvSFRySW1yUHRjVFd0Y3V5TDc4VDFBbG1NRzZTYW5pa2FDbmk0Y1FlRldqdHlabUZZLTRIeGdSbXJhblBBczlVMjZlMjlvYUNRMjl2Ql9ZLTJwZEtuOXNCZC1oOXk1MGU5Y2Fjdy02UkVSaGZUa0Y3UW1qSmZoWTZfcEVFanJRYS0wUVpIYmhWbF9IUDQ1b0JUQ0w5ODJqZER5UTZpNUZzc2duLURpZzl3cUJsaWVUM2dzU2NOWVdhU0NGQ1BvUQ?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "n80fc9d6666",
+  "c": "Infrastructure",
+  "s": "General",
+  "t": "BCPL Railway Infrastructure rises after emerging as lowest bidder for Rs 18.63 crore project - Udaipur Kiran",
+  "m": "Via Udaipur Kiran",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-16",
+  "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1luRzRPRThCZnBleXlnc1FWT0ctS0QzQWlCamE2dzYzUzR5akpzUDlwTDhYRk03NlA0S0Z4TkF5LWhKSXplMmdoM2FKSi16TXNWTURnT3pwME82YUR5V3pfNjJCQ1c1SzBVYzg4YVB1a0hzNXFmQXRJNXdlbVVtQ2drOFVWZ0NfajlTRkR6a3JRdDFxbmFadFRnYkNsWk1SMnNkMm40UmpGMUhZNDlzZ2tUc0VYU3lYZlE?oc=5",
+  "g": "",
+  "src": "GNews: Infrastructure",
+  "auto": true
+ },
+ {
   "id": "n2db421a7d8",
   "c": "Startups",
   "s": "General",
@@ -1045,6 +1073,20 @@
   "st": "News",
   "d": "2026-12-15",
   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ0Z3cnF4T01QOWFVbnBZSUxVbGFlTnZxNWNCZENtV0RHWmVkTG5URXEtaW9fbk1KMnozSmwyV1UtbnN6QVBVWkZ4bVJHdndETlFPMDJCMjNHVkxTQm94LUJyV2VZRS1DaUs5V2tHVVpfSmlESzBIM0l6Q3VOLWVIN0VocWxFMURmVmU5RzFSMUhiVlM1YkkxSUhvU1l3MVV2bmpJQnFkVXh1RkUxem94bmVnODdmTkJGZnZ0RGRWTGZyNVZnZzdJ?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "n317621b0c0",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "VOC Port emerges as green maritime leader with 45% cut in carbon emissions: Sarbananda Sonowal - DD News",
+  "m": "Via DD News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-15",
+  "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR01ZdEFENnc4ZGdMd09BODExekF3R21GTkd0NlNtNkRMaUQ1NG5HUFBLcXZJSFN1UW00V0RvZzdXQjFsU2JsakdIQUJUY2U2MXpvQ2pfVG9ESHdjYlNLTUhJcWFDVXd2ZEZkdGp2ZTA4ek54NVlPQ2J4cVo3TGNOMElDTzd1dTRjOF8yZkhqVDVHYktVOXVWc05tTVBzSFljU28wVXUwSVpTakUwTEYwU3lCU01VSkpLYlE?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
   "auto": true
@@ -2573,6 +2615,20 @@
   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc20tVGF3eEJCWXluWWRVZjdrMUVoMGV0bV9VSkJkRGpzMHJTY2NKYTVIcUk3Tnl4al8wOW1pcmZYdVo0MHBCNktrN3NjRWhONkJPRTZCeFNqR056SExhTi1MX1o5aXU5QmdUR1JmNnZwNklILUx0UDJhb3ZoQnJZR19fc0NLdUNIeS01TXZRVG5TbmpqU1RmeURzbFhYVU1FMUdoMFlZbV9GblF3b2E3LU5fRjl3Q1ZiLVdRWUZYVkhfNVlBOHdLWThXWTU2YlljaGwzN21lRnRwWGtpT0FtSmE1anpTYW1ZRC1VY3JESzFpanlOVEJjemFtZUd4RTdJ0gGAAkFVX3lxTE5zbS1UYXd4QkJZeW5ZZFVmN2sxRWgwZXRtX1VKQmREanMwclNjY0phNUhxSTdOeXhqXzA5bWlyZlh1WjQwcEI2S2s3c2NFaE42Qk9FNkJ4U2pHTnpITGFOLUxfWjlpdTlCZ1RHUmY2dnA2SUgtTHRQMmFvdmhCcllHX19zQ0t1Q0h5LTVNdlFUblNuampTVGZ5RHNsWFhVTUUxR2gwWVltX0ZuUXdvYTctTl9GOXdDVmItV1FZRlhWSF81WUE4d0tZOFdZNTZiWWNobDM3bWVGdHBYa2lPQW1KYTVqelNhbVlELVVjckRLMWlqeU5UQmN6YW1lR3hFN0k?oc=5",
   "g": "",
   "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "nc38c383295",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "Uruguay’s hydrogen production talks with HIF Global move closer, but a deal is still not confirmed - Hydrogen Fuel News",
+  "m": "Via Hydrogen Fuel News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-14",
+  "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcjNEUTRfTTA2akRVMkFIYm5LbG9sRnlGUVBWVnhBYzQzTEdKVW1GRXMwZEZPMVFrTnZsYWJrUlhsRndVcHZxX21sNFhzUHpUQVdPaG9pV3NWOUY4U0x5UzZIM1FNUVIzRnBleGxMeGpsSVdoSi12cVV4Y0l5Z0EyUHFleS1oZHpHMGVrT21MMlotU1BQejhEdy13QWJLUkVVZ01PYklBZ09KWmJsRmp1Y3pzLWJPNmpIWm1jNUZfdw?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
   "auto": true
  },
  {
@@ -5315,6 +5371,20 @@
   "st": "News",
   "d": "2026-12-11",
   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ01HM29RR3dtZjhTV0hBcWdrMlRiT1dEQllPdTRkd2VLOHkycG0tbmk2WWJ6R1dvemEtOWJPbXBvVjZMV2tIY0tWU1hnTHhxZGVsYzBxOXZEcGFmMnRtNUR5NlFsdTlnLVUzLThRcHctaWFQT3VhLUN3TldtZVVzNEpwVFZKc19JdndRaWU0Rno3QWtSeEVTcFJPNnh2TDZDSDc4X2xDVFIybm9kSElTTmRWY2VudUNGd0d1ZV9pMWx0aHNYc1NiM2Nab1hxRmNyU0Vvd2NGZHpGalVELXpMVUpGM180QdIB6wFBVV95cUxNSmZpVDc2SEo0MU5GOFVadVJmbjlMMDN5LXlUVWI4cHBmYWNnNUFvb3RYbERRb3lNelpDMDE5QWxBRzF5bEZwNlRtZkMzYkVmVXFQVmVkQjdYR2JFNl9OS0ZuTXhKeVlWcVdoZklnUWYyNDd4cmY5THZaYkdudk91b2Jwc0dTUVM4UVRua05feDA5WTZLcGVnZ1lLZURGQzJrQm9hWnRfV2d5bUhZMkc5cHM2ZXVmQVVGajZMVzY2NkphbzdqdmRDek9fU3llcDh3TDg0VktJOUhGT2czcmxVLUY5WTVZT3QzQ3FZ?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
+  "id": "nfc6bafa23e",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Carborundum Universal shares zoom 13%: All you need to know about its $141 million semiconductor foray - Dailyhunt",
+  "m": "Via Dailyhunt",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-11",
+  "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMGdMVVBFOGxPV2JsWXBtNll2MGY1V3ZWQTlHcVNlZXFHMlh2eWpKRFRKaFpud0JPY2tQckVmemVIbVEwODUxdGNNRHJOVUVjMDJFeldXT0NFU0pWZUt4U2lTV1pCdzZQUkRla25EbFEwb2liRUExM3hWM2dpMElXbVFYQWcwdkhFcnNGRnpkc1UxQS11SWlVOHg4dEFMOFFCdDB6cFk3RG8wcXViUm1nTW1QOEgwZWJuTlRPRHV3UVVzNGxKeTdrWmZNbVN4cmRMXzBmbVM5MTlaTVRTbHdaQTNaR3hBZ25WY09Qd1ljTEZFd0cwVE9qMDlwNXpfT0RVTzRrRENYQjFseVJm?oc=5",
   "g": "",
   "src": "GNews: Semiconductors",
   "auto": true
