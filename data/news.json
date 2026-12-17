@@ -3514,6 +3514,20 @@
   "auto": true
  },
  {
+  "id": "nf3635f25ee",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "TSMC Plans $22.6 Billion Texas Semiconductor Fab - News and Statistics - IndexBox",
+  "m": "Via IndexBox",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-16",
+  "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQejBsTmlkVXpZNG5oZGZYbndDVzdvWDNpN295djlEZWF2UmpVMjIxMGNiRXJ4bDNWU1lwYTZuaGlQbjEtWkg4anN2bHBRUWkwLXNMcWd4NFBUdUtGbWlVVHhwLXBQclVSLU1icGo4Tks1RTRMQ3dpenFkSEpmNGEtRmNDY0dVdw?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
   "id": "n2db421a7d8",
   "c": "Startups",
   "s": "General",
@@ -7039,6 +7053,20 @@
   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc29CdTZhbmY0eXZsOXdXeXhiR012TnlxQ2x1cTIyMnp2ZHMzSzVqYXhncVphb1h4Mi1EcVRpRmFjLTFuc2xMN3VDMXBYa0FmU1doaW5DaDZsTV9KWEt1d1pYZlpIbkZscDVILUE4QVczN0FNWGw5ZjFhcjBpMm85ak9XdE5xQnl1T2VjaTVUbDl0QmZoSm1RemZPMUJkSEhWVmVud3U1a2Y5eE55aWxlMjVtakptNHc?oc=5",
   "g": "",
   "src": "GNews: Infrastructure",
+  "auto": true
+ },
+ {
+  "id": "n8a49c491d1",
+  "c": "Government",
+  "s": "EV",
+  "t": "Electric Two Wheeler Manufacturing Plant Setup in India - IMARC Group",
+  "m": "Via IMARC Group",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-14",
+  "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzFzYkFxNG1FU2FDenRBaUlyVWdiWlhpelJRX2UxSzJoMUFtb0FuTW9YTUN3dFg2dDFWXzR3NC13QmZhb0VVWmszY3NDY1pld25xeGhGYXI3OTFBT2VBNEVDcGdSYlJ3X25QaEZuTE9ydnRRZEhlenFDeGhsVjJVRk1UR2E2UUc3THB6cmRBUEt2Y3J0UTBn?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
   "auto": true
  },
  {
