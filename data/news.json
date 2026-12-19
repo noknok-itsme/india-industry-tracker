@@ -56,6 +56,48 @@
   "auto": true
  },
  {
+  "id": "na6400b2512",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Local production of several chips designed in India to start by 2028: Vaishnaw - electronics.economictimes.indiatimes.com",
+  "m": "Via electronics.economictimes.indiatimes.com",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-19",
+  "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcjI0LWxaSEtWVVB5YVFNVzE3a0dDenloLW1qWXpuOWxkZDF1Ri1vRmNUTWdxLTYzcGFzckNhd1F3SUpCU1didjBwbHJEU2RCNF9tOFRZYmoyX0FRVW5iaTdvejU2OTYtSWtjRVpxU3JrSG9KNzU2MzU5ZURmZVJTQTVEZXo3aWw5WXY5a1hMNjAyOTlDWnIxT3VMMk4ySkRXTEstNUdxU0tJYUhoUUY4WGkzOURsV1EzQVFQeF9rWDdpSS1sdmNZQ0RIZFBXREZnMThmU0Z3X2lNbzlkZXFueDE3elJKc0ZWYVRiU0hJYm1FTDDSAfgBQVVfeXFMTjAyZTBuY0JRbmRIYTU0d1ZtN0ZiRmJIeUY2UnoxMHJxVUxJc0hSS0NDWi1EelVjZC1HZ091Y093Z0dQZHg1MW14QUJvZHB4Q0k2b1dLckxDc2thcjRVUHk3ZnJkcVY5Mm9idG5JVEE4WXhBYW1wSHE1TXZwNVBzTU5pdFJiQXFCWjlwZy13b2l0dDA2TVRsUzd0Ni0tTW81ZXREbi1QUHY4U1otNjU3OHhzUUo2clNkeEZhNW9ELXV5YUVzNnFmNm9LbWFpcnU3ZmJuZDRnbWlKZUZXT3dyQjlNTGV6dXlTWGNQRlhnZS1wY3luVUh1Tng?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
+  "id": "n426dffe1f1",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Microsoft sued over technology used in AI processing chips - ET Telecom",
+  "m": "Via ET Telecom",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-19",
+  "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNWmNsb2wtNk92ZFhOVnRseWhNYXZJYkhIODJSZ0VxSXJfbTZEaVNzOWR4bFhVaTBIWERWV2d0OEZKUWw4bWJ2VERpaFVvRUdpWVhjekpnMlFsb3BaNVRiQUdxbG9rOWtIb1VHbU5pMGprcE9WQlp1WnNSMmJfZDdOdTlEYnFTTEk2R0poYzNzR2Vqek0xdDI0dDlqVXVPeVE3Rjk3Vi02NG5KdlhEdGMwRGdQTy1NTmRLZlA5MnZCa19zNVhhV3JGeUkyT2d2ZWsxV2EyN19iYVdNV2JZdV92MEdMREtpSWRYQ09ab0x5NlpaZzJtVmJYdDhmUl9fNk5jXzZxQ2RZbXRjaDBD0gHKAUFVX3lxTE1nTjAxM19ZMENvNGNvYW1Rb01yQnhaWGZ6eUx3UUJ3dFYxRUNEdW1waTJsMzZSYnZjb09uczlndHhJaVV2ZFpfb2FaTnVuV2YzTlR5d2djUXVudzRHdjZLS0s0bUpuYTFCYzVkU25hSi1VcU5XOHNSb1ZIazVTdDZVS2xvM3RoVDctb0lWNVUtaTVlMkRmTVNHS3FWOVhCZXhDZ1hHYTR2amItbmwxc0E3YmFMRmRsSTBCOGJvSVhBOFFfblBGTzRoOWc?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
+  "id": "n3554b6db7b",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "NTPC to Set Up ₹1.85 Lakh Crore Green Hydrogen Hub Near Visakhapatnam - Hello Vizag",
+  "m": "Via Hello Vizag",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-19",
+  "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdTBBTTdCNEtlZ1ZKMS0wMXBxZGtlSDgxQTF6cUotazlubDlla2lFOWdFSzduWXc0MFZRM2E1TTBRT0QzYm5tZVRFNWQwYWVpbU5TWTJ2Y1FwUW5tVHFXS1hRU005V0tteEFVXzhyaWVFTk5mUlprWjFmV0lOemN5V01KRTRmUk9oRlFPVllNQkRKT3NOYVcwclZLd1Y?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
   "id": "nf12fc9769e",
   "c": "Investments",
   "s": "EV",
@@ -1691,6 +1733,20 @@
   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaWpRZXFobXdtQjh4WVBtdXp5SjZTbGtGSnlEeEF4blh2LWVkd0RoNmtZVlMzcXZOWUlGMW1DZkxzYTcwRGZ5UklSdndDdGNkR1JCeFhpMnVfNnhnM0FoYldPRzZVV3B5VEs0eE9Ob2VLSXpPbHQ1Y2Z1VnNKdVg3TFV0dUJrSk5xM2ZFNGVTem1mQnVIWHlkOXpnbzc3TUNSVTVkUFEzUzU4RkJyWkNfSFpzMlhDUWpzZUI1VGdmS3JEZmZsNXUxUjBRVjRWaU5pLUV4THRuTEY2Q1JkdDd5akVqcE1YYUZTNXfSAe8BQVVfeXFMT21wQVFYU2ptRW9JeEZzQmh5MXJfa0JWQlp2azRuUkROc0tjdU95dUJGTU1FZktJV2liUktTVGJCWEd1ZlBUWUEtUEtZLVVoTWJkLXVLR1lzRG1kZ3ZJQ2FUT3pJZmhlUzhLcEtiVHM2T250aExZSE45YUxfZEhoNUh3TTVYTzRrR0NmY2lTQ3Y4eW5oMnlENjFzUUxHT204Ym50UjlzMVpZcEwzTUUtTjROc2dTQnpDQ3YtVmJnRzhUa1dlWElkLWJBdXVQWV9xRDROd0tBWmN2X2lFcTZYTllNSWFNQll4SmJSX2dKalk?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "n6ab798c9f7",
+  "c": "Infrastructure",
+  "s": "General",
+  "t": "Andhra Pradesh Investment Promotion Board clears 19 projects worth Rs 1.20 lakh crore - The Hawk",
+  "m": "Via The Hawk",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-18",
+  "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR1QydHVaTXlpdUR4eE54M0N0N05UYXQ2TEhST3YtTDVaM1NGZC1vWjQtTXo0alNVNmVnYW5Jek85V2J1YnkyR1hxejZSX1hSWTFndlpMdWM0Y1gxUmU3bEFWaWt1UGt5SGNXWlNVTGZoS0FTbC11YmNRcWFwSW9oVlotcmllbW14SVN3N3g3aDYwaTdXWjczN1F4SFVERTYxV1VKTmdYeHZ3NVdneGd1dk93LU5jbTJRYXJyLU5zdVZvQUFzeWdDZjhvUjVlMGxNRWdyZnIxSFJ6UQ?oc=5",
+  "g": "",
+  "src": "GNews: Infrastructure",
   "auto": true
  },
  {
