@@ -574,6 +574,62 @@
   "auto": true
  },
  {
+  "id": "ndc91f2703f",
+  "c": "Government",
+  "s": "EV",
+  "t": "Over 50% Spike: Delhi Crosses 1 Lakh EV Registrations This Year As New Policy Fuels Demand - NDTV Profit",
+  "m": "Via NDTV Profit",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-19",
+  "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd2l5VllIUUhHbUtUUDhSTGFKb2VMS1VScEplX3k2MmxMWWhPMUQxcHBTM0FyaHNjV05zYXdQUkZGNDVMWFVlemxuUUJtQm9FUnpPX3RZMndjSHVzQVM4M1M3N21RQ0FVNkRDc1BxUWlWcUlIMzdzTFZwWUJ3YnQ4VjZJWVB6d0RhczBrbDh1UDM0ckVidUhpQTdJQmRYN2taZkNOVVlBcnlFU1h4ZmY4MWh2YjVFTWZpcTBybV9qU2xjOXU0UXVCdkdR?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "nc5bb4f4d77",
+  "c": "Investments",
+  "s": "EV",
+  "t": "Schaeffler India suspends operations at part of Talegaon plant following safety inspection - ET Auto",
+  "m": "Via ET Auto",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-19",
+  "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObTFQMVVqQnNETnhhWDEwZXZpdjZZVHlWdFlscHdKM3o2QklXc2N0VDBVckZsbXVla19aYnF4UzRFVDkzdkUtZW5qam9NV2xKYml1cFNCcWlVZ09hSUs0Rl9ibjdFb3E4V2FFd244VTljamFZNGJMOGdCbWQ3SnUwNjRwZld1a3ZCLVpUQmwzenhzemtPLU5TZV9JZVdtSUpBcG5RX0RNUGtWSWpJSEdkRXVpQTB3Y2xZWV83NC1kbUhHUGIwbkdqZXVjZllvN1hmenBrOEI3ZVdJMU9yaXlqRjFUZ2RiY3NXZVl5TXlickpYT0NCRWfSAfsBQVVfeXFMT0t1RTd5OF9YR2RxVjJUWEtJMXJvbmYyMWcwNDlsN2ZjU2NNZW1QM3hGc0FtbW9DUlJHT05oUjBUVGVYblFRbU9wMk1WTVRraW1lVmhjV1l0MlhFYklZSEd4VmRlc1FwMXZyS0N5N3JxZEdibUttYTNXZVRZRHNWSVktdlJoRW9PSFFuVGZfel9WYnhVU3BKNTh1Sm5QdUx0ck5OWHNVTHJnSDF4U3AwTlh6MFp3TlBERFMzUU90ZExWZW5tRFVpVWMxVDRVS1BNekZ0THBSVkZ3VjZ4U3RSejNLRDJ1QWVNbmg2Wm5aTzVvVXQtWHRpZlloWG8?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "n26aaea036b",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "All Around Polymer Drives India-Arab Industrial Partnerships at Bharat-Arab Business Conclave 2026 - www.indiagazette.com",
+  "m": "Via www.indiagazette.com",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-19",
+  "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb2tHS3NuRk5IZDB2cDFvUmxIZGJHUms3MmRBUnVUd2lPMGw0Szl3aVIwcjhQRlhQV1FBSGo4U0x5RWk0bGkwc0h2U1d3akQ1SW5FOEFXWXNxeXZSY0FQTXBSZmxUV3drT052bDcyb2xjbFNCRTVxQ2lFYU9SODlqVm84akdFSEFRVjNWcVBhSlQyZE5rY0dzUmlDcDRRU1dVaHhiOUl3VzFoTTJPM3hnd1A4WnFrOG9NM0dveHNIZ2JvSlNiUmhVZWl5REhsVjdQcjl5RUVEcXdJZw?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "n7cce89d4b7",
+  "c": "Infrastructure",
+  "s": "General",
+  "t": "1.20 Lakh Crore Investment Across 19 Projects Approved by Andhra Pradesh SIPB, Led by ₹1.03 Lakh Crore Data Centre Proposal - Prittle Prattle News",
+  "m": "Via Prittle Prattle News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-19",
+  "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWXlJc21yaHlIbmh1TWZBb1NQNHcwYlpkY3c0RHNWQjNCV25aR1R2SnU1TjhVOUVFcXprVWQ3c1YzSGE5dmdudnd2d0RNa1V5UjdZTlhRRklwUEdfd1haX1psN1Rkemx4b25fVXJuMkdkaEtHSm54UFcyZTJadDZyT2ljaTF3Y3FGTm55bVV4cFdmY0RHNnNlM2pLQ0RZczdfQ08td3NSQVFyWDlpM2hXSVg1SjhPZmFQcS1kUS1YWmM4c1dpRVJfTzVn?oc=5",
+  "g": "",
+  "src": "GNews: Infrastructure",
+  "auto": true
+ },
+ {
   "id": "nf12fc9769e",
   "c": "Investments",
   "s": "EV",
@@ -4480,6 +4536,20 @@
   "auto": true
  },
  {
+  "id": "n1c89110d4e",
+  "c": "Investments",
+  "s": "EV",
+  "t": "Tata Motors signs MoU with Gujarat government for ₹4,000 crore Sanand plant - HT Auto",
+  "m": "Via HT Auto",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-17",
+  "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVVVHQ203SnkwclJudFVqa2NuYlhMUWMxMHdWOVoxWDR4VXZrWVNLZXRHb1h6ZmxyN1haQjhhMlBqbExlbWpoSWdGdU5BTzUzZkk0amtVaGZVeDJqSW1uNVA3ZHpsNzVjSnB0dTQxcWg1MjdWMndhMGpGWVZRa1ZTWUwtcGhMaWdSbGdFbUVnNFU2cVRqcVBRNHBRN09lTzNVdVhpOWl1bFRKdEQwQ3hHclViYVpzY3dJaE9SQlNvMUxyUjFibEtITGR3Z1BZdWVWNDd0MTVR0gHbAUFVX3lxTE4yd3dUVmxvTlpIWHlQVjEwdGpLdzNPMWY3emJGMWxuZWFrUFpiTFAwYWZqNy1VVzJMaXl1NWxOV2dlZkpJM3BpM3duVHZjdzRHV21OVjZzTzJQREVWVkppVGQyVlBsRnAyYlNSOVRjSU4waFhoMVAzYkQ0dVVJR1lwem1FSXVYU1pYUVRYNU5LUENDVmRFbmZaLWRtYVlJZmdXRDNSQ3RrTWNyZHlsTHhCbTZaeTR1S3d2ak05ajhQcGxOSEphWFJWZ0tCdjJpc1k1c3BiUlBWWjAtcw?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
   "id": "n17024b063a",
   "c": "Investments",
   "s": "EV",
@@ -8246,6 +8316,20 @@
   "auto": true
  },
  {
+  "id": "n9f9a496b04",
+  "c": "Investments",
+  "s": "EV",
+  "t": "Iron Powder Manufacturing Plant Setup in India - IMARC Group",
+  "m": "Via IMARC Group",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-15",
+  "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkkweWZrSkVjRWtsUzRGVFEwbU0yZnZOOHBTcDZrVjhBR0Z0YVQtWkxDRzl0VGZOWkZ4RHBRMG9kX2F2c2hudmlfb3NzOWpSSFRsVWd4cDI4R0R0TjVPNW85Nl9qbmE3S0FqTW5uaFU4Zk5VNjhRN1VEVy1tWHRkRExycnV0MnJhTTNB?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
   "id": "n9fdab2bb1f",
   "c": "Government",
   "s": "EV",
@@ -10483,6 +10567,34 @@
   "u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNaEluTEdQbXNncWI0cnFSRm1UMlhRMENqVkhPWGZJR0dpMG9KLXN2eXhvQ2VZa2cyTVl6V2ZpdEFGWlVKOWE4MmJPLWdJaUZRbzR2Nm5sMVJNNENULUpITGUwYWtiZnVGU3p5TDA0RUZ4SFdic0djRktVLVJoUEh3MWc3M08xQW50QVpUMUNLN2JYWVJOWE1UUUNRakRWR0JveUFjUjR3NnVIcUJiT19yX1F4YUVSUUNJOGFibWlYX3pvLWFWZ2VfUndHeFhzZVU1VFFGQzVfOTBoWVNkVG5LSlJBNVZMTlU1YnlRTE4wd21rYXNMN29tMUxLVnFmdV8xdFVzNWQ0VFJPZ1dEQ1JnSExoY0pBUQ?oc=5",
   "g": "",
   "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
+  "id": "ne6f8ea3118",
+  "c": "Investments",
+  "s": "EV",
+  "t": "India’s first rare earth magnet plant opens in Hyderabad; Midwest Energy plans Rs 2,500 crore expansion - The Economic Times",
+  "m": "Via The Economic Times",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-14",
+  "u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNYkJyQjlKNVA0cWJPUVV2UFB1X0FaTTZsMVJmeUlMMUtZbmV2NVdMZlRrcFBHaEtBelRUX25ucGN3SHRtanUta1Y3Mjh4c2J0REJvODRXTHhSQndfSEs2SkwzRGhHM3BGQUtiNmZsdW1SdFBLTVdwOWlrOGptYVYyYVoxYkFWV3Q4OHBPbnNjSkVBQnZSNm1sbmtqcTFDeHZ6NE9sNzN6alUtQ2hNQlhFNHpYUF9zTEo5SGZFSERTaGdabVNfMDhTVmJHZEZWRTZYWE5YOXhER1R6bXFXTENLS0p5WjdualZDTm9ydXVydlg0REVqNFJCMXlvbm84RE4yeHMzQVZUUWpoVGt2UGxXWUg4eGRnNVhQ0gGeAkFVX3lxTE9PcG1OQURHNG1tcGdEV1JNVnA5c0FUN0YzSDl1b1BqdUNCcUQtbk5BVEdSUGRmU3p2bEEwdEdzUDdndzhGNHY5SFhjTUdsNTBFOGpqOG1pQWJOYW5NMkJMa0YwYXlqd2QyV0tmYTQ4NzNCSVNqQlFmMm53UU1rZ3RTTVlQSjh5WmgwOXMwUFhGVW1VMmxGcUUzNHdYcm9ubmJYcUlxVHlzZEhKUDlVUVcwWGZVWXU2bk4zTlJzOVNCZFk4NTFRLTJDcUZ3VnlGM1hmZWxKMjYzVHdKODduU2Y3YjFMYkluZlNCbGcxcU93UjctWS1JUjY4UlV3Q0YzNkZ0ZUxRbTJUY1Zjd0o0RHRIYmNiaGdRT09CSTZWTnc?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "nae02e03556",
+  "c": "Investments",
+  "s": "EV",
+  "t": "Cables Manufacturing Plant Setup in India - IMARC Group",
+  "m": "Via IMARC Group",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-14",
+  "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ3NYS3FNSlpSc3lWYzFkUi1iWlA1RExPTVZfOUxMcXFTVktFZGtBUHNiQUwydERjT2hPYzFLMDdCdnRKMUlKTkUyd3FhNWlIbWJqa0I4U1lNWk1iR013Q2tYbEF3TUdVT1R5VjE3Z1c5SWs0LXE2T1l0aWc5UmFEYUdMN2g?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
   "auto": true
  },
  {
