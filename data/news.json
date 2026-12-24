@@ -1330,6 +1330,20 @@
   "auto": true
  },
  {
+  "id": "nb5672082c6",
+  "c": "Government",
+  "s": "EV",
+  "t": "India’s EV retail sales surge 74% to record 3.33 lakh units in September: FADA - DD News",
+  "m": "Via DD News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-23",
+  "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFkzZmhtdk5oRDFxUmIwYl8tZ2x6em8tSG4tM1Z6TjhKR1pNRm91b2R4M3pvODl4dzBaaWVqazh6UXhmWmdVdVFEYlNnR0VlNTBmZDBoYlpYZ3VYSE1JdkI3TnNtUU9ndlJrRDJuUzhDWThzTmNhN0Vza0t1UmYwR2dqQW14RlM1dHFObXNjN1MzTUhuQ0EwWGVBVmlESmhDd0g4?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
   "id": "nd5fa5818b0",
   "c": "Government",
   "s": "EV",
@@ -27982,17 +27996,5 @@
   "d": "2026-12",
   "u": "https://www.entrackr.com/news/soket-ai-raises-27-mn-seed-round-12856725",
   "g": "DRAFT: Most of this seed is compute credits, so GPUs are the bottleneck. Possible gaps: Indic datasets and evaluation, cheap inference serving, tooling for the 12 model builders IndiaAI selected. Conversion terms of the government money are reported differently; check first."
- },
- {
-  "id": "c21",
-  "c": "Startups",
-  "s": "Defence",
-  "t": "Raphe mPhibr raises ₹200 crore Series C, becomes defence-tech unicorn",
-  "m": "Noida drone maker (surveillance, logistics, swarm systems) raised ₹200 crore ($21.6M) at a reported $2.25B valuation, called India’s first defence-tech unicorn. Says it has supplied 300+ logistics drones to the Army. Other trackers list slightly different figures. Reportedly eyeing a $400-500M raise in 2027.",
-  "amt": 200,
-  "st": "Funded",
-  "d": "2026-12",
-  "u": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
-  "g": "DRAFT: Check which drone parts are still imported (motors, batteries, cameras, comms chips). Component suppliers to defence drone makers look like the gap."
  }
 ]
