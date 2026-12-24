@@ -1,5 +1,33 @@
 [
  {
+  "id": "n2b8b253997",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "India’s Clean Energy Transition Emerges As Industrial Transformation - Sarkaritel.com",
+  "m": "Via Sarkaritel.com",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-24",
+  "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd3dOSDFIVnR6aXM4UjA0QVJPaGhjRHJqNzVUR3JZNnpIUHdjc1M5aXJnLXc1YUt4THNyNjFVNnZtWTM4a1pYTXI2Y0ZBZFZSd0dWdTN2NTBST1Q4dmxCd0ZYcXVVMkZoM2Z4NHFHVlczUUY2Y3BaTGl1SWFtSnE2U3VMT0J1SWtmelpB?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "n21a37516ca",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "India’s Solar Module Manufacturing Capacity Hits 231 GW - Sarkaritel.com",
+  "m": "Via Sarkaritel.com",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-24",
+  "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcEpNUWFmbFdQdjVyb1U1Y1dTOWI4QVBXUUlXWHcxdW5hVWt3ekpCWGdxT0gxTUN1MWRDaW9ybGZsRUdnS3VzaWpJWF9yTWRjSVU0QWhpN2VpdFdDQVhXTS12VHNBNFRDd0JUQTVoN2I5cGU4aEtRUWtia1c4Nk9nTzBB?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
   "id": "n87f25f68c3",
   "c": "Government",
   "s": "Green Hydrogen",
@@ -27960,29 +27988,5 @@
   "d": "2026-12",
   "u": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals",
   "g": "DRAFT: December is usually slow, so one strong week is not a trend. YourStory expects full-year VC funding similar to 2025."
- },
- {
-  "id": "c25",
-  "c": "Startups",
-  "s": "Agritech",
-  "t": "FarMart raises $35M Series C",
-  "m": "Agrifood platform. Round co-led by Impact Fund Denmark, Orios Capital and BIO (Dec 3), per weekly funding trackers.",
-  "amt": null,
-  "st": "Funded",
-  "d": "2026-12",
-  "u": "https://launchbase.in/articles/indian-startup-funding-weekly-30-november-6-december-2026",
-  "g": "DRAFT: Look at farm-gate gaps: grading, storage and quality testing near mandis."
- },
- {
-  "id": "c19",
-  "c": "Startups",
-  "s": "Space",
-  "t": "Astrobase raises $75M Series A for reusable rockets",
-  "m": "Bengaluru spacetech led by Peak XV (about ₹700 crore, all equity), with an ADIA subsidiary, Stargazer Fund and All In Capital. Funds engine testing, a first flight vehicle and manufacturing. First orbital launch targeted for 2029. Valuation reportedly near $500M (not confirmed by the company).",
-  "amt": 700,
-  "st": "Funded",
-  "d": "2026-11",
-  "u": "https://www.business-standard.com/companies/start-ups/astrobase-space-technologies-raises-75-million-in-series-a-funding-126112900436_1.html",
-  "g": "DRAFT: Launch vehicles need a local supplier base (cryogenic valves, turbopump parts, large welded tanks, test-stand sensors). Check which of these Indian vendors can make today."
  }
 ]
