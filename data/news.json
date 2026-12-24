@@ -1302,6 +1302,34 @@
   "auto": true
  },
  {
+  "id": "n4c94e4264d",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "Green hydrogen set to play crucial role in India’s sustainable energy future - DD News",
+  "m": "Via DD News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-23",
+  "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNajFDa3FrOTJGb0dac1ZDSEx4c0trX2x6NTlGRkl2c2o3NXRkSHlMMjBZWkk2WVM5UDZwb0ZhaWx3ZVdIUjlub0pkSFdSTXAycGJ6VFI2WTRPMGhnd2FvWXhZazBTZ1NYX3Q5SlVLYWdYTlE0SU1lOGZuS1c0Njh0ME13ZnRrWVUtUHFaMWRlRnVYamJ5ODVqaFM5WWxhNUZtbFdN?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "n00ff5b0a3e",
+  "c": "Infrastructure",
+  "s": "General",
+  "t": "Railways approves major fibre network, Kavach expansion projects worth ₹1,236 crore - DD News",
+  "m": "Via DD News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-23",
+  "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTWJ3MDNva3VFY2k3b1kteFYwUUYtSVN1TFlxMnFEV2h0TDZlZ0RGZFUyekUtemhVcjZpX29xRU5WbmI2OVBJdXdsbHlRaWlLMEQtVEE1MVlWb1JZcENPa1BReTFfbkpoX1J3N09aS0lpbkp2Q2pfd3RNLXJ4UmI3SEg4T3JZdXNobTlVQzkxY01VTGcyN3NjWkZSMW9fM2dOVVJvdFc4M2hMQm9QYVNJS29vb0FJZw?oc=5",
+  "g": "",
+  "src": "GNews: Infrastructure",
+  "auto": true
+ },
+ {
   "id": "nd5fa5818b0",
   "c": "Government",
   "s": "EV",
@@ -3299,6 +3327,20 @@
   "st": "News",
   "d": "2026-12-22",
   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xNU16aDZ2TmNZT1JmV25JU1dTbjdyYjczc2NXNzB5MFFwTXMwelJQdFpXNTBzdFZzWWxKcW5pTEU4djB1Q1FDVzEybjdHRHU3TUJ3VzFxVkpRX2ExS0N2YUoyajRwOUZ4OTIxXzlPS25adTd6enc?oc=5",
+  "g": "",
+  "src": "GNews: Infrastructure",
+  "auto": true
+ },
+ {
+  "id": "n602faa2fe4",
+  "c": "Infrastructure",
+  "s": "General",
+  "t": "YEAR END REVIEW 2026 - Press Information Bureau",
+  "m": "Via Press Information Bureau",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-22",
+  "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10cUR5Ry1ZcU9DUmtNR0c2a1l0bmN3WC1tQUQ3MFVvbUw5LWFaMnpHQmFWT1NOUE5tdno3LXhRWm9oV2luNEVpV1lZQWI1QWVKazdKQmxfT0lGNHFlQy1JZmtpX2RybDN1ZkgwS3ZOdExEVllNWDRUMGlkWQ?oc=5",
   "g": "",
   "src": "GNews: Infrastructure",
   "auto": true
@@ -27952,41 +27994,5 @@
   "d": "2026-12",
   "u": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
   "g": "DRAFT: Check which drone parts are still imported (motors, batteries, cameras, comms chips). Component suppliers to defence drone makers look like the gap."
- },
- {
-  "id": "c22",
-  "c": "Startups",
-  "s": "Clean Energy",
-  "t": "EarthEn Energy raises $4.2M seed for industrial heat batteries",
-  "m": "US-headquartered, India-operating startup. Seed led by Transition VC, plus about $3.5M in grants (US DOE, NSF). Builds modular thermal storage that recovers waste heat for food, textile, pharma, chemical and paper industries. A long-duration electricity storage product is not expected before 2028.",
-  "amt": 40,
-  "st": "Funded",
-  "d": "2026-12",
-  "u": "https://entrackr.com/snippets/earthen-energy-raises-4-2-mn-in-seed-round-led-by-transition-vc-12878137",
-  "g": "DRAFT: Industrial heat is a large energy use and this model is new in India. Look at heat-as-a-service, boiler integration and textile or pharma clusters."
- },
- {
-  "id": "c23",
-  "c": "Startups",
-  "s": "Fintech",
-  "t": "Fintech dominates the week: Navi and slice raise $100M each",
-  "m": "Fintech took about $288M across six deals in the week of Dec 7-11, led by $100M rounds at Navi and slice. Oolka (personal-finance AI) raised $45M Series B led by Bessemer.",
-  "amt": null,
-  "st": "Funded",
-  "d": "2026-12",
-  "u": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week",
-  "g": "DRAFT: Money concentrates in fintech, so hardware and deep-tech get less attention. Less competition, but also slower to build."
- },
- {
-  "id": "c24",
-  "c": "Startups",
-  "s": "Funding Trend",
-  "t": "Weekly funding nearly doubles to about $390-410M",
-  "m": "Week of Dec 7-13: 27-28 deals, almost double the previous week (about $200-220M). Totals differ by tracker (Entrackr $390.47M, YourStory $403M, Inc42 $410.2M) because of coverage and date ranges.",
-  "amt": null,
-  "st": "Funded",
-  "d": "2026-12",
-  "u": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals",
-  "g": "DRAFT: December is usually slow, so one strong week is not a trend. YourStory expects full-year VC funding similar to 2025."
  }
 ]
