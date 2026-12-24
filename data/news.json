@@ -224,6 +224,48 @@
   "auto": true
  },
  {
+  "id": "neabd11d2ea",
+  "c": "Government",
+  "s": "EV",
+  "t": "Honda Cars India to hike vehicle prices by up to ₹29,000 from January - Business Standard",
+  "m": "Via Business Standard",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-24",
+  "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNN1A2UVJfMDNsTVhkX2lGZkRrZ3BOVy0wUjFmVXNiLVB6WEhRQVdsdnFzU1dueUlZZHR5U0QzUV9GMXo4aktwbDBocnplNnNMV3dqMTNka0IyTFN0cm9lR2ppR2NXd3JFM0h0RzhPeWNTV3dlVG5hWGxQY3dLaFY2UUthS05aVzlJX25BVHMybEpQd3ZDcEh2Vk90em9DMTM0M0JMdG9SUmFOVVBkYlNjY01wRUhxNEM1Rk56ZjdDUUlub3VzVTNJVTR1X2NHNF9tc2fSAdcBQVVfeXFMTXg5QWVOX1dpU0h1LXduYV9NOHBBR2VCeWVtcllzS1ZtbnluVnVfeEk2VHdvUDBHd09heDc2RTdGOHZzQWFqRFRqdkZKLWlQME4yN0d4b1hNdXMyN2U5Z1gtZlNGcndDSTFFaHJLeHpzTHpRU3NmT3dkWmJLZnlDUkNIaFVqWGFtWDl0c2NWc3FYZnh5SUpSd0Q5alhtdWI0RmhBY2hsUGRZTmllMXVIRjMzdkxnUmZCb29uV0prZFhLY0N6M2VIMGY5SU9ncVcyRENTZFNoNUE?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "n26d6dafc2e",
+  "c": "Investments",
+  "s": "EV",
+  "t": "Fujiyama Power Systems commissions 0.5 GWh tubular battery plant in Uttar Pradesh - ET EnergyWorld",
+  "m": "Via ET EnergyWorld",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-24",
+  "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdU9hMkZrRlZZdXNHQ1RxWF95MUxCaUJwTHJ5NFNiQ0hCbFBQOEdWdEdZVnFhV0VUSEl2Y25IS0RydkhzUjJ3XzRVNXB6bWcxTzZfNWtJTmdyR3p1UlNkazRhRmFIa3YyRTV2QzkwVmRkRExMNGsyckpCUS1YMlBSZnNCR2ZnWWVxUmtUMGJ2N1hSeFdWVEwtVTBaREVkOGRZdklqQVF4bUk1U05CeDFTVVZrQUFBb3FZcUpHaDVRbU5IbXBUYjJneU44TFJtcF80REpZcFNCWklZSnBmUHFuZXlBaWU1cFdI0gHkAUFVX3lxTE5WSGpmOU5UYU5DX2RxUzRkZUFNUkMxVnhFcmNPeHhPdXk1MnROcHIwa01KSzhScTFmNW5CRkhJSW9xSjNJLTRvY3Jla1M2T0RyM1czdUpKbE1oZmFEeEpHYkVleUk3andZLWota2h5cHA2UDFpN3BzWDM1eW9HZTlaS2ZneXpldXBkVzRibjVuRlB3MnRqYm5FaVNNYlBGYTY0Z2tWVDdqdGk5bXR6UUJOSWg5VkgwQnJFeGVZZ2tDNFdxSWhEaHMyUDlsdnZZSy1nTGlpSWFKS2FNUWEwRmMzbjNwTQ?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "na0df54816d",
+  "c": "Global",
+  "s": "Semiconductors",
+  "t": "Japan’s Semiconductor-Related Technologies Draw Worldwide Attention at Tokyo Trade Show - The Japan News",
+  "m": "Via The Japan News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-24",
+  "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiM1h5ZzlHZnAxVVNLSXBZUnJERmlWSXB0c09NeVVHQ19rQ1VicjBnVzhEdkhhV3NLQVFFYnNOZy1WN1hHNnN4dVdnZmM1aElRNU53LUprcm5TblN6UGJwS3A2NnJDTGh3LVFmZlF3UDFYTTJmMmc?oc=5",
+  "g": "",
+  "src": "GNews: Global chips",
+  "auto": true
+ },
+ {
   "id": "n87f25f68c3",
   "c": "Government",
   "s": "Green Hydrogen",
@@ -27955,48 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaTNUYk11VF9HbmxTU1RiRVE4ZlpjTkpDaVNYRGhVeHlQOXhuNGVSeGJMRzdLQTY4SHlpS3E2SHlHMVRLY25qMVhQUWo3OVhhcERhX0h1aDR3UGdmMTJDVVRpemYwVHNaTEtUYkI0bFFlcTZfZW5wWHBXY09vREFNdUo1Zlg2VEdXS1NuaGpwa1lJR0JaTzdneUlpY3c0XzBnVlJkdmpIU1pZSGNHdTNTMWNtb3lRanNHWm1aSUhfMA?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
-  "auto": true
- },
- {
-  "id": "nd530e65b75",
-  "c": "Government",
-  "s": "Green Hydrogen",
-  "t": "Indian Oil Green Ammonia Push: IOC Clears Rs 16,649 Crore Projects Across Four States - theopenpress.in",
-  "m": "Indian Oil Green Ammonia Push: IOC Clears Rs 16,649 Crore Projects Across Four States theopenpress.in",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-07",
-  "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczJHUzVuQUNsbVhNc0Q0UU9jMXQ1TGMtMlZ0ZDN4SnVpVHI4OTdYRUR3YnNKdW04WW1KOW1Vb1NOZ2ZUSldISG11d2ZXSGpPTVYyVHZ2alpyYWZjZEhBcUFKc0VsZWFXaHpTRWRGTjBldUpkdHhTTXhWS3pmbE1nSHV1MGpkQUdOeTRFTkhBZzVSQjRtUmxrNjB3?oc=5",
-  "g": "",
-  "src": "GNews: Green hydrogen",
-  "auto": true
- },
- {
-  "id": "n6dd6d98ce9",
-  "c": "Infrastructure",
-  "s": "General",
-  "t": "Indian Oil approves 4 projects worth ₹16,649 cr, including a ₹10,000 cr green ammonia plant in Tamil Nadu | Details - Livemint",
-  "m": "Indian Oil approves 4 projects worth ₹16,649 cr, including a ₹10,000 cr green ammonia plant in Tamil Nadu | Details Livemint",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-07",
-  "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWXhpQ1JIVnduWmZXR0NSN0d6aVN3dEZENlBueHBBVzduNEdPRGZ2OGlOa0dMX3VOVGU0TGhwYXB4QXAzemQxMzFpNFRGeFZEb2xpdXZEeGVsOXpRcllJM1pWMmFCUnBkNlRxc0NYLURKTWNSNThTTmJkRGlNTXIyNjZMMGxsVWZLU0VFUVJ0c1FmSElOYlEyYW5JZXQ4VU93ay1RZi1MNlFIQmlKNHJlMVYtZ2VyZFYwN05PSTVXVkFlOWJmVjUwWDVvSmVHRUxJYjlJTVJBWjdRamstaTAyVFJOTmRkOFk5dm8yckFwZFpMUEZuVmtXNWFrdGYtblJGOWRLYmRyVdIBjAJBVV95cUxNb3MyRWRpMWhGUGtIdS1DZnFUSHRRWDQ2WExTdFpmVnlRQnFSMU9nNEo1TFliaTZYbTI4RF9ibXFCdEpMVFVsVzZkUUdHNGpjdG9ueVRBWkYzeWVYRTViQ0tkM0F2dnhXRXFFdlRQU0Z0LW5CWmpseGg0YWMtdjRzMlZ0UXJlU2lrR2xVeFVkaFZ4cmVlMFZfcFFrYzhMdUFCaXZPeWk2Tlo5d1BhX09RMEl4S3VEUDcza0tELTJQYldVOUhFUk40WHZxbmNaVVBsbVc3eDRZVVB6R01nZ0xrb0hDY0dxejVrd0d3WHVieFJXZ1ZRTk82NkFSN0k3V3dGVmctZENvTVZ1UHRI?oc=5",
-  "g": "",
-  "src": "GNews: Infrastructure",
-  "auto": true
- },
- {
-  "id": "na4f162c1f8",
-  "c": "Infrastructure",
-  "s": "General",
-  "t": "Madhya Pradesh cuts stamp duty on cyber fraud refund bonds from Rs 1,000 to Rs 100 - The New Indian Express",
-  "m": "Madhya Pradesh cuts stamp duty on cyber fraud refund bonds from Rs 1,000 to Rs 100 The New Indian Express",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-07",
-  "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZnRRU0dVQVpySDhwUFZFVVg1bkNpS1c1bkUwYkI5cktHbENPbTN2XzNJUDFwRTM5UW9QckJyRGVBRVdvbk9GQWl6ZmpjM0x4bXIycVduTkFoeFFEOWlzSXBvUlotNU9DNTlnSTZXLWpHb18zMzZ2OFRHaDQ4NnByVWRKbFltMkpvQUY2WldHTFZyUzBwY3FXck9oZWNWYjkxM0hQa09rLUxzUHNQLWdqNjV5OFA3d2VHeU4tQlZ4S3ZnbndsNG9hY0xBY3dwaXZ5T0xOSVpfcU9kTG13ZG5JeXpB0gHvAUFVX3lxTE1PVUZjQWhrR0VtSHFocUFGT2w5RmV6clNPQ1pwZHhJWjRFNWZNd1VfM2RDUDFUVW5CckMwMVBfMTNvS1lsSjllWU9xT0pWTEJmeWs4dWN2cXQ1bUNGU1BWRnQ4THdWTkhRVWgzb2Q0ODVvendybzMxRUFucFZRT2pJX3BSUE9EQXVaVGdwUi1aTUhab1J4VkFOVEJqT0kxY25JMkN6bGtsOFN1TXNlN2U3Y3Z4c3BncVdkMXkzcE83N3FMQ2tQYWNNbTBaUzM5cE5zYnFYY0RzaExGOVBCbk1sY2FDak1Zak1UX1E0ME5B?oc=5",
-  "g": "",
-  "src": "GNews: Infrastructure",
   "auto": true
  }
 ]
