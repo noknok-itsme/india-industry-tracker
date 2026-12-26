@@ -1,26 +1,50 @@
 [
- {
-  "name": "Press Information Bureau (Government of India)",
-  "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-  "category": "Government",
-  "sector": "General"
- },
- {
-  "name": "ET Auto - Industry",
-  "url": "https://auto.economictimes.indiatimes.com/rss/industry",
-  "category": "Investments",
-  "sector": "Automotive"
- },
- {
-  "name": "ET Auto - Auto Components",
-  "url": "https://auto.economictimes.indiatimes.com/rss/auto-components",
-  "category": "Technology",
-  "sector": "Auto Components"
- },
- {
-  "name": "The Hindu - Industry",
-  "url": "https://www.thehindu.com/business/Industry/feeder/default.rss",
-  "category": "Technology",
-  "sector": "Manufacturing"
- }
+  {
+    "name": "Press Information Bureau (Government of India)",
+    "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "category": "Government",
+    "sector": "General"
+  },
+  {
+    "name": "ET Auto - Industry",
+    "url": "https://auto.economictimes.indiatimes.com/rss/industry",
+    "category": "Investments",
+    "sector": "Automotive"
+  },
+  {
+    "name": "ET Auto - Auto Components",
+    "url": "https://auto.economictimes.indiatimes.com/rss/auto-components",
+    "category": "Technology",
+    "sector": "Auto Components"
+  },
+  {
+    "name": "The Hindu - Industry",
+    "url": "https://www.thehindu.com/business/Industry/feeder/default.rss",
+    "category": "Technology",
+    "sector": "Manufacturing"
+  },
+  {
+    "name": "Business Standard - Industry",
+    "url": "https://www.business-standard.com/rss/industry-104.rss",
+    "category": "Investments",
+    "sector": "Manufacturing"
+  },
+  {
+    "name": "Mint - Industry",
+    "url": "https://www.livemint.com/rss/industry",
+    "category": "Technology",
+    "sector": "Manufacturing"
+  },
+  {
+    "name": "The Hindu BusinessLine",
+    "url": "https://www.thehindubusinessline.com/feeder/default.rss",
+    "category": "Investments",
+    "sector": "Industry"
+  },
+  {
+    "name": "YourStory",
+    "url": "https://yourstory.com/feed",
+    "category": "Startups",
+    "sector": "Startups"
+  }
 ]
