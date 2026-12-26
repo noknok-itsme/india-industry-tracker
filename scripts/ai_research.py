@@ -27,10 +27,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 API_ROOT = "https://generativelanguage.googleapis.com/v1beta"
-MAX_ARTICLE_URLS = 18  # Gemini URL Context supports up to 20 URLs per request.
-MAX_ARTICLES_PER_PUBLISHER = 3  # Keep the evidence pool diverse.
-GEMINI_TIMEOUT_SECONDS = 300
-GEMINI_MAX_ATTEMPTS = 3
+MAX_ARTICLE_URLS = 6  # Keep one URL per publisher where possible to limit URL Context latency.
+MAX_ARTICLES_PER_PUBLISHER = 3  # Allow fallback candidates if a publisher has weak coverage.
+GEMINI_TIMEOUT_SECONDS = 360
+GEMINI_MAX_ATTEMPTS = 2
 MAX_NEW_SUGGESTIONS = 2
 RECENT_DAYS = 14
 VALID_CATEGORIES = {
@@ -317,9 +317,16 @@ def call_gemini(prompt, api_key):
     )
     result = None
     for attempt in range(1, GEMINI_MAX_ATTEMPTS + 1):
+        attempt_started = time.monotonic()
         try:
             with urllib.request.urlopen(request, timeout=GEMINI_TIMEOUT_SECONDS) as response:
                 result = json.loads(response.read().decode("utf-8"))
+            elapsed = time.monotonic() - attempt_started
+            print(
+                f"Gemini request completed on attempt {attempt}/{GEMINI_MAX_ATTEMPTS} "
+                f"in {elapsed:.1f}s.",
+                flush=True,
+            )
             break
         except urllib.error.HTTPError as exc:
             detail = exc.read().decode("utf-8", errors="replace")[:2000]
@@ -338,14 +345,16 @@ def call_gemini(prompt, api_key):
             )
             time.sleep(delay)
         except (urllib.error.URLError, socket.timeout, TimeoutError) as exc:
+            elapsed = time.monotonic() - attempt_started
             if attempt == GEMINI_MAX_ATTEMPTS:
                 raise RuntimeError(
-                    f"Gemini request failed after {GEMINI_MAX_ATTEMPTS} attempts: {exc}"
+                    f"Gemini request failed after {GEMINI_MAX_ATTEMPTS} attempts; "
+                    f"last attempt lasted {elapsed:.1f}s: {exc}"
                 ) from exc
             delay = 15 * (2 ** (attempt - 1))
             print(
-                f"Gemini connection timed out or failed; retrying in {delay}s "
-                f"(attempt {attempt}/{GEMINI_MAX_ATTEMPTS}).",
+                f"Gemini connection timed out or failed after {elapsed:.1f}s; "
+                f"retrying in {delay}s (attempt {attempt}/{GEMINI_MAX_ATTEMPTS}).",
                 flush=True,
             )
             time.sleep(delay)
