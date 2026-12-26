@@ -252,6 +252,34 @@
   "auto": true
  },
  {
+  "id": "n7e712ce198",
+  "c": "Government",
+  "s": "EV",
+  "t": "AutoForward27: India's Battery Recycling Industry: Opportunities, Challenges And The Road Ahead - TradingView",
+  "m": "Via TradingView",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-26",
+  "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVmZmZ1M0U2w4Xy1jandyUWNlTXNmTXpZNjBDb2d2VmRwd2VYdUstdVNLV25ZbUswNng1QWU1bW5FWVBfYmY5bC1aS29lUmRtWlN2V05NQ2FPX2gyQWhnN0wwVHpvd1hURXo5UGhFeDcwQUIxblVtekttUEJzQWhHVW1aSTFMTURxRHBfTld3Z3J4aEVXQUxpZzBZZjgyZDlLMFpQVWJEV1htY2RTWWJBMkplcDNqNE1zMmRaSktTVFpQZ3FxdE9lQVExRmFxd2NEeTdLMk9tRmFiTE54LXUzS1laVQ?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "nf183e57466",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "MNRE Year-End Review 2026: India Crosses 300 GW Non-Fossil Power - Utkarsh Classes",
+  "m": "Via Utkarsh Classes",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-26",
+  "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGJldWkzd2RacTZucHhVcFZkdnV4RG1yWU5qZEdPOHRZYWk5RGxxQ3ZvMERZUzNsVlVYRl95SW14WEotSk4xS3pkS2dtSTJlUnJERGxkWTI2RDRhLVpJMmxSeXo4aHU1czl5bk1lRGp3OFZMUmdFb2dyU1pmWTVtekJjeTJfUW5UNWwzTEpmZHRpVjFZN2RvRlNiNjFQWmtRcURFLWRwMFYxYllISGpQelJkdkZxZw?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
   "id": "n31c5244712",
   "c": "Startups",
   "s": "General",
@@ -27969,34 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWnhSdFUzQnY5UzFMYmtSSVVIWGJvOFptX1ZSTHlnUkI4VU5XSV9jcUFjOWF0c01ZR1hIMWxRcThKRnZOSTJzNmxqVWZVRFRBNDZIcVBvS0FqTm9DWXlqUXZPNS1PSGpUZkdWeWFpeFFjVDBocmpJcEVQTWxxVmdJZzR5czBQNWZJbmZ3?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
-  "auto": true
- },
- {
-  "id": "n949b562b42",
-  "c": "Government",
-  "s": "Green Hydrogen",
-  "t": "Monomark Engineering lists with 24% premium on the BSE - Udaipur Kiran",
-  "m": "Monomark Engineering lists with 24% premium on the BSE Udaipur Kiran",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-09",
-  "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWWtGenhMc0hzVll4ampROGM4ajNEU3l1X2VzY3ZLdjdlRjRza3FmVDVQZ0xKTkxSSUN6dmFFeEtFR2x4czJ1ZHdzcmFrTFJ5X0ZSSUlnSGhQY3VZekN4TnhQVGVTSkdVdzZOcUxNeDItQ2l6dXdBaWcwLU1hTVVZTHhhUU0zZw?oc=5",
-  "g": "",
-  "src": "GNews: Green hydrogen",
-  "auto": true
- },
- {
-  "id": "n7d785fd7a6",
-  "c": "Government",
-  "s": "General",
-  "t": "Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay - The Hindu",
-  "m": "Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay The Hindu",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-09",
-  "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOGRKMERoQnFjVWJqVWtKNk1TZGxrMkt1N3JUQXU5MHJJYXQzaHBtNW55N2ZqbVNyVFZLVTdKTzJxelMwdy1EeFBZZDI1Zk5aN3RfVEcxdWR0SDNXQnNXaGVFeEh5eTBDTVl1Y2pfRmE3RV9yMXlZakxYZDZWVXVzZ1ZENTNXdkNlbS1aaWFhZDZlMXc1Zk5MaFpLbjZUbm9zd19nR3EtNTJSc0ZrT1BMN09XdHo5anhrdXloR01UUzhJY3pVbmfSAcwBQVVfeXFMTWhYTnhGYzgtSHB1NDNod19iUjlMSjZmRWtzQm51ZGQtY052SWxEbTlyd1BJbGJtMTFHbmg3RmMwVzMzQXNXYUZVdDdYN0swT1BWQUJIWWc0RDVvUDh1SUpRbHMwRXhtTDZrNDRkckc3QkhfY0VxQVluWjhYN3EzcXJiMnR4a3VSaFdNa1Ywd2pKajh1ZHRVQ1NPQVEwTEMxRDhaRVdyeFJHbWlGLXRHSE9FWDJEOHpZd2l3NmQwcHExY1BVZGRGUmdpcGlW?oc=5",
-  "g": "",
-  "src": "GNews: Cabinet approvals",
   "auto": true
  }
 ]
