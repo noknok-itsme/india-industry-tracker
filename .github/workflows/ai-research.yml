@@ -34,6 +34,9 @@ jobs:
           else
             echo "No previous AI research branch; starting a fresh suggestions file."
           fi
+      - name: Validate research script syntax
+        run: python -m py_compile scripts/ai_research.py
+
       - name: Generate evidence-linked suggestions
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

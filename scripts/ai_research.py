@@ -27,7 +27,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 API_ROOT = "https://generativelanguage.googleapis.com/v1beta"
-MAX_ARTICLE_URLS = 10  # Keep URL Context requests focused and reduce timeout risk.
+MAX_ARTICLE_URLS = 18  # Gemini URL Context supports up to 20 URLs per request.
+MAX_ARTICLES_PER_PUBLISHER = 3  # Keep the evidence pool diverse.
 GEMINI_TIMEOUT_SECONDS = 300
 GEMINI_MAX_ATTEMPTS = 3
 MAX_NEW_SUGGESTIONS = 2
@@ -118,6 +119,21 @@ def normalized_url(value):
         return (netloc, path)
     except (TypeError, ValueError):
         return None
+
+
+def publisher_domain(value):
+    """Return a stable publisher identity, consolidating known subdomains."""
+    try:
+        host = (urllib.parse.urlsplit(str(value)).hostname or "").lower().rstrip(".")
+        if host.startswith("www."):
+            host = host[4:]
+        # ET Auto and ET Manufacturing are sections of the same publisher,
+        # not independent publishers for evidence-diversity checks.
+        if host == "economictimes.indiatimes.com" or host.endswith(".economictimes.indiatimes.com"):
+            return "economictimes.indiatimes.com"
+        return host
+    except (TypeError, ValueError):
+        return ""
 
 
 def resolve_google_news_url(value):
@@ -420,18 +436,16 @@ def main():
     recent_news.sort(key=lambda item: item["date"], reverse=True)
 
     # Google News wrappers are skipped. Research-only direct feeds supply
-    # publisher and official URLs without modifying the existing news collector.
-    selected_news = []
+    # public publisher URLs without modifying the existing news collector.
+    candidate_groups = {}
     seen_urls = set()
-    selected_hosts = set()
-    host_counts = {}
-    max_per_host = 2
     resolution_counts = {}
     for item in recent_news:
         source_host = (urllib.parse.urlsplit(item["url"]).hostname or "").lower().rstrip(".")
         if source_host in {"news.google.com", "www.news.google.com"}:
             resolution_counts["google_news_wrapper_skipped"] = resolution_counts.get("google_news_wrapper_skipped", 0) + 1
             continue
+
         resolved_url, resolution_status = item["url"], "direct"
         resolution_counts[resolution_status] = resolution_counts.get(resolution_status, 0) + 1
         if not resolved_url:
@@ -443,29 +457,57 @@ def main():
         if not safe_public_url(resolved_url):
             print(f"URL resolution rejected unsafe destination: {item['title'][:100]}", flush=True)
             continue
+
         item["url"] = resolved_url
         key = normalized_url(resolved_url)
-        if not key or key in seen_urls:
-            continue
-        host = (urllib.parse.urlsplit(resolved_url).hostname or "").lower().rstrip(".")
-        if host_counts.get(host, 0) >= max_per_host:
+        publisher = publisher_domain(resolved_url)
+        if not key or not publisher or key in seen_urls:
             continue
         seen_urls.add(key)
-        host_counts[host] = host_counts.get(host, 0) + 1
-        selected_hosts.add(host)
-        selected_news.append(item)
-        if len(selected_news) >= MAX_ARTICLE_URLS:
-            break
+        candidate_groups.setdefault(publisher, []).append(item)
 
+    # recent_news is already newest-first. Cap each publisher, then select
+    # round-robin so one prolific feed cannot occupy the whole URL budget.
+    candidate_groups = {
+        publisher: items[:MAX_ARTICLES_PER_PUBLISHER]
+        for publisher, items in candidate_groups.items()
+    }
+    publisher_order = sorted(
+        candidate_groups,
+        key=lambda publisher: candidate_groups[publisher][0]["date"],
+        reverse=True,
+    )
+    selected_news = []
+    round_index = 0
+    while len(selected_news) < MAX_ARTICLE_URLS:
+        added_this_round = False
+        for publisher in publisher_order:
+            items = candidate_groups[publisher]
+            if round_index < len(items) and len(selected_news) < MAX_ARTICLE_URLS:
+                selected_news.append(items[round_index])
+                added_this_round = True
+        if not added_this_round:
+            break
+        round_index += 1
+
+    print(
+        "Candidate pool by publisher: "
+        + ", ".join(
+            f"{publisher}={len(items)}"
+            for publisher, items in sorted(candidate_groups.items())
+        ),
+        flush=True,
+    )
     print(
         "Article URL preparation: "
         + ", ".join(f"{status}={count}" for status, count in sorted(resolution_counts.items())),
         flush=True,
     )
+    selected_publishers = sorted({publisher_domain(item["url"]) for item in selected_news})
     print(
         f"Prepared {len(selected_news)} unique direct public article URLs "
         f"from {len(recent_news)} recent news entries across "
-        f"{len(selected_hosts)} publisher domains: {', '.join(sorted(selected_hosts))}.",
+        f"{len(selected_publishers)} publisher domains: {', '.join(selected_publishers)}.",
         flush=True,
     )
     if len(selected_news) < 2:
@@ -493,19 +535,29 @@ def main():
         if normalized_url(item["url"]) in successful_urls
     ]
     matched_identities = {normalized_url(item["url"]) for item in selected_news}
+    retrieved_publishers = sorted({publisher_domain(item["url"]) for item in retrieved_news})
     print(f"Successful URL Context identities not matched to submitted articles: {len(successful_urls - matched_identities)}.", flush=True)
     print(
         f"Gemini URL Context successfully retrieved {len(retrieved_news)} "
-        f"of {len(selected_news)} submitted article URLs."
+        f"of {len(selected_news)} submitted article URLs across "
+        f"{len(retrieved_publishers)} publisher domains: {', '.join(retrieved_publishers)}."
     )
-    if len(retrieved_news) < 2:
-        print("Fewer than two full articles were successfully retrieved; no suggestions will be published.")
+
+    suggestions = generated.get("suggestions", []) if isinstance(generated, dict) else None
+    if not isinstance(suggestions, list):
+        raise RuntimeError("Gemini JSON did not contain a suggestions array.")
+    print(f"Gemini returned {len(suggestions)} suggestion candidate(s).", flush=True)
+
+    if len(retrieved_news) < 2 or len(retrieved_publishers) < 2:
+        print(
+            "Evidence gate blocked publication: need at least two successfully retrieved "
+            "articles from two distinct publisher domains. "
+            f"Retrieved {len(retrieved_news)} article(s) from {len(retrieved_publishers)} publisher domain(s). "
+            f"Gemini drafted {len(suggestions)} candidate(s); none were published."
+        )
         return 0
 
     evidence_by_id = {item["id"]: item for item in retrieved_news if item["id"]}
-    suggestions = generated.get("suggestions", []) if isinstance(generated, dict) else []
-    if not isinstance(suggestions, list):
-        raise RuntimeError("Gemini JSON did not contain a suggestions array.")
 
     known_titles = {
         re.sub(r"[^a-z0-9]+", " ", str(item.get("t", "")).lower()).strip()
@@ -517,33 +569,56 @@ def main():
     }
     new_items = []
     today = now.strftime("%Y-%m-%d")
+    rejection_counts = {}
 
-    for candidate in suggestions[:MAX_NEW_SUGGESTIONS]:
+    def reject_candidate(index, title, reason):
+        rejection_counts[reason] = rejection_counts.get(reason, 0) + 1
+        print(f"Suggestion candidate {index} rejected [{reason}]: {title[:100]}", flush=True)
+
+    for candidate_index, candidate in enumerate(suggestions[:MAX_NEW_SUGGESTIONS], start=1):
         if not isinstance(candidate, dict):
+            reject_candidate(candidate_index, "<non-object candidate>", "invalid_candidate_shape")
             continue
+
         title = clean_text(candidate.get("title"), 180)
         normalized = re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
-        if not title or normalized in known_titles or normalized in curated_titles:
+        if not title:
+            reject_candidate(candidate_index, "<missing title>", "missing_title")
+            continue
+        if normalized in known_titles:
+            reject_candidate(candidate_index, title, "already_published_ai_suggestion")
+            continue
+        if normalized in curated_titles:
+            reject_candidate(candidate_index, title, "duplicates_curated_entry")
             continue
 
         source_ids = candidate.get("source_ids", [])
-        if not isinstance(source_ids, list):
+        if not isinstance(source_ids, list) or not source_ids:
+            reject_candidate(candidate_index, title, "missing_source_ids")
             continue
+
         source_items = []
-        seen_source_urls = set()
-        seen_source_hosts = set()
+        seen_source_publishers = set()
+        unverified_source_ids = 0
         for source_id in source_ids:
             item = evidence_by_id.get(str(source_id))
-            if not item or item["url"] in seen_source_urls:
+            if not item:
+                unverified_source_ids += 1
                 continue
-            source_host = (urllib.parse.urlsplit(item["url"]).hostname or "").lower().rstrip(".")
-            if not source_host or source_host in seen_source_hosts:
+            source_publisher = publisher_domain(item["url"])
+            if not source_publisher or source_publisher in seen_source_publishers:
                 continue
-            seen_source_urls.add(item["url"])
-            seen_source_hosts.add(source_host)
+            seen_source_publishers.add(source_publisher)
             source_items.append(item)
+
         if len(source_items) < 2:
-            print(f"Skipping '{title}': fewer than two successfully retrieved articles from distinct publisher domains were cited.")
+            reject_candidate(
+                candidate_index,
+                title,
+                "insufficient_verified_publishers:"
+                f"{len(source_items)}_publisher(s);"
+                f"{unverified_source_ids}_unverified_source_id(s)",
+            )
             continue
 
         category = clean_text(candidate.get("category"), 40)
@@ -601,6 +676,12 @@ def main():
         })
         known_titles.add(normalized)
 
+    print(
+        f"Suggestion validation summary: Gemini candidates={min(len(suggestions), MAX_NEW_SUGGESTIONS)}; "
+        f"accepted={len(new_items)}; rejected={sum(rejection_counts.values())}; "
+        f"rejection_reasons={json.dumps(rejection_counts, sort_keys=True)}.",
+        flush=True,
+    )
     if not new_items:
         print("No sufficiently supported new suggestions generated; existing files unchanged.")
         return 0
