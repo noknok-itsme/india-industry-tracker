@@ -28,6 +28,20 @@
   "auto": true
  },
  {
+  "id": "nccf88d03e7",
+  "c": "Startups",
+  "s": "General",
+  "t": "Ola’s Financial Troubles Are Coming Full Circle",
+  "m": "The Ola group’s problems were visible well before December 16, when the company made the headlines for a loan default.…",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-27",
+  "u": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
+  "g": "",
+  "src": "Inc42",
+  "auto": true
+ },
+ {
   "id": "n92ef4e834a",
   "c": "Infrastructure",
   "s": "General",
@@ -445,6 +459,20 @@
   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkw4YzR5dFV4TFdhZWV6d2xGU3FKa1o0NkdKbFJGMDFRZHpwWTRabjZzVzBNMXZlX3NOemlka0I3QzA5bDNrWjVjb2dRS1dMZ3kzVEV0d2R4NEIyclZuM21HMkNOOF9KMFI2THc4azIxNGZaSXNjSUc3eXlTeFBRSEVEQ3Z3NXFudXFrWXl1WEdmVVhkYzRqRmxRYVQ2M3U4Sm00a1laRXRMZ2FuNHVKa2tERHN3QzFuQlFmZFpCTDR3Q1BCS0Y0WTluNDF3SUprdllYWFNPTURnM2gz0gHjAUFVX3lxTE1MQ0t5RF9tZXFTWU1LSXpPM1JjRVNIT2FTOUFFcTBCTEJjOS1PUnllWjNYMnZxdHNTVGZQMi1IQWZZeGVTY1hsTEJtSVRXZHVhNDhiQ2I2TFBld1VqUmJrSGFtTjFIOTNYbFl0TmlfTXpfQi1WWGJLZmRKQ2lVb0s2bmc5TXVJNVBUS1hsRUkyYXJUSDRNbk9ySDhfUXI2TGhnVEUxTWNOcnNwM1ZsY2EyVjRVT2xuSEp3V2hsMTVwVUs3Mkg2djQ2cFhucmJ5bFZVZVNPU1BZZ3FzdzM3REczN244?oc=5",
   "g": "",
   "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "ne522cbaf45",
+  "c": "Government",
+  "s": "EV",
+  "t": "Roads reimagined: How India’s electric vehicle ecosystem is driving a green mobility revolution - DD News",
+  "m": "Via DD News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-26",
+  "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbHFFZ0xOSFV4SVRaUmRaQVd1X0drTGU1YW5ld19KV2s2ekl0U0hUMXB1eFlhSmp5TnRkOG81SEhNQm1jb3VvNk1lcmozbTVUdWlqZHVPUEZOcVBLX2MwVWlHU1Y1dzVqbDJ3bzBXSi1nUHJVRlhhb1Zyc1BKVENZVjQzMW51WmNEbU51bEcyamZDeHRSRDdBU1hsbHFNQmxkZEJIUFlNeElrbXpycDdmRlRpa3JzY05QYldn?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
   "auto": true
  },
  {
@@ -1215,6 +1243,34 @@
   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MREVjRnFKam1nTWo5SlpHNGR3SEZ1VTJGTWhQTnBYODNkb09zZWEyYWo2X3RYTVUwS0g1VGJNY0VVM1JuamFwRnJxQ3NudXdSS0N6akRNa0R2QmNOYXVUWXJIdjlkN0ZOZ3o1V0VmLWFQSjRzUWc?oc=5",
   "g": "",
   "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "nbd5a64926b",
+  "c": "Investments",
+  "s": "EV",
+  "t": "Rajasthan CM Checks Out All-New Honda Alpha EV - Cartoq",
+  "m": "Via Cartoq",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-25",
+  "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Bby1CYVhTblR0dGt5UHNoTlowaS1aMERfckRZSUlIU1pFUm9MT1o5MkwxdHktS0J5VXlmcFUtYWFSV09ieDc2SHJiblZ6eWdmQ0ZlTGZGM2dKcmhLODBGOWJlRmdQSk1hS2JRUU02U3NXcnNweFRF?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "nc300fe88ad",
+  "c": "Investments",
+  "s": "EV",
+  "t": "Two decades after Nano exit, can JSW's ₹25,000-crore EV hub revive the Singur dream? - The Week",
+  "m": "Via The Week",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-25",
+  "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2Q0bDB3ankydkloVkotRlM3bGF1bFYtVnM4bnhLV095S0dQdWdrT1EyakFiYTd2WjVOcGlxRDM2VVpEQmVhN1NJTWtNNHZiNEZzSkp3d3RJejJuT1VZeEc3cE9DRVNYUElkWjJSR2FJcFNxQWlUdUZmbWtkN3BmNkxGUGFhczN0UmlncDlINHllWV8xWDhZdHFJd2JQb1dI0gGmAUFVX3lxTFA0U1lJb0dVWFE3WmVnVmt1ejVkMlhGSUVSYTJrNTlxUTBGZzJ3elhYd0pITVgxdjFvc19ON1JPbWxnRmRxejVHb3JrNWNhSG5LRFJUa0lhWVJTV2owbllvc3poUmpRLVJnbm1vbV9jNHhmcEtyTU9kanpWcE9UQzBVS1gtd0NBVEdXNUgyaEZWeU51SEtTajVkaHh2RUEwbVNpWE9aenc?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
   "auto": true
  },
  {
@@ -27941,62 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa0w3WjY5eWU2dk1ZZmpNM1R0Nmh1dUpkeWdpaUNGMnpEOXN3T1dSZENOMEZJa2tMTUV3cjZ4RExuQlVqQTRoWlJOWnREc1FHNk8tZC1pOW1OZzdCYkt5RFF1ZzRYMUlZWU5LM2lPWUNVTUJfX3Q3RXFnUlR4MmNOa3MwNTlFdGNGQTJRdmVkNFRxaTN4T3VGNEpscTJ0Z29NR0xNWWRGNTlRRldaWGVBNnJULUV4XzlhbGphSW53UnFaMFM1QmE1aE1qMVVQZDFBSEotTHlTNUpWWmR5QWNXVXNLWkpvNzc3bXMwbmF0d01Tb1Fr0gH6AUFVX3lxTE5OTmkyRHN0alN4Q2FEOWM1a3VpaFdmMjdINTZFclcxSTlKTkJQckRJbEJFME42T3RKbWJGUEQ0dWJzYmRNUG90Qlg3SXlCZm5nVVhiOG5PU2RZVHFXeU9EMWwtaUJJZzN6NHFoRkdjQVRra09DbEI0Qzg2aTJmaEtiUk42aHhGZHdzeUpOWmc2TlhQMmU3V1JMN1c5YkZueDV3ZVFyRGVnUVJkLWNGUzVxWUJOSTRyenRObmJtSGtQVUhDLVRpNFphLThaVDRqVjVtYms3eVNvTzBmTzFsdXlDS2I0WGJ5OEVETjlsRE5HclZvSnpCSkwteVE?oc=5",
   "g": "",
   "src": "GNews: EV policy",
-  "auto": true
- },
- {
-  "id": "nfb52e02802",
-  "c": "Government",
-  "s": "EV",
-  "t": "India seeks Canada investment pledge in return for market access in trade deal - ET Government",
-  "m": "India seeks Canada investment pledge in return for market access in trade deal ET Government",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-09",
-  "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeGxmUUs5Y0d2UFBhSU5UT0xROGNmM1RNR3V0ZWpMOC1RMWx0MXpjS3RwWmdiWGhpVVNNdGJWQkRHaFFuTnJRc0NrdnNFaWRSTW55bjdqMHVhSVlUZTB3dzBfYmRmSlZRMTAycEZmTU12LThSNURhVWk0RDJRc1U3U3dtSzB0bXNyanBrZ2xiTU53QlJFWmFCdk9KNVRYUUs0RXZSUzRNM2xoRS16a2FZLU5Wb1ZucDN5dEFVeGt1RDBMNklIT3VWTnhVLUtza3hnNnFuRnlTVXdoNVluTWttTnh1MNIB6AFBVV95cUxQS0hRLWRlcXlrLV84dUN3eldoVmRjd250SmQ3ajJUeE4wTUR2NXJrbGZMMFY1V1JkTFJTME90Z3UxeDR2Slk1TFo3RXBYYTlCT1hOYzBZMXZYNTZyMms2cXllOGtRcVFaUXljQlhMaW54Y3VUWUdtQmRURU1iOFhjTW1XRTlCR0NQVktRcFBLeG12UVhlTnlQdDVJbE1JSWF1RDAtRlJXeFBqN3RKRWwzclVuOWItN0lObERIWGRVRHZSTDZuOHZrcGdFVjJyM3JkRTBWTVExeXNmS3p2aDNFMkRWellobEJC?oc=5",
-  "g": "",
-  "src": "GNews: EV policy",
-  "auto": true
- },
- {
-  "id": "n0fbba5f411",
-  "c": "Government",
-  "s": "EV",
-  "t": "J&K CM bats for Jammu's distinct tourism identity; announces second edition of half marathon - ET Government",
-  "m": "J&K CM bats for Jammu's distinct tourism identity; announces second edition of half marathon ET Government",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-09",
-  "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNam16TVFITk5zZ3FrRVVoWkZhM2txOGdMV2NOYWVuWXR4MENFWFh2T1BzMGtfU1Z1VEktOGZMNndvQW4zc2tiTFNZZ3p5SG1oVHdaa3FkRHhXV1U5OXZPVUJjYjRWS2R1ZVAtRmM5RTVQdDVEWURVRzNmbjkwME14aWJtSGZiVTUybi1sWWpzYncteVU0U2NncTBCUlhkSWluaDVaSmxwRl9DRk9xajJDT2Q2ajBpblhNeXJQRGRzemhocnRlU085d181T09qZmRyVjIxdmZuX1dnekprb08tTjFxU3YzZVo3TUxnTG5HbXhkTkNQMGfSAfsBQVVfeXFMUHZ2SS1oN2ppVmI5YVFkQUVYc09UZkM5NDZWZlRnOGJwM2hWWG1MVGVTcG1weVVZaldaTUJQNUMzSDNBdko5YXdldUNxU0xSLW1BT202YmI5R1lTbFdpdjBZOXZ6OXloYjdESjZ5SGsxSE1QVm1Hak1wdFhNMWc2OG02Tl84aUJCSVRiM19TbXJsU2c4VE1VRkxpR01zVU4wTTRKNTFGb0ZQMS1iSVZrcHlDM0NMQ0hNVkJxUVlWMmV6WmhMMDBuUWhFY0RxX3pTTjJTTklBTlVmT3lyWU80cEswbk85NU04ajE5NmZQWllIQkRHWDZwYXFlOTg?oc=5",
-  "g": "",
-  "src": "GNews: EV policy",
-  "auto": true
- },
- {
-  "id": "n891ad23242",
-  "c": "Investments",
-  "s": "EV",
-  "t": "India’s First Rare-Earth Magnet Plant to Open on December 14 – Big Boost for EV Manufacturing - Autopunditz",
-  "m": "India’s First Rare-Earth Magnet Plant to Open on December 14 – Big Boost for EV Manufacturing Autopunditz",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-09",
-  "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcU9ubWNsakxLYzNiYTRjQlhVUzl6SEUwWDJXcEFqbTJzU3pHcS0zVmxuYkRsTDRlYjJhQkl2M0N6UzRJSGNvWmVudGVtdWFVNUhVekQtZXJMVTJ0RmdKSTVxMHhEMlFRdnBPdTVhSnpmY3RTeDZUeXBtZ0Q3TjdaVnBBMDdHWm1FeE1ZdlBWY20xV3VLNHlsY1NRVURWeGVyTURnaDljRGR4M1hJd1pMZHktUFNOWXZabFQ3WklpYW1sUQ?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
-  "auto": true
- },
- {
-  "id": "nf084b6195d",
-  "c": "Investments",
-  "s": "EV",
-  "t": "Korea's battery foil build-out meets the ESS (energy-storage system) turn - AL Circle",
-  "m": "Korea's battery foil build-out meets the ESS (energy-storage system) turn AL Circle",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-09",
-  "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEJzcGlpV05oQ3BJdTBhX3FpWjhKUjllLUZwZTc2TldHQ2hCeTJXaHFSZVVlbTIxR3J6dUxpYUJad2pLaVdDalJjRmI2T3hjMEplei1OSTg3T09KTWVfb0JyQjJsM3B2cG9wZnRqUkY0ekV0c0YycmtkaHZRZmJEM1B1S0tVQURpTFlXc1k1QjRGY0lJbVFUQXEyMHFUWVJqcEpxMXpWUmZHN3Ra?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
   "auto": true
  }
 ]
