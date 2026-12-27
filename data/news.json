@@ -1,5 +1,33 @@
 [
  {
+  "id": "n56c7fb5a37",
+  "c": "Global",
+  "s": "Semiconductors",
+  "t": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Nikkei Asia",
+  "m": "Via Nikkei Asia",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-27",
+  "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHNzaEhVX1dMWmlqRDdscTJTNkNjZHQwMndOUVJtb0gwQ2Q3MGJDTVV2amUyMHpmS01QVkQ5UVpRUENvWGxuN2hIaDRidDJ0TExFYXpFZmVlcHNoWWlhTkRFcE5mRHlCSFBycEgwMUVXazdWRmdkREZ0ejVRdzhkMUZIeW1aTVlsNFVqMTdQc0hNMmVwMUdWZXl1dC1CcWlfVTAzSjkzZmhhY1M3ckd1V1FlQWhSU1NETjZiV0h3?oc=5",
+  "g": "",
+  "src": "GNews: Global chips",
+  "auto": true
+ },
+ {
+  "id": "n68957e9453",
+  "c": "Startups",
+  "s": "Fintech",
+  "t": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
+  "m": "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr. According to…",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-27",
+  "u": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
+  "g": "",
+  "src": "Inc42",
+  "auto": true
+ },
+ {
   "id": "n92ef4e834a",
   "c": "Infrastructure",
   "s": "General",
@@ -403,6 +431,20 @@
   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRm14SDA5Y0xnOU42RnczaVc0V1FuS2FBbEp3SW9fcndTSjNJQUFOdnVoWjZrRU8ycmdISFNHdVllRnBHWUFseXgzZEhMV1FKSTVDTjVhOHBDbjcwNnBKVEh3RFptclJ2d1JGRGtzaWNscWlvLUxmX3pzNy1CUXh6dGNQcVdXYVBKeHBYM29wLUZYMWJid3RCSjB1bWkwR1N5TXd1dUJTcmw5OU5UZXdocVdROFdyZEpvcEFjWDRWMzV6bUlP0gHLAUFVX3lxTE9VQ0FBOFNDbDhhcXdpZEhEVEJvRkV2MUxLSG80TDlaMHlfWG80RThXa3Y4a2ZOeVFnT0VsdXFTQi15eDREV21zZUxrMlhoM2x3N3lLemVpbjYzOFZDZGFwMnZtM0h0dnU3M0hsWVV1d3dNMFRTZDBkdHlpSFEwUHV4Uks5bEw2a3NoMm5BYkdOY1VOaW16RHViZEdPWHM1WGQwQUh1ZmZtMGJLam1LYm9YNzhRd0o1UVBkb2pZbkU3NVp0U1VQcHNpSlk4?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "ndd8410e3d4",
+  "c": "Investments",
+  "s": "EV",
+  "t": "2 ‘Under-the-Radar’ stocks to watch in India’s Rs 2.65 lakh cr battery storage boom - The Financial Express",
+  "m": "Via The Financial Express",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-26",
+  "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkw4YzR5dFV4TFdhZWV6d2xGU3FKa1o0NkdKbFJGMDFRZHpwWTRabjZzVzBNMXZlX3NOemlka0I3QzA5bDNrWjVjb2dRS1dMZ3kzVEV0d2R4NEIyclZuM21HMkNOOF9KMFI2THc4azIxNGZaSXNjSUc3eXlTeFBRSEVEQ3Z3NXFudXFrWXl1WEdmVVhkYzRqRmxRYVQ2M3U4Sm00a1laRXRMZ2FuNHVKa2tERHN3QzFuQlFmZFpCTDR3Q1BCS0Y0WTluNDF3SUprdllYWFNPTURnM2gz0gHjAUFVX3lxTE1MQ0t5RF9tZXFTWU1LSXpPM1JjRVNIT2FTOUFFcTBCTEJjOS1PUnllWjNYMnZxdHNTVGZQMi1IQWZZeGVTY1hsTEJtSVRXZHVhNDhiQ2I2TFBld1VqUmJrSGFtTjFIOTNYbFl0TmlfTXpfQi1WWGJLZmRKQ2lVb0s2bmc5TXVJNVBUS1hsRUkyYXJUSDRNbk9ySDhfUXI2TGhnVEUxTWNOcnNwM1ZsY2EyVjRVT2xuSEp3V2hsMTVwVUs3Mkg2djQ2cFhucmJ5bFZVZVNPU1BZZ3FzdzM3REczN244?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
   "auto": true
  },
  {
@@ -27953,48 +27995,6 @@
   "st": "News",
   "d": "2026-12-09",
   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEJzcGlpV05oQ3BJdTBhX3FpWjhKUjllLUZwZTc2TldHQ2hCeTJXaHFSZVVlbTIxR3J6dUxpYUJad2pLaVdDalJjRmI2T3hjMEplei1OSTg3T09KTWVfb0JyQjJsM3B2cG9wZnRqUkY0ekV0c0YycmtkaHZRZmJEM1B1S0tVQURpTFlXc1k1QjRGY0lJbVFUQXEyMHFUWVJqcEpxMXpWUmZHN3Ra?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
-  "auto": true
- },
- {
-  "id": "n4b156c6f24",
-  "c": "Investments",
-  "s": "EV",
-  "t": "Indonesia's Prabowo launches battery cell plant backed by CATL consortium - Reuters",
-  "m": "Indonesia's Prabowo launches battery cell plant backed by CATL consortium Reuters",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-09",
-  "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYWFoVWVkZVJPT19mdXI2SjFEaVZUM0ZiRW5BVjE1T215NVU5MWM3Qy02UDRrZ0lBU2YtbURpaHh6aVZjYkV3OEh3ZV8xcFd3Y2NNODk1akdoVlNKbDV4bkVhel9NRmRWenE3eWxnR2djSk9leXBZTlNSWURuTWdNRmxrS2ZpNmp0bXdidjV1V0dnaHVNUmdMcV9SVUhWaUppdFZGZGVzekRadDM1d29JMl92cXNBVkVIWmo1eUFuRlJ3QQ?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
-  "auto": true
- },
- {
-  "id": "n546de3a4d8",
-  "c": "Investments",
-  "s": "EV",
-  "t": "Exclusive: Forvia Hella to invest €100 million in manufacturing in India; to enter the OEM lighting busine.. - ET Auto",
-  "m": "Exclusive: Forvia Hella to invest €100 million in manufacturing in India; to enter the OEM lighting busine.. ET Auto",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-09",
-  "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZE5IVG9ab2Y3am1xRVI4NzhONWc4RGhoUUpsd2tTdk81dW5YQy1DZ3N3WlZKVXd0am9QUUl3ZEEtMHp2QVlEb0dWeFpzQTZyV1JzRWxoUDFDdUt0MFNtbThNOFlBWXd3amhLV3kzQTU0QmEydE1CRXduR3lIUkNPT1dOSkp5V09uOHdiSmctaUVJSGdVWjB5cTBzNi1tUlJQd19VV2xHN3dsTUVfb0o4bGFOU0pUdTBneDRVcDU3TFF4dXBfMXRZTWFnUHh2ZGpkenphTFdGTDgyMS14bzY0Y0ZQblV2eXNrTnF6eGFyWmhnMlZsNHlXTkVPUVZGZGQtNFAwc2ZnRm1jUdIBjwJBVV95cUxOX0dxNkJSdklpMXdKQ3VwTjNjdlRKandrb0xrbU01Z2RDNHhfczNBUjJ5WmpUMWp6ZDk4dlREQ2I1SmRwQkdJN0NzQ1M2TVZTSHhEZ0dBVXAzMXV3UTJ1ckRYT1FSSXBUSlJDRE1XeUJIcWZTS21CQkJZSUdZMjJrRTZ6ODYtREtJeVFHOU1zQWRHOENLOU13anNaRHgwN1V0dWVDU0hBSXd6WDQ5ek1hYkVobm9JYTI5Umw5cm02TDVBa2J0YTZMZGhPLU5RMGxkYkpib1NiT1Q5OGt6Vl81czFzLUhYbVNhejlIZnBuQVJSWUdoVmNDRGxDYkl6TzE5ZTBIdE5pUDdDUy1UNU9z?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
-  "auto": true
- },
- {
-  "id": "n6109067d3f",
-  "c": "Investments",
-  "s": "EV",
-  "t": "BYD reportedly eyes $2bn battery plant in Brazil’s Minas Gerais - Just Auto",
-  "m": "BYD reportedly eyes $2bn battery plant in Brazil’s Minas Gerais Just Auto",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-09",
-  "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aTW44ZVFPRFlJaDBGcUM0dFhkRHRVOHE3dEljYWFEWFRqZ28wV0xPdlBOZnVCN3htT0NUMjQ4Q25hT3VUT2hocDBudEtQQzliYWs1OFU2UlU1LXZiZ0RrcWxTaHEzLWk0bUdyTXN0dWNCa2lQNXg5QWFCbw?oc=5",
   "g": "",
   "src": "GNews: EV investment",
   "auto": true
