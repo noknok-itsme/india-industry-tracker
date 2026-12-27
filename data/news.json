@@ -224,6 +224,20 @@
   "auto": true
  },
  {
+  "id": "n71dce05774",
+  "c": "Government",
+  "s": "General",
+  "t": "India’s ₹1 lakh crore offshore energy push to strengthen domestic chemical sector - ET Chemicals",
+  "m": "Via ET Chemicals",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-27",
+  "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdWpEWDd5aWxiQnZ4bWVtTjF5SlJmQmdVcFhFQ3drNjBjQ3BIc1M5aV9Ta19Ud2U4ZWFRY3A5SnRURmQ4eFJ3bFgtdDNfdFRiV0hueDl5M3N0VFNCVG9sZm9nQW9nN0s1b1cwYTByOWF1blNnRHJiTmNSdGY2Snc4VGtrY25Bc2pyNTFrTUdTczVRY1pqcG9LLThKbWRqaEVFYmNqa2h0SExsbWlXazlwUUFkUkN1RkltWUxyWjlqTmZoeWhManJ5d3NIcENyaF9iZUN0bHJnejYtQ1QxRmw2bFNyeDlDc0tZaVdhX3UwTnVQN3pySWI0QldDTdIB-wFBVV95cUxPdWpEWDd5aWxiQnZ4bWVtTjF5SlJmQmdVcFhFQ3drNjBjQ3BIc1M5aV9Ta19Ud2U4ZWFRY3A5SnRURmQ4eFJ3bFgtdDNfdFRiV0hueDl5M3N0VFNCVG9sZm9nQW9nN0s1b1cwYTByOWF1blNnRHJiTmNSdGY2Snc4VGtrY25Bc2pyNTFrTUdTczVRY1pqcG9LLThKbWRqaEVFYmNqa2h0SExsbWlXazlwUUFkUkN1RkltWUxyWjlqTmZoeWhManJ5d3NIcENyaF9iZUN0bHJnejYtQ1QxRmw2bFNyeDlDc0tZaVdhX3UwTnVQN3pySWI0QldDTQ?oc=5",
+  "g": "",
+  "src": "GNews: Cabinet approvals",
+  "auto": true
+ },
+ {
   "id": "n92ef4e834a",
   "c": "Infrastructure",
   "s": "General",
@@ -7347,6 +7361,20 @@
   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZGdCNTJVdGlnZG9rMTFBY3VSU253em9ObGlHQVdhUlJPcFFaWElRcGtpc3N1X291OUJlVmdpQjYxdGVXNWtpdnZoMnJkZmxIQlNzc21UUjYxcFdQVnZtUDE1bUlzNlFCeWZoN2JVNGw0ellfVzRGVXIwLTFGTGoycHp1THFFR05xLU85NDFHbTl2T04xLTBDNEowYmY1MUlJWElfZTVPanFXWDN5bnNaR0hrclZEWFBx?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "n862b5ea686",
+  "c": "Investments",
+  "s": "EV",
+  "t": "EnBW Approves Construction of 535 MW Battery Storage at Neckarwestheim - energynews.pro",
+  "m": "Via energynews.pro",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-22",
+  "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVhEOU1sM2EzLXlGVVlBSjBuTnpna1Y5WWtLaG5qUEltazctenJKbkNfMGd5QUpSeUxuVkUzY1YxQTh1MUlyUTNWVDBUNTFpZFZ5RjBLZFFZYWV1N3QwWDBSVUg2X09sbXVkci1LeVdKMEIzVGNRNnNUY3JuSGxRYzNUck13LVVzMjlhT2ZBRkRKcG1QTEhkTA?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
   "auto": true
  },
  {
@@ -27969,34 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaFFaMzVMN203VlRYdm9mLTlORmcxY0NjUXFnNDc4RDRrVkNPbU16TTlqRkJUUUlsVWpJZXpHMVRtZ3Nhc2pNSUlvcWZXUElSX2p0Wk5rd3kwZ2J5SUR2UUZwQ21PdFRWTjNZeXUybE5DUUpfaUIxclloWTh2RVlnTWhVY0EzSDBKWWpTSzRSX2lHVlY5OHJwamxHS0hWdXBLV2kySW51aDZ5STE2d0p5LVZGOUhaRWFkWGZqYnBwNTMwNEo5SEVuZTV1ajlzNWp4SDUyc0xJV2ZLRTQ?oc=5",
   "g": "",
   "src": "GNews: Semiconductors",
-  "auto": true
- },
- {
-  "id": "nc9f14c20e7",
-  "c": "Investments",
-  "s": "Semiconductors",
-  "t": "Ebara signs Tata Electronics pact to develop India’s semiconductor supply chain - International Business Times",
-  "m": "Via International Business Times",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-10",
-  "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUdGUEpvVERXQXhTWnRxQWM1bXVqTHU5MEsxYkZONFZiRTVjZ0llaE4zM2Y3WURBSDh0VXZPOWVjUjJLR1pmX21wUk5MUUs3Ulg4UDJIU2txUENGTU5na0JBUFZhVTc0UUNCcndZZVpKQjRWdkIxWGVmbXB3b1lfUHlFTzV5VExrNzZxa0Zpa255RDc4ZnhQNWl4MjJCLUdPWkp5X2RCSTE?oc=5",
-  "g": "",
-  "src": "GNews: Semiconductors",
-  "auto": true
- },
- {
-  "id": "ne89ee566c3",
-  "c": "Government",
-  "s": "General",
-  "t": "Cabinet approves Sagarmala 2.0 for port-led development, Rs 8,872.85 crore - Decode Civils",
-  "m": "Via Decode Civils",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-10",
-  "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOa21pQVlKbkZSWnRCNVlLUmtDUzZhbVFsM1NzSmRVRmJrWU0tYTVCc2NPNXRGZU5HbHd2S2ZVZ3JUV2xMWDhYWXdXbFlJZlR5MUo0ZE5EdGNoU20zbDRHY3dIRE9Ia1o3QmJEU21zT3VSUGhycThybjFyUE8xelZXVHoyMHNwN3pJLXF4bVd1V3VYbTN5c1ZDSjJWTE8za0xmSXdLUF9HUWJXSlhUSlYxSXdJd0VZLTVxOHNUeDRVdElFWlphT0pZX2d4UE50N0phQXRoWEtfMHZKa1kyOTVIYUo4NXA2SEVVZzRaSER0dkN6S0ZaOUVLSA?oc=5",
-  "g": "",
-  "src": "GNews: Cabinet approvals",
   "auto": true
  }
 ]
