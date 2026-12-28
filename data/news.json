@@ -658,6 +658,20 @@
   "auto": true
  },
  {
+  "id": "nc040285e15",
+  "c": "Government",
+  "s": "EV",
+  "t": "Revenue+exceeding+₹6+lakh+crore - ET Auto",
+  "m": "Via ET Auto",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-27",
+  "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUlxc2xMYzNkV0VKVzMzNmU0OUlrRWdhSGhCcUJBZEtaTjRtNTNIdjkwbHh5akJycjBwWVpIUnlkQy05MmxMV2hVZ0g3bnd6TFd3V0FuMmNQRk9PWHZhbUQyc3VxY0t5bmMwYWxLLTZITmRGc0VkMVZOSmFhVkNzdEJLUW1KdjlTc3VDV2hB?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
   "id": "n92ef4e834a",
   "c": "Infrastructure",
   "s": "General",
@@ -5611,6 +5625,20 @@
   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNblpiZkZYakFMTk02M2E1bTcza2o4ZFZ0UEVQOVE1QXVKNWZOUXdwTVo2Skl3cmRhX211emhIMWc4Y3BjRWhUNi1hUTNaeTZ6Qkhybi1fRjVsREZVTEQ1NWJXbWQ1Mk52cGg1OFdXdHktUFZJbmlwT0FLNjlLTUtfVmw2T0VtZUJSY3B6V3M3MFZsUlJrd3dOZzlxdE1ya3lDcno2QmZid1pYOUU5ZmhZTnZqRWpyNjhmZVpfOW94MVZPTHJNNDdjdS1ENWs5Z2xhTHFZ?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "n60d5a11824",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Gujarat launches Semiconductor Policy 2.0 to build chip ecosystem - electronics.economictimes.indiatimes.com",
+  "m": "Via electronics.economictimes.indiatimes.com",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-23",
+  "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMHdEWWFReGdyYnFKcWdJaWVtTkNHS2FTMktDRnQtWUFoSE9lYkgxT0VlM2R2OHRwZE04TTBvR0lWdG5USFJROGRmWktFaGdRWHZOODJjODlZeUFlUHFnMkhsQ0V5ekJodng5STNYUEJBdXV6WVNSVUh0UTB4S3JvaHNjT21qM3FnM1FVOXRvTW5nZkJTeWg5c1E0MDNpMVMtZDA3bHlvOFZOSmtLNHRTeWg0RzlaaTdLNUlWTGhNdW82aDgwMmw3MFI5eFVxaHBUZWY3WFgtb2RZMlhOb2tCMG1oONIB6AFBVV95cUxPdUZ6YVpwSnBoQk11dHFwd09PMmV6REVwR3h0YUNVdHNvOHhUWlpiMnFTYkFhN0F3STV4eGFUZk1Vd0RYRFU2RFJzYVlPczkwMGNCS2ZIbExmNVhaZmZVOG05NlI0N2g5eFVUNjdwQm1GTTN5MmZlbHRYVmJRaXVkVWRRQnF5TWFxMDU2T2lkeVhvc2pJS2RZQkM4Vng1RlpqQzRsZ1lVak5zU1VwVmYxamptN0xNWHE0NzNYSnpzeTRkR1FqYnpMbzdBaWl6N2llTDIwek9BOGFqVzY2Y0RNeTVxZWdISHZy?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
   "auto": true
  },
  {
@@ -27967,34 +27995,6 @@
   "st": "News",
   "d": "2026-12-10",
   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVW9LZkxZZE1kdEQtbjZiOTdKdWl1S3U3N0IzZy1KUktFTFhOSVM4S0YxcUo4WEd4WjZLRGg4V3d2Y2NUYnh1UjFfZTVXNG8zcDJ2VDh2Y0tDVjV5enAxU1Q1bkJObDd3ZzNEMU4wb1RkYjlDUmxZcnJpNk1tRWtrNFg4NnFmNmJ4UEtyNjEyZUxpVVRCYUFjeUhPWTFwUXlsZ0pZSDNFNFNBRXVOekg4dEtrdGYwRUcxQkNmR2xPOVl5TmZKOFJ6U2FmRlNselBscVI3STNB?oc=5",
-  "g": "",
-  "src": "GNews: Infrastructure",
-  "auto": true
- },
- {
-  "id": "n5e5764eb47",
-  "c": "Infrastructure",
-  "s": "General",
-  "t": "Sagarmala 2.0 Approved! Centre Clears ₹8,872 Crore Plan For India's Port Infrastructure - Business Today",
-  "m": "Sagarmala 2.0 Approved! Centre Clears ₹8,872 Crore Plan For India's Port Infrastructure Business Today",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-10",
-  "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNM2gxMy1GS2FxaTViSmd3SjRQTng1Qkh6N3ZqMXZURUhjUGdvblZaRUdoTzJ5b0FKYzBQTDRLa1RpTjBCQ3VRdU1QYzJySTEyREJ4VXloNHBaSFd2RGdmRTJmNWZ0aG8wbTB5SUZ4WXdrNFdNOEpyZFVoRDFYdV9VbElXZy1WV2dFU1M4WENXLUhTb21iZ1dSMW02VFh6ekZSVU80SS05cHczSUJfeFVlczhYR2xxQkxnd015akh0Y2t5WFZxTmJGM2d1dFB4UFJIbEdTNm9YTm8xLV9UekNDSFI0Y3FWdmpyNWfSAe8BQVVfeXFMTXZUaWU1RWhOVjV3TnJLNVlKbzVKanNFNTlQd1FOTkFVcEhIbWQwLXloNjNiZDJtbGlESmJuVkdhRVJiNXFCWV8yUS1yemZKaEJkd0o5VlNuLU8xNDlkelNmVWwwci1NV212aTA3c2lLR2RGWkstVTJsUzdKSjk3VWVBU3VrZXlKUDMwY0QzY2hYdE1sbURNZ2ZjWldBUEVDaHdFWnlkbkhlNG5ablZxdlYzVGJhZmpLWjVsZGlMUS1QZVVpYXlWR01uMTlWdkMwMmpQN3U0ZVBfRkV4OENsVDNpRUttNlBOLVVldnllNDQ?oc=5",
-  "g": "",
-  "src": "GNews: Infrastructure",
-  "auto": true
- },
- {
-  "id": "nfbc045b282",
-  "c": "Infrastructure",
-  "s": "General",
-  "t": "Indian Railways approves Rs 468 crore development plan for Mumbai's LTT - PSU Watch",
-  "m": "Indian Railways approves Rs 468 crore development plan for Mumbai's LTT PSU Watch",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-10",
-  "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTdXV2pXRWFEdlZ0bVJldHUzeUt6UnpCVXVIVXl3eS1mNUozbU55R3VROF9ZVmdGdnpzeHZSWDFUR3p6YXVrV05TQXJ4LUhHMFRnTWJLNEZHdGNlZGV4QXJ3THdRZGZNY0ZBa3pzcDRwNFBEWnR0eWl2QnZXM181cjR1N2N3cUYtNkZvcEZlc090LWpleFd6eEt6cnNyRmpGdk5xWHFn0gGzAUFVX3lxTE03X0R3SGc2MDdXSUw3OUUwTWR2d04zb0hjdFpEZkk5Q1hBX0x2RlVJYkRnaFdhRExfQUZCRUxsTkhyUFhZQUVpQWVZWDQ5eU1neU0xbWZBQ2ZOTnFFWTNib0Q2ZV85c1BtSjRmdWhHR1ppbXZyMDV0aUVSeHFaODJ0clExbmlrQng2ODgxSW9BaEFycm52eTV2aS01bzhaQ1Jiel9jdG5yTFlCM2hWMkJtcW1v?oc=5",
   "g": "",
   "src": "GNews: Infrastructure",
   "auto": true
