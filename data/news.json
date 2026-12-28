@@ -1820,6 +1820,20 @@
   "auto": true
  },
  {
+  "id": "nc11b3d53c5",
+  "c": "Government",
+  "s": "EV",
+  "t": "Tesla+roadster+vs+rimac+nevera - ET Auto",
+  "m": "Via ET Auto",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-26",
+  "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXJIemJUV21VZk96U1Q5QkdWbGN0NDAydGw4TVFILXN1c3VBQnJsQUdGLXZncFZaUjk4QjFvN1djekZRLVR2Y25FendxWHFxaHJUSEdMdWZuTUxESGp3b2xNNTkySkZ0Umt4UmFLTm1mVHd2ZVk1cHVQMlNGUDh2bVhn?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
   "id": "n31c5244712",
   "c": "Startups",
   "s": "General",
@@ -4393,6 +4407,20 @@
   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGRJaUVMMTA0ZGExcUZJc2owRXdRckw0RTAzY0hIb2l4UWhPbWUtWFNxT1dGUmE0TGhFa0ExQTZlcnhqWGtrdkkyUnJVT2JDZmRBcFVfZkVuM05YVkw5dzhQbzBnWXozekxwWWpJOUQxRGRoenFrLXA5RGNWVUpmVDdrSXAxTjUzalNwaDZPb25aVG5iUTZxbw?oc=5",
   "g": "",
   "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "n9b392b8fba",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Semiconductors to AI, India accelerates push for digital self-reliance - Communications Today",
+  "m": "Via Communications Today",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-24",
+  "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa2h5YmNGWlZWMkhjbmtXdEVEaWhJNklCWUkwU1I4d0w3MFA1VTltdmhpc2U5Z3BldjgtNlVjTk9mWElVUkR6cVJwQUlfV2ZMS25hTmNXcE1IRk8yY05DWGM5VkVpb29BTFdyNGV1eU55SUpzNUt4RjdYWC1GMHpBZ1pWMWN2RlRRX2dWeXlCbl90ZTBXZDJLVVc1UXdSbW9VWFl6U3dMc2RSS3hS?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
   "auto": true
  },
  {
@@ -8815,6 +8843,20 @@
   "st": "News",
   "d": "2026-12-22",
   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3hja0RMWkE0REZaNVRfX0N1ZUloYzNSbTAtTXU2aHJEQXdrNkVXblQ4RUtMNzBLLTBvVGFlcTJtMlUwaG1pWlV5SFJsblhLMUk0Z2ZYMHhMaU5CNkp1M1hCSDZlMk84MWtMdmRIcXp2UkZsWjhST0hCR0tSQ0hFZGlmUXpnZlVWN3JmQ1ltRWdCdXp4Zzg4NUNjcFp1aTdDQTRxN1VJR1pUWWhhaEU2UkI3M0JyY3dsNkxkTGFxa1lXZkxxbEVZdk5WVlhaUQ?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "nf5b86226b7",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "IIT Madras co-leads India-EU project to make hydrogen from waste - The Hindu",
+  "m": "Via The Hindu",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-22",
+  "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVkN4YmVUemdMRHN4dDlRanE1SHdjUTdfTVlwYjlSSzRiRVFYSEVzblN4VVpzVnBLZm5OclpKNWMzYVAySFFqaS16NjRPVW1DSjlJT2I2RG5GeDNRZVh6N0pseURQdG1qUndobnRneXZvZTFVZ1Q3V1d1RlhyOG1KeUxvZGcySUc4bXhDeXZfRHNjcDRtdFNVLU5Kb1cyZkVXZ3V0V1NNTnllNkVnODkyalFMUERTOFI2MFRvVlpLaUJOdnZfVkdMN2E4X0dCR1BIUktZbWJONDI?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
   "auto": true
@@ -27953,48 +27995,6 @@
   "st": "News",
   "d": "2026-12-10",
   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObUt1aklnLTBPR1FrRFhCdlJTcDNHbGlJX3REWVFVMElBcjZodVdwajMyVkhQWXhSX0d4VlhXRXpnMXpWTm5mSkswSzB1ZUZVUzJDd0VuOWhZWGxzWk9PcmNPcU5HMVJBMGpGeGhQWFppSGczeHBMU0hRMEoyV2dNMXNCMmt2ZC00NlNzT09GNXY2WWJwZlVyMnFmZE95dWVnNDZLa3QyOVZWVWEycHd0Mk9pZGlOOHZKV1NvSlp5LW1IaHdkMkVBMmlxRHRta1ctT2xQUF9ZeTd2cUVBTVFCZkFkcjNMR1JxWmI3MmgtQ0F5TkFYZHhVdGVB0gH_AUFVX3lxTE5nS0N5S05DdkFPdGFBU0R1Zk1JWEthWms1MjJhV211YjUybXVMcFR3cXJSOExIS0RBeWc5b0tlVkRzV2haWGVhOFhYZ3Rzd2w1N0pqWmlWNGVSZV9wYXBBMGF0aExEa2J0VjVKV2JpREl3c2RlSmVrRjMwNFNOUjZKSXd3WTNnSUREczhhMFFTWkJKckRzNUphMUFuQ0RvZE5JZEgzUXB1bDFLYVdrcUdrMHhkLUFmNk5vbnBsR0ZIOERXUTYteWZsQ2p4Uk5hR3V5U3dOTTAxV3NPSWZEeHNCVFR1T0ZRY0tTSkxPTW16WEVuTjVhX2plQW4tS3hiOA?oc=5",
-  "g": "",
-  "src": "GNews: EV policy",
-  "auto": true
- },
- {
-  "id": "n5773401d71",
-  "c": "Government",
-  "s": "EV",
-  "t": "FTAs to open global markets for Indian MSMEs; boost competition, quality, says CEA Nageswaran - ET Government",
-  "m": "FTAs to open global markets for Indian MSMEs; boost competition, quality, says CEA Nageswaran ET Government",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-10",
-  "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMThsbGZndFQtdVRmR2JGRC0yektuYndBOTZ1bVBtZ0U1bFFDa2F4N3FWSkxHLXFXYTRwd0NaMUZzUWlqRTRDUDdvYUcxWklnTVAzUmhCcHhZQUdmbjU5dG01aDRKa3dXdEhidmpYa2d5Q2hjRnJzd1dCdHNZVlYwbEs1NGVCV2djOFd4RFZDdk83dDFiQjlidjk4N1k4UkhyY3VrVU5jYVZtbkhUazZLTzdqZVN3aGQzRnl4LUFGam5qUnduOUloNkU5SzdTMnpNekJlbmdfRnZfNXVJR0plWk9qZXl2bGlrVnhSSHRzbmd6OU3SAfgBQVVfeXFMTk9hZHZXOTd0UHRFWEl4VHpSWmE1TmJWQ2ZqRlVJNlhRN3VPMVZoaDFYUTNxSFlSNktlM2JNZGY0Q216c1B2b2o0a05QaFFJRkZtOF8yTG9iTDhZemRMRlFqcXl3TUFtRzM0MVpXa2UtSGZiQXNLc20xMlM2cUJ2dzF0dzVyM1VZbGNqN1U3dkJhU05WbC1xMDJLdnBNcWp2Mi0zMmIzLVJmQ3htOGtUNWs2LV82emJHTG01bFRuRVhKbThNd28xWUJ3SzRPMGo0cUx5ZjVVdGRWT1NVcFdnemxtVlhFblZmc3lDZ3ZXVUM0RWlmUXFZTk8?oc=5",
-  "g": "",
-  "src": "GNews: EV policy",
-  "auto": true
- },
- {
-  "id": "na78a9be106",
-  "c": "Government",
-  "s": "EV",
-  "t": "Uttar Pradesh to evaluate five AI solutions for deployment across state departments - ET Government",
-  "m": "Uttar Pradesh to evaluate five AI solutions for deployment across state departments ET Government",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-10",
-  "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMU5iQ0lDNGlucmZGMWN1a0tSLUFXNHgydWVfdVdIUU1BYklpelV4VklUdUQ2dHVveEFnTmFSNEVvcnZkbEo5TDhMaWxOUlhGM1hWZjZRa0c5c2w0bXc1NWhUd204S1d5d0lQbS1PM2pLX3Vyc3A5X19JcXBmcHF0MDZFdGRpUF9ISkhjZTlKbHVUOXQ1VlRPYXpTX3NVQWxlVm9yR1ZOazFmLXFRcXlJZzkxWWJfM3hZN2JtMS1NM21ZZHh2ZXNPdUg3eGplZUp6eDBkSWJaeHR5cnd1aTc2QWlJSHFhcHk1LWptWHd30gHzAUFVX3lxTE9DYXNyeFl3cU9fS2g3ZUlWX1ZyLVdfNHRkRUpFLWtjQkNtZDBDbWNEOWQ0ckVRQU5aOGZUWkZxdkE2TmdVd2JOczlZLWFxVkxlaDduZ2R0ZjdlTVFZdllwMnZtN2RZck1oWk9yZ2VMZmN6dEpOY1cycEstTDhiOWl4VW5pMHQtZW9tcUhkSEZLQkRNNGZwTnZBX2YwVERHN0J1SjRnS01mRlJrcVNqTlVNaUY1S3pVV3RZTkVER0F6QUx4ZHAwcUtFcHRETUZyUzdLb1dfYXQ0ZlFkUEg4Rk9fOWdfeThSbDY1X0lHRExJYWdmMA?oc=5",
-  "g": "",
-  "src": "GNews: EV policy",
-  "auto": true
- },
- {
-  "id": "ncfbb294d83",
-  "c": "Government",
-  "s": "EV",
-  "t": "UP govt committed to resolving everyone's grievances: CM Adityanath - ET Government",
-  "m": "UP govt committed to resolving everyone's grievances: CM Adityanath ET Government",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-10",
-  "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYkpQOVVqTEhSMjZyNWZsakFhMm53bkZtemozZkxEdDdQbEpXSUpxR3VZUFdmbUM1T0xVS3E5X3hET1dFS1k1TThhNjZTUlo1WUFSd2tueFhSRUJRTWtJRTJUaVlQZlBKYnpsVEdLS3BTWlJUTmE4cnE2OUJ5S2pxcktORmhFd2pKN3BYOXR2eUJ3ejI5Z0xpTVFZNGZrTkZaZ1ViQm1SN0pkdEVVS1N0cTZ6YVVzR1RyN3ktemJxa1AxWEJqc2o3T1JTUTNCX2FzNEZaNGd30gHbAUFVX3lxTE4zVDZ0Sm5od0N1QThTc1pla29pclRzTVhObk5RWUNiWjJmYXVoNlFtSjRwN2tzUEVBUTdzUlQwMzN5Q3FtT3c5R1lqZWI2c3RPS21zX0JqNGFOcXhVX3BrUTQ3bG1qZkM3VUJJLTFGRk93SXVuT0N0M0pZYzNiMHJuRU5TVHVyWVdqdjRSWVRqWGhfb1ZXOVlaOV85X3ZNNlZfZ3B6LVNkaklRLUVZYzNwLVRDN2wzSGpvRnpRT2RJcXdnLVhoWHBWb0dmZFhNeWctMUR3RmR4UWx4bw?oc=5",
   "g": "",
   "src": "GNews: EV policy",
   "auto": true
