@@ -28,6 +28,20 @@
   "auto": true
  },
  {
+  "id": "nc9149df510",
+  "c": "Global",
+  "s": "Semiconductors",
+  "t": "Semiconductors 2027: Who Leads and Where Terafab Fits - Live Trading News",
+  "m": "Via Live Trading News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-28",
+  "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT084UG9xTXU4M3JIbjZxWm9mNXVNN3dsN3Z4LUFOMGlCWlQ0WFNwUmVxN0ZOaS0xYXY4RUNUN2RMNjZEUG1Rd1Z6THQ5U0tqNHlGUHh6QzJJMnJwYUJ6QUItMlRqUy1MOE5PNEJTSDU0Zm1JNW90WWhOTV9ObC1XQjhWelBJQVlHSkluQQ?oc=5",
+  "g": "",
+  "src": "GNews: Global chips",
+  "auto": true
+ },
+ {
   "id": "n56c7fb5a37",
   "c": "Global",
   "s": "Semiconductors",
@@ -905,6 +919,20 @@
   "st": "News",
   "d": "2026-12-26",
   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPell6T1dtMk9XQTcwa3FSaDVJdXlhRms3Qlkyd3YzM3pDbjJiVE9lcnZPQWVDM2JYamNtaEFRRlBXSWw5NzNNaU9naXQzRHBVTEhJQlpPZzl2QTR6R2gtOGEwNDJyd2ZMSk1xQnVlZnFOUDlveldacUI0RlM0d0J5QWpxcWVrQkNGUTNYU2xsM0JLVVlEZlVsLWlqbzVUTUIwQ2JCVVJLLVNDak5mQ3hDQ2tvMXVvRF9wWFRVbl9sRkMyakhVY21ibm5Cc2NuS050ZEJSMmJn?oc=5",
+  "g": "",
+  "src": "GNews: Infrastructure",
+  "auto": true
+ },
+ {
+  "id": "n0d48a8a483",
+  "c": "Infrastructure",
+  "s": "General",
+  "t": "HCC Secures ₹1,662 Crore GMLR Phase IV Contract Through Joint Venture with Aakshya - scanx.trade",
+  "m": "Via scanx.trade",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-26",
+  "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZnFiVEhuYWt0T0lHZTJGSldTSHUtNVpicXVkSkpMU3A2YklhdDhZX2tKMlg2cDl2ZG00eWp6REl2Q19PNVN5Qmd4X2x6WU9ya0R0MW03QjM2OTBzZHlCdkM1a0I1WExqVXJEN2ZQWGRicXUta1VMVzhGc2d3X1ZKU0VfVlY3c2toUDJPdXZNMDNDYjFzcFlELVNpQmVxbHo3WVAxLXBDTGk0NHlWYmY3V3hjLVNSR0UyTkE1bl81S1BnWGxvbENJUFp2Q2RCSzY2S0NLNFFha0NFdndJanhMLQ?oc=5",
   "g": "",
   "src": "GNews: Infrastructure",
   "auto": true
@@ -27969,34 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNFFPaE5PekJSWnFDaThrZ2lfS3pSOUdEUEUzWGlDTmM2alhidEtSRnZKLTdGWFVIaDlVT2VnMm9fY1k5RGhJRlFEbnVxWGVSMENzZTY3NkZjaEhxUExrSXI1QTBGTkhJYXk4NEJ4Um5VaU9sX2dFT09FdnNCWXIxR0tXUGhXT0xnSGk1XzVIT010a0ZOMFRsSGprRFIzWXRqSGw0VTcwcjRnOTY5QTlHQWdycjBjWDVYWlZSSXMwdFMwcjVZdjlF?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
-  "auto": true
- },
- {
-  "id": "nb9ed9e870f",
-  "c": "Investments",
-  "s": "Semiconductors",
-  "t": "Murugappa Group's Carborundum Universal enters semiconductor manufacturing with $141 mn plant - Moneycontrol.com",
-  "m": "Via Moneycontrol.com",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-10",
-  "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNjRGOEFlWGdyTnBzdEZGS3ZwQXRnNVZ4ZGNBWHBiNTFjRlRkNkNJUEJrTEJId0JCT0wzbU8wMW1iRVlNLTUyeEoycWlhVks5LXE1cG5teGJVSjJSemEyQkVMcHNqalhTdjJVZWF0dGNtOWU2S2VSdmFiLUlNU0k2Q1pydmN4WF9HcmVTUURYZUJuWWktNUQwRDVaejZselp1cnRHTl9sNF9OODZteGtlM01GT3h3aWk1N2RqUURwdEl0NTJIZFdxN3JaUnRkNENTT2JLZjhMUmhCNWc2NUozUXlQaGQ4bWhOdUxUT2hVSDM?oc=5",
-  "g": "",
-  "src": "GNews: Semiconductors",
-  "auto": true
- },
- {
-  "id": "n7cc04f23b4",
-  "c": "Investments",
-  "s": "Semiconductors",
-  "t": "CUMI plans $141 million silicon carbide wafer plant in India - Urban Acres",
-  "m": "Via Urban Acres",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-10",
-  "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zRXdrcXQwU0VQbGNQOXJHYlBibmdfdVZnVjMtZVdwQkVuM2lfU1g0aldQZ3FNTV9YV09wYXMyei1Bdks5aTUyWXNHWnJWdExSaHloRlI3OTUyS2IyTmh2NTZLSW5iVWVsRC1PVi1pNTNHRVB6NDBvck9B?oc=5",
-  "g": "",
-  "src": "GNews: Semiconductors",
   "auto": true
  }
 ]
