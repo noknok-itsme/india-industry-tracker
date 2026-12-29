@@ -14,6 +14,34 @@
   "auto": true
  },
  {
+  "id": "nb52d9d2cea",
+  "c": "Government",
+  "s": "EV",
+  "t": "BYD Sealion 7 price: which variant should you buy? | ThatsmyEV - Howl.Link",
+  "m": "Via Howl.Link",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-29",
+  "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9DcFJycHhmQXVYU0VhQVpuMWo4RV96dTJUU2cxRnQtUDRRREwtVEptOEtHRXdqV1JPcDNN?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "n664758f26f",
+  "c": "Government",
+  "s": "General",
+  "t": "Drone Arithmetic: 15,000 promised, 500 counted - AgroSpectrum India",
+  "m": "Via AgroSpectrum India",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-29",
+  "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDdfdmF6S2FZSGdhNkt1R29OS1JSLWFIUURHZ1ZqaVE0eWVCWmZ1Z0VxOFhtS0JKc0FSWnFPVm1HaE9CVVRMalRpY2Z4VEV3Vzczb1R1ZGVxbnJ5SWg5VFBnSThiNkVtMHRVeHh5RFpENTc3YVJkeDY2VFdfb3J5cDVlOHBnYW5ocnBXWVdYTEh3X21GbEdDdXIyajc?oc=5",
+  "g": "",
+  "src": "GNews: Cabinet approvals",
+  "auto": true
+ },
+ {
   "id": "nbc727f8360",
   "c": "Government",
   "s": "EV",
@@ -8957,6 +8985,20 @@
   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE03Q3I1WEJlYVppYzRsamRXY0tYaEhVTVF4RVAxdENEYkJOMktGTFVpcjNnZFhVYzY5MHMxZWY5Z1ZTd3pKLVFRYU4tYWdhMVRkQVlicTBXV3JHaWVJLUpJR2ZFNEt2bHd3LUswSnBRTGlMdw?oc=5",
   "g": "",
   "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "n263886ed0d",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "India's steel emission intensity 41% above global average: Steel ministry - Business Standard",
+  "m": "Via Business Standard",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-22",
+  "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVEpxemxIZGhKb25lYlg3UnNsd2xhV1A5aHJISWQ4VVVfOGIwZ2phci0wcjVCZ1pRM0oyWjFkS1gxTjZqUmNuTFdjQlVEV2NneVpPRzlXd3gtWFkzN3p0REI0QVltQ01TaldqWEJrenNfTzI0dzNfWXdrUXVpS1RlYXhnODlmUkg0bkVVSmJSdkNNTmdPakg1QlFMVlVlWk5sRXpQaWF0dEcxbWtCbWdVcV9EWTJ6SVFMdFJpdzZXQmZpV095Sk9hYUNueE8tdklPcVdMS29R0gHbAUFVX3lxTFA0OGNLTnFNd2FRdEJySGxoRmJMRmRkcjFuSjhLU2cydVN4MlJoOXNSdnlJNzYtaVVIQzJCRDRxWVBZamh0OEtGZzF4bi1ZcDZQNWxWcDVPcVNtejdRaFlVVzJnSWt1SHlWMHFIendTM05IajdZV0tSUW9yeG9rQV95eFJmamtJZGljcHRRTkxOcXlQS0ZrOXZVeVhKcWVub3NkSFR3ZGc2RS1Yd3g5aUJvemRIMUZsM1o5cUx1ZW1HeU9EZjJ1VWpNaXVkbEtEMF9UWDJwOGM3Vi1ZZw?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
   "auto": true
  },
  {
@@ -27955,48 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHJvUDB0Q1dRWGV0NjJ5YlFMazdfS3dHd2N1ckR6UWJTUmtHU0xIcG1fVEphTzEtWXp0OFJqSTJvNXRaWEJRQW9wMVZTRjNyVWdoc09vRTVUcFBVMkR3WEJKRlNFbk5XNzFwTTFUMFkyQW9KNUpPWG9JSmdTV1RpOA?oc=5",
   "g": "",
   "src": "GNews: EV investment",
-  "auto": true
- },
- {
-  "id": "n3afcfbcf85",
-  "c": "Infrastructure",
-  "s": "General",
-  "t": "Triveni Engineering approves Rs 133.50 crore water sale - Multibagg AI",
-  "m": "Via Multibagg AI",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-11",
-  "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdDFyQjN0cG4yTjlEWnhCSGM1YmZzSnRLeThoZjRYZW5neXBBWFVYOE5nQjhZdDBzOEg1Qm9xdDZZelFUeEFjX0ExMlM0ZFQ1ZlVicnZ0Sk5PcWRtRWdjelNkelBFc1RxWXlTUTBVUkdldHoteGlLek1SX3JYU05FZTg1Zi1GNGoyUzdlSFdOeEJzcUNRYk1YVjZZa1hUd1pQdXJsbHhHaE9LLUdUQ2RmaXdvc2dZNFE?oc=5",
-  "g": "",
-  "src": "GNews: Infrastructure",
-  "auto": true
- },
- {
-  "id": "n34190dd9a9",
-  "c": "Infrastructure",
-  "s": "General",
-  "t": "Triveni Engineering Approves ₹133.50 Crore Water Business Sale - Multibagg AI",
-  "m": "Via Multibagg AI",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-11",
-  "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT0EwWkphV3M4YnFKYVZaNHlhSGN3cElyMUVVWFJ4bVN4dHlZZEVqSWdSM3FIb3doUWtnemxiZHRqR3V1TEFPa0lkUHAxdzl2enlzUEZxM3hXeHpMU2JVWkFuUjNQU2NLQjFRYUxXZFNDR1Zud2lRX1R6cFBWbVdKY3ByajE0ZjVOajJYMTR1aHhoSHBDOExETkQ1Tk41S2ZvSmEzWkwyZ0x1UQ?oc=5",
-  "g": "",
-  "src": "GNews: Infrastructure",
-  "auto": true
- },
- {
-  "id": "n295fd021be",
-  "c": "Infrastructure",
-  "s": "General",
-  "t": "PMC Approves ₹34.30 Crore Contract To Build 100 Free Public Toilets For Women Across Pune - Free Press Journal",
-  "m": "Via Free Press Journal",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-11",
-  "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMEoxeFRQOXA2cFFndzdILUhNbUtHRDNaZ05LYjF6QnNUTXVPQmNELXFPcXd0SHJNdVlnU0dzeVluSUxrLURpNmUwaTB3Y0xEdXBLT3o2ZUllU0RiTHFkX3BJdmhGM21WdUJSTENLSVF2Rm9NWGdJXzV1RmtTMkJxbURObnRJMVFyMm9YeGdVY2Rxbk5MQklEMkpGZmRiSzRmQXB3VDJaa08yWjYxYlFfcjB4UWE4cW1kcWZ1OVJoRk5mUdIBxwFBVV95cUxQcDc1TW95QkpyYkhkR1I5bkVQd0lpRm1hX1ZlMWwwM2ZSZmFKVUwzdGxENU9zZnZ5Qk1JTVdIZWpqSGhZNVozck5KaWNzUTQyU0dEOTlJd01IV3BFOXpwSkpnSE8ydm9RQ3M1T280SURQd0NhaXlJbHBpdmFQRVNhdW8xakZSa0M4bVFmVEE1eDFwOHBveFYtWHl2VGVtMTJCN0ZHcEJEYWZITzZONFVERV9NTy1lM3VGbmdlU19WTkZCcjhpVHcw?oc=5",
-  "g": "",
-  "src": "GNews: Infrastructure",
   "auto": true
  }
 ]
