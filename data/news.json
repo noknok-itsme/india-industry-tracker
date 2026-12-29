@@ -560,6 +560,34 @@
   "auto": true
  },
  {
+  "id": "n120b88ae15",
+  "c": "Government",
+  "s": "EV",
+  "t": "India's EV push runs into component localisation challenges - Team-BHP",
+  "m": "Via Team-BHP",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-29",
+  "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV0JZSDh1ZnQ1bE1kSE5ndndGMUs2T3ZUeWN0MFJCekloeXZLbTNWbEVPVGN5MDRiM0g5aVRNZGdEbmRzQWctdTJHMUdzZ3RxekdVS1Q2VDItNDBzZHljSllsMmFGVlVQbFE1ZzlTUllFUXB6amJ2aElwcVZGUzRHZF9pNzNfQ2dOVUdPTFR2dmJfZ0VEb0JoYUJDckVKeHBRcXBXY3hvMjd5Z3ppd2hDOFpCYnY3QQ?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "nca8f819df8",
+  "c": "Government",
+  "s": "EV",
+  "t": "Yokohama+india+tyre+capacity+increase+to+6.2+million - ET Auto",
+  "m": "Via ET Auto",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-29",
+  "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS2pkQ0VSN1k3WFM4TDVSYlpfYVBZdHRTbzFxSi1aZ1pPSDdRa215UzhWWEFtS3ZPTmVtZXc0SFhEaEpLMEtZRzRSd0psM3dZUUxfeUZlcUZNbEQ1cS1Fd1JQV0wxTE92dG5lUl9LRFRKTGJfbkJwWkphem8xc1g0NzZSaUtYQlkya2dtQ0l3WUZQQ3BlZEJ0Y0ZJTmFlSFE?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
   "id": "nbc727f8360",
   "c": "Government",
   "s": "EV",
@@ -1621,6 +1649,20 @@
   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc05kRzBVMGE0ZS1GWngxa0x5ZXNOMmJ6LXdBWHV1VGF5OXFyb2swVnpKcXMwYnpuenVKbjRPWV9ORTUwa0hpaVdFUW5Sd1VZT3VXU1pYSl9MNjlhWDdKeHpSUG0wLURCTzNnamRJSXlJS2tQc3BhMFRnLWUyeGVXUFhCckd0d1ZOUk5ydXBUakF4ZzNaU3lSQW53R3dXR3ltVkhYbUYtc1puc0Z1SGwwYg?oc=5",
   "g": "",
   "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
+  "id": "nae3abe0efb",
+  "c": "Investments",
+  "s": "EV",
+  "t": "Gujarat Strengthens Position as India’s Emerging Automobile and EV Manufacturing Hub - Bold News",
+  "m": "Via Bold News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-28",
+  "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenljeGw3QlRMcGRsRjVRNHJDS2tGNDA2ajBlb1puZDRibFVsdGh2S0FIX0F6b2ZhT05abmxKQjkxT3IwVGNTVkpMMENYdEV5Y1pWN2ZBNC1jdVJzeXRQbkJSMXVwLTlnbFBJak9DVHVxOW5kdm9nclZINFpYXzNFbThsTkJpZ1MzUGFYOWRkQmJzNnhORTZNbzU0UEJNR1IxVG83eDllWnhsNDBzZ2dnSg?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
   "auto": true
  },
  {
@@ -27955,48 +27997,6 @@
   "u": "https://inc42.com/buzz/sachin-bansal-challenges-fresh-ed-notice-over-flipkarts-myntra-acquisition/",
   "g": "",
   "src": "Inc42",
-  "auto": true
- },
- {
-  "id": "n98cd4f3a56",
-  "c": "Startups",
-  "s": "General",
-  "t": "[Update] Atomberg’s IPO Oversubscribed 2X On Day 1",
-  "m": "Update | December 11, 17:28 IST Atomberg’s IPO closed the first day of bidding oversubscribed by 2X. The issue received…",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-11",
-  "u": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/",
-  "g": "",
-  "src": "Inc42",
-  "auto": true
- },
- {
-  "id": "n21ad1b5c4c",
-  "c": "Startups",
-  "s": "Defence",
-  "t": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation",
-  "m": "Defence Tech startup Raphe mPhibr has raised ₹200 Cr ($21.6 Mn) in its Series C funding round at a valuation…",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-11",
-  "u": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
-  "g": "",
-  "src": "Inc42",
-  "auto": true
- },
- {
-  "id": "n17b216542b",
-  "c": "Government",
-  "s": "EV",
-  "t": "Generating employment opportunities is main objective of government: Gadkari - ET Government",
-  "m": "Via ET Government",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-11",
-  "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVDRCZmU2WkJrWnd5Z0lmelZMZlF6RTZzenNzNzhOVDJCNjBBTUhuZW9PTUY2b01PVk55ZTZmcVQwbWtEbDVLbG0zRUZaTVduTUotaUNlYTdHNEd6ck9JSzFqY2hBdWZTTXVPVDJhVGI3Rkg0UDBHZUptcUhiaVNGajhwOVk2aFhZMHpXNGNLM25BZ0Z5czdKbkxpVnZIZFVlOHdia3ZIRTBLVW94NVhFRVZpQy1zSDFnQmRYeFRrekNPY2xkVkpla2ZqTHBaem54SjgyWU11bVgxRGdWb2RpLVdHN1nSAeQBQVVfeXFMUFQ0QmZlNlpCa1p3eWdJZnpWTGZRekU2c3pzczc4TlQyQjYwQU1IbmVvT01GNm9NT1ZOeWU2ZnFUMG1rRGw1S2xtM0VGWk1Xbk1KLWlDZWE3RzRHenJPSUsxamNoQXVmU011T1QyYVRiN0ZINFAwR2VKbXFIYmlTRmo4cDlZNmhYWTB6VzRjSzNuQWdGeXM3Sm5MaVZ2SGRVZTh3Ymt2SEUwS1VveDVYRUVWaUMtc0gxZ0JkWHhUa3pDT2NsZFZKZWtmakxwWnpueEo4MllNdW1YMURnVm9kaS1XRzdZ?oc=5",
-  "g": "",
-  "src": "GNews: EV policy",
   "auto": true
  }
 ]
