@@ -42,6 +42,20 @@
   "auto": true
  },
  {
+  "id": "n557f994ab9",
+  "c": "Startups",
+  "s": "General",
+  "t": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
+  "m": "The 2027 Startup Hiring Reset The Indian startup hiring landscape is undergoing a major shift. Founders are aggressively using AI…",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-29",
+  "u": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
+  "g": "",
+  "src": "Inc42",
+  "auto": true
+ },
+ {
   "id": "nbc727f8360",
   "c": "Government",
   "s": "EV",
@@ -4505,6 +4519,20 @@
   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa2h5YmNGWlZWMkhjbmtXdEVEaWhJNklCWUkwU1I4d0w3MFA1VTltdmhpc2U5Z3BldjgtNlVjTk9mWElVUkR6cVJwQUlfV2ZMS25hTmNXcE1IRk8yY05DWGM5VkVpb29BTFdyNGV1eU55SUpzNUt4RjdYWC1GMHpBZ1pWMWN2RlRRX2dWeXlCbl90ZTBXZDJLVVc1UXdSbW9VWFl6U3dMc2RSS3hS?oc=5",
   "g": "",
   "src": "GNews: Semiconductors",
+  "auto": true
+ },
+ {
+  "id": "n236e7b9afe",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "India’s Solar Module Manufacturing Capacity Reaches 231 GW - Energetica India Magazine",
+  "m": "Via Energetica India Magazine",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-24",
+  "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ0pqODh2eklONnkzVjNHM3A0bVA2WDhpcmk2VW0zTFlib2xHVG81MngyZWU0ZzhJTDl1dWlkNmdzWlliV3Q3bTljc1BZYlBCcnFMZEw5clg5RF91clgzZUhFVzVwUWpyQ3V2b19CXzVGU1J0Znpia3dMZ3MwRG5YdXRZcHA1LU9UUXlFSC1WQ3RlQUhmREE?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
   "auto": true
  },
  {
@@ -27969,34 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWR5dm1HcGVCdkhZUUthd2lwTE9hR3J0MXBUTUMtMTd5ZHpqWUh6TEZ5LUducjlPUWNPWklyU2l5a2NsRTBoSF9tcWo4Z0Y3amNVRkd4MG5wU1BDb2VLUHdKMko4bGZ2aHp3eFlrMlcwWEVjcE03cG01X3FOZmJTV1F3RWNSUDZSSUxQaUtCSUVuSnVQWE1hT3BRdlhoTzFUNU9mYkpwekdxQjVFTUlpYXpSOVY?oc=5",
   "g": "",
   "src": "GNews: Semiconductors",
-  "auto": true
- },
- {
-  "id": "n2b91303b95",
-  "c": "Investments",
-  "s": "EV",
-  "t": "Electrical Panel Manufacturing Plant Setup in India - IMARC Group",
-  "m": "Via IMARC Group",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-11",
-  "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUXdUV2JUZDBZWF92UmNuYXF2b0loNG8wamJTdU1iX3VEWG5qR3dsREk2c2czbV9hblZJc1E4Nk5ucGw0MEtXZUlkZGFaLUFFRUxXSEpzTmNiX1FKaXpGR0Q3V3o4ODlSVmU2c0VoT3RPcWlwY3k2cjFtUTRKYnVBUkZ1bko2WDdMSTNzV29wUjdudw?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
-  "auto": true
- },
- {
-  "id": "n7928c4aad4",
-  "c": "Investments",
-  "s": "EV",
-  "t": "LNG Manufacturing Plant Setup Cost in India - IMARC Group",
-  "m": "Via IMARC Group",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-11",
-  "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHJvUDB0Q1dRWGV0NjJ5YlFMazdfS3dHd2N1ckR6UWJTUmtHU0xIcG1fVEphTzEtWXp0OFJqSTJvNXRaWEJRQW9wMVZTRjNyVWdoc09vRTVUcFBVMkR3WEJKRlNFbk5XNzFwTTFUMFkyQW9KNUpPWG9JSmdTV1RpOA?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
   "auto": true
  }
 ]
