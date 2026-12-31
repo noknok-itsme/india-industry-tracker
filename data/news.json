@@ -840,6 +840,34 @@
   "auto": true
  },
  {
+  "id": "nfa782d0f28",
+  "c": "Government",
+  "s": "EV",
+  "t": "Delhi vehicle registrations hit all-time high at 9.3 lakh in 2026; EVs cross 1.2-lakh mark - The Times of India",
+  "m": "Via The Times of India",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-31",
+  "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVjFHU0ktOVVFQk9rbmJIMTlzYVZsaFJ6bWxIc2tEOHNhWXRuR3Z1WlVnZ3ljNHpLTkdCS0hERWxfR1hWVTRTSDZnWWNZZHd5OXRoTXpQR1VRYl9IQlU1ckl6NEJnMGlSdXREUEdzeFlQNkphS3Y4bmFQZzNqdFF2N3J3ME13YjlXaGd0WHNKRUt5SFlMWldicUtFaV95Nl9ydVBsWG9rcG1fcE9lUmpWNVVFUXIxQk9JXzR2NTZuWnpWc041NTJsTF9sNGNiQndPRkUtUDdXTHl4bnlVOU9sNnRlU0VmTlBINmRwSmdpQTlvc0Et0gH6AUFVX3lxTE41NmlfcWhNMWE3UDJLbzA2c3AtclBVa09zM1plTEdNQ1ZYbVFvMGlpQUttdXVETW9GNTA5WkNoU3BMQ3M2ME5GaDJLS2xicVhyc3JkbDc4Q0NpNzRZS0d4MEJPME5RMkdyVWc4Y2d5SG9TUHAweTZhY0J1LWNILThtVUE3U1VnMHdxdVJDM0lFUVhJVTM0SGhkU0hlbGtCNFFuV2F4ZDYxMmtzenpBOHJ6QzhSTHdncWVDTlRsOFdaVE5Gb0pTV1J2a3hrdDdFQjg2aUJOZ2pPNUhfbGctWlRwZzhvTjY1ZmczQkhRQnEtWndjNUo5czR5RGc?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "n608bd37559",
+  "c": "Infrastructure",
+  "s": "General",
+  "t": "Solapur-Beed connectivity push: Inside Maharashtra’s Rs 23,926 cr railway expansion plan - The Financial Express",
+  "m": "Via The Financial Express",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-31",
+  "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNU3VuTWNXRzNkcFJYRHFLZkswWHp3OU00SklwbUJPaWgxMmFWV0llT1hLRnhwN2pkSXRzaVJwVjRCcU5sbGtUUG9QMmxMbEY0aG1VLW1WY0xVOU5nYmZpamp0UHlwak5Hc2JuUGNFZGpUbFJ3a3dmcDNRdnozejl6SG9SQy0wajY1VmVIUldxa1VjcmxWd2JTMUdXV2QwcDBZMDV0Zm1zV3Rjall1bEdPeThKdDlQdmpGVWVpR0NlN0hfTWxsUmQyakVWNmpoQkpEblNjOGh2WXplNFdWcHfSAeQBQVVfeXFMT2lUTHpON012a3pyMThDSlBLTHk0TnFIRHMzYW9xZnNZeDJUZjU1bVpSOWZYb3VmcmQ3U0lQNnloMTlEXzl5T0pZZjkzdmlfbnE3aGJNU0RXdUF6Rmt0bkl6VHhRUFZlWnZxMG9RQzJta3BsdXZlbm4wMHlRb1lYQXUwX3ZWSGdtOGVRMTRqT2JQNU5UODh6WWhocmVzclpsRmFFRDNIS1Z6MGU5N2pwZUtNUHVRWjVfenlsUGRpa0RHellmcXN3bmVLSEVER1o0UE5HZ1JIM1ZYRU1XSXZVUTZHZ1M3?oc=5",
+  "g": "",
+  "src": "GNews: Infrastructure",
+  "auto": true
+ },
+ {
   "id": "n3c07d99067",
   "c": "Investments",
   "s": "Semiconductors",
@@ -2699,6 +2727,20 @@
   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObUNHSjRFeTlROURrTWdJb21kLXNDVkFXbXZVR2FWTENIcm1HTDc0eXhGeWJsN0U2VTBKOV9XeVRQcEU0OU1pZzFlU3NMOEU5U1BNM0NlTmpNTkFqUjM3WnIxS09PbkZqbkxla1hIYndvVHpKZ1hyS0o4M2VQaTEyRjhpRmEyREpXV1JmeTBNRGVMTjQzT1B3ek9JV3J3TWZ1M1lEcVNJS3doYUg0Q2dBLXlIS3FRSUVMcjVmVjBFTGh1cVBUa1IzaNIBzgFBVV95cUxPTWoyQWtYb0JGX1QzLVJuY2twcWV0V01Vd3hUY1lDYTlvUDQ0WDV1RWgxMTk4Um5oQnlPM2xwZ09PMWNFeklNNmEyT19hZGZ2ak95Z09pbzBGUUx4b3piZU80Uk5kbHdtaHB5eFlKWjNmTGtLVV9GV1g0b3VmcVhkQk1IM0ZNUndDbFNFNGRLckJlR001ZzdnVDZ4RV9EZTREODJzNTlmTmh3dExMZHkxY0pTOS1uaXI4Z3JqbldqMmJYb0dmdWZlMm1DaWhadw?oc=5",
   "g": "",
   "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "nd38092541b",
+  "c": "Infrastructure",
+  "s": "General",
+  "t": "Priyanka Gandhi allocates Rs 12.51 crore for Wayanad development - The Economic Times",
+  "m": "Via The Economic Times",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-30",
+  "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcmlzSjRHYXVwWHU0TmtvaWY0RG83VWNNTGRrUmdZRW1nWklqbzV2NFU3NFY3aEZWdVZwRWVhNWFoM1ZvNWRmYVNRV3ZwaFd2VTFvZkJCNWJGM29LT1JOOTZLZ25OZ2ZkU1pySGtubDNkOTR5STNFVVFKZlpISG10RlYyMExsa1RIZThQSEd1TDBuQXdJRl9UU3liTU02XzFBZFFaSzFlUjB4ZFd1VktxNUludENZN29vbWRwYjNPVC1jV1NuLUNTaXlETTF6OGpDZGctckE0cl9SbGvSAeABQVVfeXFMTUxPeG51clhfWHlCWFBGWUE3VzZnV3hwVzk2TUkxWlhyNGJxXzJhV2pqNlRtV0tySFB0WGtNeHFXNGxyWlVyUDFSaXpVaW0tSEswMnNIcklEY2ZHOTh3SG1oNFB4TkpPOVRiUG9wMzJucUVPRHp2OGNJc2loQ1FaSHhoUFZQazhLQjN1cDFRUGtaT0llblZPal80YWNRRHlSOTdKVkEtNk42a2x6X0lYNWVmNnRIMHFnS0F1bTMzdWdGZGNBWnRmY0VyRWZtdEZhR09MTzlpRWtPWVVFMnlxRGo?oc=5",
+  "g": "",
+  "src": "GNews: Infrastructure",
   "auto": true
  },
  {
@@ -5737,6 +5779,20 @@
   "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNOVhlTVJhS2NhVHVhWjdwekE4QzI5SVM4OU4tZ3R1czYxMHlYb2I5VW4tMGdJUzhQdE9CV0FNUzhKMFNFUGkyN0dVMVFyLV9DWldTQnk0T01iMjBYZHlNTFdDQlhPWENkT2NMMWhsbHl0c2ZBOWtWbmpSWUd3czhWNUpRMFZUbDYtNWV6ZERCWFJMMVJBbkJSS2oyTnNLd3A0TGx1Z0F2bVpsMVlKb3dfbC1ScWJmNkh3b01LX29uTlBQeDhEZmgzV3VMNFMyOFlGOGdjNW5WeWQ3a2hfOURxRHIxXzU2cWp1dVJyRlA4YXdJZkQ0VDJtUVFnYktCN3p4dEJGa3BMSTPSAY4CQVVfeXFMT0xWd3pKQXplMzJjejNKaWF6a2dJLVlCbVF2Rk5sMklld0VDbkxiN0JDT25IUHVSeTZBNEpYQjI4VldzbkFiRHlpWkl2QUVLSTc3TkMyQ2ZNMWVraWhxNzJLUXozZ0VvRGpoNG96N0dobm5xTWFZdFJsTlZYdlNUZUd3c01UZGMyV2ZKcWZJLUlERm01SFdfcHc0LXRWNW90a2taSDN6QWFDZjRIX0FITHFEN2FEaThqZXBZQlRHZ1VxVlBiYWNMN3ktTnp0OThCWUhKM09vMERJQks5QkY4dTZoR3Nxb1Q0MDZISEFHN0dWQXRyVFMyWS1sell5UWxlaDZwUFZicmdRdmpYOGVB?oc=5",
   "g": "",
   "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "n77449bf317",
+  "c": "Infrastructure",
+  "s": "General",
+  "t": "Infra Projects Face Rs 3.31 Lakh Cr Cost Overrun: MoSPI - Rediff Money",
+  "m": "Via Rediff Money",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-28",
+  "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNemN5QzJnRG1qS0xSc2gxbzNPVHVFZWdjN1N4dU81TEVJMkFkQTVZR0RYLTVkdmNxejgzeXhoTHFHVHVOZHZLTXlJa01Ua3kyT0RYNkJPSXgxdXJodkRNX3RPeVE1QUJMNWZiM05kcmhQczZmWE5UaHRMY280NklZOEdMakl6UWRRcDUxXzJSUFZLRWFBdi1NalFDZ3RYRmNrZWFwVE8wdm03d9IBrwFBVV95cUxOT3lHSVoySEl0WkpYQ1RhSi1zQTQxXzZERG52Q0c0UmU1VUlaaFlkeEhaVl9JVUxYYXdoMURRcE9SZDh0VUVfdVhKTjB0bjh0Ym5aSXk0VWhNM2lCdzFOalg5VVU0dHJTSXVSY0xJbFFwaTZVdDlfcDJ5bDNlWk9QVkp0d045a0hKMHBiRXdUSGY4NFJ6eUtTZjB0R281NlJEMG1Hb3ZWRnJzdUdYcDdZ?oc=5",
+  "g": "",
+  "src": "GNews: Infrastructure",
   "auto": true
  },
  {
@@ -27941,62 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdFN0cnA0ajlMbUZzT2lBY2xiYlJmTGtEQlNRaVA1WHJMTUVrWU5aQ1hKb25xeUdOUThUTmktRDNCNW11cmR0cDVkLVJ0a1RCbm94ODdtbVNDMHJGYXoxTGdrZGJqN3hoSHJzZ3JGWnlOa2tvYlAzN0FOTzNPSk94OFpORFktU0loWlFKd1J1ZEdkTFFlVWpZdTcwVjRTeERkRWk0MnNaZ1owOVdaTXZJd0U1b0c0Ml9sSmVWVVIyWHpXS0U0QjJFNE42NUhpUzRVclJQTElfOE_SAd4BQVVfeXFMUEJzMjh5SEpsYTBpTDBYWWdBN0dRLVRQTWM1WlUxQVpTTjBJQW1NSU9VTmRYT3FvQ1dpUjRlUm4tZjlJenVQb0lsN2VVN2l2X0dsbzdnX0NlSGYzV0ZMclhnbDRqSHRubkF4ZTRsNzZZdm5NazBBUkFtRVVjeHhwd0MwVS13NFRNOU84d0ljSlA0SHpZM0ZLWGZHWW5vXzU5QUFyVWNpaWRocWRfclpGVk5PaTNSY1RZRWZ1OXQ2RmdwN2VlRHRJNzM5Nk1UaEZhLTV1OGFqZ0piLXZ6NC1B?oc=5",
   "g": "",
   "src": "GNews: EV policy",
-  "auto": true
- },
- {
-  "id": "nd216461981",
-  "c": "Government",
-  "s": "Green Hydrogen",
-  "t": "Open Call: English for Empowerment Innovation Fund (India) - fundsforNGOs - Grants and Resources for Sustainability",
-  "m": "Via fundsforNGOs - Grants and Resources for Sustainability",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-14",
-  "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUzdhMW9iWElzNTRaSnZGcFI1Rm5MckF5UnMwSkVOZWpqOTY3dFpmY0h2eTdEWkMyeXVZX1BidWlvNVY5UndLWTJ3QVU1c2puQ2VSb09DZEVLQnk2SDhYTktwdFBPNDU4b3dZWldWaDRSdWFHbUl6RHJkR2lSeTFnY01ISC1TWTdmaVZJMVFseUU1dmZhc0VjUVpicWxmSzTSAaQBQVVfeXFMTWFJYlJQR3BaWFItWEVUNGRmWE1jUGFyczBiS2hYTlo1anZNTldCZ2hhTDNPRTRYQXJXUEp5bTBKQU56bXJDaElmRl9iN1huclhPODh4dmpobDdIaXRwTTFyekplUHdZaHowMnY5TEhVRkQ0ck5naXRqUWR6aDJwWVgzWWozdGNfaGZnWWZ6bm5OVWVIZG01WndJSWx0UGlrVVlqeEQ?oc=5",
-  "g": "",
-  "src": "GNews: Green hydrogen",
-  "auto": true
- },
- {
-  "id": "nd503fc335e",
-  "c": "Global",
-  "s": "Semiconductors",
-  "t": "[News] Rapidus Advances 600mm Panel-Level Packaging, Unveils Prototype with Eight HBM Stacks Reportedly from Micron - TrendForce",
-  "m": "Via TrendForce",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-14",
-  "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbFVMMVZ6dzVqZFhlaDlFdTd6U0pUc25pN3hrbm05S3M4UDdaZTVWVnRVQm9qZmUyUFREZFM1SkxyejBMTlpDbWxKaUlUWjk3TXBRVE1GQmpwMjhtSkRhYjRqWHlsNjN1S1loTlNwSWhqTzd1V2hxSUw2bmlVdkxINlBxVzlCRWZxYk9xTTN1MGtobUY1N3J6MXRMdmZpVm5DWHF3eC0zMXlfT0NXdV9lNGczWko0em9sYWltbGtSNzNSc1c1UWVUaEhDS3NTdnFtTklGS240RW9JUHNvZFh0djcwX085RExodUIxMA?oc=5",
-  "g": "",
-  "src": "GNews: Global chips",
-  "auto": true
- },
- {
-  "id": "n0d5cfa44dc",
-  "c": "Startups",
-  "s": "General",
-  "t": "MeitY Eases CCTV Rules To Address Component Shortages",
-  "m": "The Ministry of Electronics and Information Technology (MeitY) has allowed manufacturers to replace certain memory components in already-certified CCTV cameras,…",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-14",
-  "u": "https://inc42.com/buzz/meity-eases-cctv-rules-to-address-component-shortages/",
-  "g": "",
-  "src": "Inc42",
-  "auto": true
- },
- {
-  "id": "nfcc816ec81",
-  "c": "Startups",
-  "s": "General",
-  "t": "IndiGo Restores Systems After Microsoft Azure Outage, Around 12% Of Flights Cancelled",
-  "m": "India’s largest airline IndiGo said it has restored its systems after a Microsoft Azure outage disrupted its operations, leading to…",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-14",
-  "u": "https://inc42.com/buzz/indigo-restores-systems-after-microsoft-azure-outage-around-12-of-flights-cancelled/",
-  "g": "",
-  "src": "Inc42",
   "auto": true
  }
 ]
