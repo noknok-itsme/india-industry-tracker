@@ -140,6 +140,20 @@
   "auto": true
  },
  {
+  "id": "n86a4b60397",
+  "c": "Government",
+  "s": "General",
+  "t": "Centre approves Rs 7,395-crore scheme to strengthen panchayats; Finance Commission recommends Rs 4.35 lakh crore grants - DD India",
+  "m": "Via DD India",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-31",
+  "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbEpRTk9jZHN2WkpQQjhaZUZRMFU4Vlh5VzFWcVE5cEdna2NKRE5QaVZvcnRZdi1zRG05S09pTlh1QnRMQUM1T2lGVGNRWGZIbldPLVQ1VWZTVHNjQm1BQkxxRnpzYVQ1WUVodXI3RHdGempXQXhVb18xMTRSaXZIV1JycmZuOEdpMGtsa082cE45Qm5GTFhCMFVaWGthY3YxVkJzRWZ3SjhreWx3MHNaTEwyNEhSbUl3OVpvcEdHWlZFM0xoOTR2OFo2ZVJmMm5oZ0h3d2RMV082eGV2ZGlxNUZR?oc=5",
+  "g": "",
+  "src": "GNews: Cabinet approvals",
+  "auto": true
+ },
+ {
   "id": "n3c07d99067",
   "c": "Investments",
   "s": "Semiconductors",
@@ -1817,6 +1831,34 @@
   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVzRzeDNGQVluaWxHYlVyZkJIenk3RE1hdk9Jbk5oak9zVW5URDBHeVJOREdjUUF0OU5ibk5WSmdTSDU2dVNfTVAtbC1lZWlhLVFDQnhnRmlsaHZINWl6eDNuY1NiMFhwcmU2VDhiclRWWnl2d1lIVE1ZdHpEXzhhbU5VT3VXRVR5VmZTemt4eEZ4YndwRVFjb1ltT2tSWmlpaE5ITUNsaw?oc=5",
   "g": "",
   "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "n90f0c261c7",
+  "c": "Investments",
+  "s": "EV",
+  "t": "EV Component Imports Challenge India’s Localisation Push - Urban Acres",
+  "m": "Via Urban Acres",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-30",
+  "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12NnNhUTFxVVRSb205eGZ2UlluQlpiTWx1VVBwSUJPU0NPdEd2bmVkTXhjMHpFVzlWamczYVlNVnhES3lMZFFsU3hJcm5zM25pakxJSXd0dHZPb3V6MGUwT2dJbElmNE9ZeDh6ako0QW5JNUlWcW13RHhn?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
+  "id": "n284644a3bc",
+  "c": "Investments",
+  "s": "Semiconductors",
+  "t": "Micron to scale up assembly and testing of semiconductors at India unit multifold next year - DD News",
+  "m": "Via DD News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-30",
+  "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTl8zOTVadXFzcDhWUU84VEJPRlpVXzVNTjVnQ1ZFVkloZ0lIZGVMSHVLZTMtRV8wZF9TTGtRQnh2NW9ZOHVIYjZ5WFJPTUdZMW0zRjRVaGhqSW9ZVVk1eDBPME90YlgwLXFLZXZLYks1VGYtNk4wcDdaaDN6UzRQbi1udzh4Nmcwc0dURFo2WThpTUhpbkhiQnhTT0FKTWVmdWV3OGEtcnFrQkhEQUVNc0RpS2d3RXA1?oc=5",
+  "g": "",
+  "src": "GNews: Semiconductors",
   "auto": true
  },
  {
@@ -27955,48 +27997,6 @@
   "u": "https://inc42.com/buzz/microsoft-suffers-second-outage-in-less-than-24-hours/",
   "g": "",
   "src": "Inc42",
-  "auto": true
- },
- {
-  "id": "n2f2a81e92c",
-  "c": "Investments",
-  "s": "EV",
-  "t": "Octopus Energy Takes Majority Stake in Flock Energy to Build India's Largest Consumer-Led Virtual Power Plant - ESG News",
-  "m": "Via ESG News",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-14",
-  "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1aFR2QmxWY2V0Ujd5NVZ2Nnk3bkh5MkI4M2N1cC0ybV9VTFhIVzV3T3FBM0tGdkNydEd1RkhIdzZ0cXdDV08yTVBnNWU3NUt4V2dKNDdWbTNvQkxxUmMwVjQ3V0VtR0xRV3c?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
-  "auto": true
- },
- {
-  "id": "nc80b9be927",
-  "c": "Investments",
-  "s": "EV",
-  "t": "Hyundai to invest €820 million in Czech plant - electrive.com",
-  "m": "Via electrive.com",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-14",
-  "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQlJsUjQ4ZG1BWTFLN2Ixb1Nyb3R2aG9qME02RHNqY1lPb05rV0hJUFhQazVjd1B2QzVlWm5JSGxIN2g0NHM5dno4S0VQcmpkOGg0anc3Mldmb054TTJBbk5VbWt1d25lZWdiZ0pzQVVxaF8wU0VZSXlscWFFdVNNSUVDbEliZmhhM2dR?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
-  "auto": true
- },
- {
-  "id": "n6cc73a802a",
-  "c": "Investments",
-  "s": "EV",
-  "t": "Citi, HSBC, J.P. Morgan and MUFG Lend NaBFID $1 Billion Under MIGA Guarantee for 2.4 GW of Solar - ESG News",
-  "m": "Via ESG News",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-14",
-  "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qQmhqWEREbWc3UlU4MXBGS1ZRbG9wZnE3Q2w1czd2VGd4SzdxR2loTnI3dnJEOTh4eVd3azdDQk1yNzlIaG5ZMU5DT2ZBWXZQejNqWkQ0WW1YTFktdWhMVlJaZHMxOTAxTGxpTWlRM0lTZzdJ?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
   "auto": true
  }
 ]
