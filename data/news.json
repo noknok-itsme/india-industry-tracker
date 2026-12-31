@@ -672,6 +672,34 @@
   "auto": true
  },
  {
+  "id": "n2f3a7db9d3",
+  "c": "Government",
+  "s": "General",
+  "t": "Year Ender: Foodgrain allocation, digital reforms and farmer support mark 2026: Food Ministry - DD India",
+  "m": "Via DD India",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-31",
+  "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNXzRCa0hCZUc3WU96QVlFVUZJMlJCZ0lwVDhfN3JWbWxpQ1lUOGlMWmVodktSN3JQWXBTZm1fUllMcE5vXzYwVEhzUE0tQW1KNEZkVGpIcWtkblcySTRmby1jRUllemRTVjBMVHR3Zmx3NUhiLUdQNUxLM0d5cjJxaXFYU2ZVMWJlMmota1F5SzR0VHZSZmtMVGZlZjNSbkZTSzNHTmg5QkhQZDV4SkJIS2VKOF9ST0dBcE5JQUFR?oc=5",
+  "g": "",
+  "src": "GNews: Cabinet approvals",
+  "auto": true
+ },
+ {
+  "id": "n4ae62f4a43",
+  "c": "Startups",
+  "s": "General",
+  "t": "Spinny’s Revenue Jumps 25% YoY To ₹5,820 Cr In FY26",
+  "m": "Valuedrive Technologies, which operates used-car retail platform Spinny, reported a 24.9% increase in its consolidated operating revenue to ₹5,820.5 Cr…",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-31",
+  "u": "https://inc42.com/buzz/spinnys-revenue-jumps-25-yoy-to-%e2%82%b95820-cr-in-fy26/",
+  "g": "",
+  "src": "Inc42",
+  "auto": true
+ },
+ {
   "id": "n3c07d99067",
   "c": "Investments",
   "s": "Semiconductors",
@@ -27969,34 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNLWtCaUg0UjVXaWo4QTZLOUZWWTVzUVk4RHBQbVlYRS1nbF9rS2NNUnpRaUFTdlU2R2FqeHBZNkxsbklYeHVVa2hzSWFCcHZndDc3RVF6OUZ1WFBqWExVbmVZWTVsZjdmeVJwbmpiOUFndmhUR29UVmVZaEU4dVIzRXFCTDF2WmFiNGMtLTVMTDJULU00SmszNXFVLUJmd0ZMNEpjVVpJR0g1WXQxcWlNTnE4WDMxSG9EcDJJc3I0OW9QaF96dFNtYXdWVVJ0VlFlQ09FeG5ZUXcwY1NaQnh4Rkd2RkZQWk9pS1hQNWVkWXNJeDVmZUI3anNBMWJBT2xMZERoTDhxaERFYWozRGoySENiNDlTVGZaeU9UQ2IxZ2FKZ1dQRG5qRVZ1V1JBN1cwNVlaZERLOV9LTFVPRGRlSlRKbEhHeG9wbUEwM0lpVW5IV3l5bVpvam1B0gGjAkFVX3lxTFBEZTZxMWp3azB3S0w5ZHFHSUo3RVQydl83R1BjSFJCTnM5Sm1pekJmcEFwX2FSVEdIU1p6YjVRYXFpVXViajdyZnNzc1BzTGM0UzVPdkdBaWN5MUhLdV9PZjVUbjFJQTRmenBiTEJFNTRVQ0J2dTJhOUQ1R2prc3Z4a3BMS3VUZGg3ZzhYY01mN2lzaHdnclpxbktNNmdibG5CbEctNlN4eWpsNElEM1o3LV93eGtlNkhXa19UUFpYcVZhWkNzMnd4S2drcHo4VlJmb05waXBTcEd0OU0zX1o1cjBmY0tYcFJma0xtWlU3aHAwV0cteFotVWpHVzN2Qk83Qjhld1BUUVVYcnNZbzhYcjZjRnJGbkhHNTVuRWRRY281OA?oc=5",
   "g": "",
   "src": "GNews: EV policy",
-  "auto": true
- },
- {
-  "id": "n4679dc7741",
-  "c": "Investments",
-  "s": "EV",
-  "t": "Midwest Energy to add 5,000 tonnes of rare earth magnet capacity by 2029 - Business Standard",
-  "m": "Via Business Standard",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-14",
-  "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN19oWGpjRUpEUEw2dzd3MFpyQmhZYTBlYkNLZElhX0FDSS15SkRpSUNQRkJQYXNDWlBySHg3TXNENnQtOTBOcEdlOGpUbnM3TVZwdzF3MjN5bVpQMTdqdXVxeWhmM0twdXJ3a01fMXNzcGFjalA5QWtmS2tYNDY0TmZNWWprX2JwZXY5Z0NXdGh2ZGRjTjY4aVY3ZWVpXzg3QjRkM05yUlhXb2NucjBCLVljZ1J2anI1R0J2M2szOEZ0eU1aLXZnRm9oSkVoWlpxazRaMnRycXXSAd4BQVVfeXFMT01IMnJjbXJYdm5JSjBRQ3kyUXNYNk5INzZaem9FMXRldlJ3d3hNX05odDdjcE5nYzBuSF9SUjZZQk0xdHdyT28weFNaQ0kyMmdPTDZMM01SdFNCSWdnc1BPN2taNkdvZ3Z0SU9oU3dtV2w0Wk5xbF9RS1VvaG1rQlRKUTRfM0VpQlF4NDZPNFhILUhkLUhyclBPNmpSaEQzMm1UVXBaVW5vM1NETkE3OE9IQ2NIYk1adWVsc2RhWmpmWVFQVnpuQjUxSUdlOUthdE95ZmVhMjZtaXlQbnh3?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
-  "auto": true
- },
- {
-  "id": "n8860490b8a",
-  "c": "Investments",
-  "s": "EV",
-  "t": "CATL Battery cell plant opens in Karawang with 6.9 GWh initial capacity - Mjengo Hub",
-  "m": "Via Mjengo Hub",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-14",
-  "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUJNeFBMV1BkZExBdURzc1Fra3BmUnhqOHVEUXZuQVBaOUhDTEJIbk42TjBsR1Ribk1vSUFQbHZhaHNEcmZva2tKNW5TSWh0M29uWlFMaWkwbTdBVXI4VVF0MHFBamt4TGpNNVM1S2p0bDRHWnQzNXlJcXYzaHFNVE9Xa29MOTJXeUpZQ0xqWXpiMzVGVTZBeXZ4WHVNUjNSbE5FdHVqT1Jxd05vQnc?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
   "auto": true
  }
 ]
