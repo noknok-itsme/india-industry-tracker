@@ -350,6 +350,34 @@
   "auto": true
  },
  {
+  "id": "n3589b6a917",
+  "c": "Government",
+  "s": "EV",
+  "t": "Renault+india+annual+wholesales+2026 - ET Auto",
+  "m": "Via ET Auto",
+  "amt": null,
+  "st": "News",
+  "d": "2027-01-01",
+  "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUldnamlfaU5EV3pGYzQ1bDQ5R1hkV0hYVUh2dGt6Rk9JbGt1TGplM29RWGtzcG85cEhvaFJzQ3Zuc29EZEloV01qSVBCVGtCeXdHZy02bmgwTXFJbzlRTm1wX0FIdzFIaGgwQXR4TV81SGs5UmtfVmEwZ2xjMDZraURaVnIxcXdzYmc?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "n4efea38989",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "NaMo Green Rail - INSIGHTS IAS",
+  "m": "Via INSIGHTS IAS",
+  "amt": null,
+  "st": "News",
+  "d": "2027-01-01",
+  "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WUU1DQzU4NkVQTFVKamRZMmhHLW5hR1B2ejNIQTdQMGd5MTFnM2VSdm1Xa1hfNUpLS0s5WlBZdVhWNWxsam5kZjNUQVV6Y3MwUEVrV2JBTmx3cTl1WUlVYWZzaGVsWlZmUVNF?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
   "id": "nce057651c6",
   "c": "Investments",
   "s": "EV",
@@ -5037,6 +5065,20 @@
   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSG9IRlJHUjNHWldicUI4OU95ZGlwb09ISkc5MklQcjVSLVc2enUycnZoVzF4ZXZCQzFNRjVrSmZWb2djb0loRmNwek1qUmdVSHhQOXFwa3hoTXJvaE5YMnlxTExjMXlia2FaSERqS05PVzJxNkx0MTFQbzhfazByREJCNFNxTjVNeHZxU2Q0X1ZBNTRsblhEZVZlaWJYNjhmbWVHbmwtbGVqTFYtRXk1bDI1VENVaHE3Ny0wNi1tYnliOEVVVkI0cHdCR0Y3dknSAd8BQVVfeXFMT1JEbkFmdURTVWkwSjUxOVRzXzhFOHpiWk1kcUJ5dkx3MmdsR3V3dzNrQlhiVTI2eGNVYUtBZjdDZHdQR2s4YzdyS2pKbXR4V0RwNFMwZzZ2elFfSld2bVRPWV9XZFNadF83bFRicjVheHRBREpsbVpTV3FRLWIwaXdsVUs2TEl3MGVBcnZJdG8zdVhJTlNVck4tUElvbU9iQ1JvVUN1QkxuNVROMUFXRjBlREgwc1h1QTd2T2pUQnJkR3hMaC1kMjZmdU9rcnZMeFhkdXpoZFZUdnJUb01uUQ?oc=5",
   "g": "",
   "src": "GNews: Infrastructure",
+  "auto": true
+ },
+ {
+  "id": "n77b9706924",
+  "c": "Government",
+  "s": "EV",
+  "t": "PM E-DRIVE Scheme - Press Information Bureau",
+  "m": "Via Press Information Bureau",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-29",
+  "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hdGtQb1R5d3MxQjVyb0hZT3RFM1dKaklOYndqclRRdjEyWTB1cEVDVWVHdTY1Mk1HVTZrRVh1b0xTOHBaMTR4Um8wMGM1MmMzcTlHcG9GU1FGcFoyb3hRNGJ2ektLM2taWWNFLVJ0azJuZUlseVE?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
   "auto": true
  },
  {
@@ -27955,48 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNck1ZY2hDd1phX1ZMZV8zbndNeVhSTW5xcjgzSzEydVFjTVl1Z1pkNjRQOVpRZ1liaWJmT3ZOTWl5VzY3TGUyNTk4ZjZGdUp2cmVwTVJvQnVLbHZaLU9NdnRoaTJQS3Zib3VYUFlydy11SWZPdEhfMnp3ZXpYaTNMX3ozcm9sZjVwUU5IZHlPUExUSzIxNE5PSDFlRmhTdWhTV2JHb1lJTXg3Rmt1dFIwek9XbzJQdkFvel9LckRKbURuc1oxTWp5TnNkc0pVeTIybVE?oc=5",
   "g": "",
   "src": "GNews: Infrastructure",
-  "auto": true
- },
- {
-  "id": "n16b3afe62e",
-  "c": "Investments",
-  "s": "EV",
-  "t": "India Opens First Commercial-Scale Rare-Earth Magnet Plant in Hyderabad - Adda247",
-  "m": "Via Adda247",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTWJaTE5WUDVybzFFaFlOa0ZKNjh6cWVrVUROVXhrdjVfZHlLc1lhNDZZSVlfMWxmeldWd2ZNRkR6UzZOZkh1cmRiZ3NCa21VYXdIbFVpRzQ0bVctMWI2bXA1c2swUU5QT3hsak1ORVZBZTdKVWxRRW1NMUJXSmlJd2h2R1Y2QXNoQnB1ZGoyVlBnbVRoX0FtQXJPM2loOEFsdUlWTVdkMmI5LVE?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
-  "auto": true
- },
- {
-  "id": "ncb9bb7997a",
-  "c": "Investments",
-  "s": "EV",
-  "t": "Power Bank Manufacturing Plant Setup in India - IMARC Group",
-  "m": "Via IMARC Group",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYnZqNHpubE5sTHhvdjlJekx3YWd3bUhQYkd2OHAtOW81OERNTzUzT1gxamFveVJ1NTBlRWMwRms3bE5sWW96MUkzYVI0VGZmc0kzbkJIcDdxSGRncXVvajZIOFlPb1NsVDhSMGdxQUZKbmtKb1Z5YmRhQzNaUUZUcGUzR1I5eC16NUE?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
-  "auto": true
- },
- {
-  "id": "n3f402313ed",
-  "c": "Government",
-  "s": "Green Hydrogen",
-  "t": "Green Urea in India: Cutting Import Dependence on Gas - Elets eGov",
-  "m": "Via Elets eGov",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUtyM3BoVWV4aDJnS1dFbkpGMTFMLW14MGlMbjFVSy1nbDU1N2tvWktNWWNBM0VWS0dKTE9zN05XUDJSVGgxT05vQ2h2Vl9jY2NwVFh2elNQLWVRWFFESFlXMnhOUnpTRGJyWUtVazZodGZuUlRMaVlqRlk5NzhVZWlER05FTC1OWjR1Mw?oc=5",
-  "g": "",
-  "src": "GNews: Green hydrogen",
   "auto": true
  }
 ]
