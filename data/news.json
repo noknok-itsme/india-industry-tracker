@@ -294,6 +294,34 @@
   "auto": true
  },
  {
+  "id": "nae69179c1e",
+  "c": "Government",
+  "s": "EV",
+  "t": "Royal Enfield reports 46% growth in December sales to record 151,000 units - Business Standard",
+  "m": "Via Business Standard",
+  "amt": null,
+  "st": "News",
+  "d": "2027-01-01",
+  "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQlRxbUhEWUVRby1FbUotU19ROE1KN2RHZVBpc0JtTlBPQ1lnOV9IUHZ4X1BENmtURTV2bHNpUjV3SEN0SC1fTVRPSHNDR0JENUtrTzM2dlVncmpzQzFjbF9KVGhocm1GOU9TSHhpcWF4OU5mY29vOWdZV0hhWVRMaVFHTXg0N1ZMTlZxT3ZnaVVTQ1k2VEtVOWZMU0prZG1RRGE5dUR2YnRSeDJjcXVaYVZfVzgzNWxzTFNudHZxTXFCS21ITmFnQUdSUFlRWU9QMTRUcjRZck3SAd4BQVVfeXFMUDFTd0JKUUQ3WTR1M1l4dHJIeXdnOW5tX0YwZU4taWpmdEtOVWV3aS05TUgySWVURUlEQnFLNy1VeWo4dDJ6X2x3QXVFUm1ucEcydzZNbmVoVHJ0YUUyY3VqdDU0ZG9TQWttZ1gzT2pfejlkY0oxSmdqMnM3WXlPMjZBRU1nZGJod19WTW9VZHdxdHIwNU1Gb2N2NXdOWlhnYzUzdUZhR3A1NHFfeU5MY1JjR2RGWERMaW5jc0VRcnp5T20xYVhhVHRUVDVDVHY4cktTcjRkaHR0X25pU2pB?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "n2c962c43fc",
+  "c": "Investments",
+  "s": "EV",
+  "t": "Kia India Sees Highest-Ever Sales In CY2026; Seltos Records 83% Growth - ACKO Drive",
+  "m": "Via ACKO Drive",
+  "amt": null,
+  "st": "News",
+  "d": "2027-01-01",
+  "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOXFjSU1oTU1wNzIxdFNub3pKdmVQOWp0eGNGVjJHU0dRbFRFMUNmd3NOLWh2NXhsVGVEdUVDeTd1SG5uU3lUdjZERk9DeGhSd1NEcnByd0R1VHNMa1BwaE10bTZRbG9LYVQyVmtTTDc0Yi1peTc4RGdIakh1Zk5rOWthcEJDV25XT1BINlBwa0hKa0FJTTlzN3U4TkVFQQ?oc=5",
+  "g": "",
+  "src": "GNews: EV investment",
+  "auto": true
+ },
+ {
   "id": "nce057651c6",
   "c": "Investments",
   "s": "EV",
@@ -27969,34 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM0FUcDdPclpsdjU5VEdrRDJsbTB4VTUzcUZpNEhvZzlyUkl0SmFEUFJ1LUt1TUhLb3RMaThrNEN4RUI3TkE4YmVGQkN1WW51OGpBUkgxd3ZpeHdRYjJfWko0NGJWSXg0bTc0WHdneXNWT2VLeEZfbUhGSjJpcHcwQkFrODlPQnZGTnYxUGVGaUVDQWRfeWxvT0RBbmQxV0FTVDVn?oc=5",
   "g": "",
   "src": "GNews: Semiconductors",
-  "auto": true
- },
- {
-  "id": "n44d09152e6",
-  "c": "Investments",
-  "s": "Semiconductors",
-  "t": "Semiconductor Industry: Shaping India's Future - Business News This Week",
-  "m": "Via Business News This Week",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazYyN0pnbTkxcG5ybWRmU19DYmJLZ0xfX21kMnBjb2JpMXlVRW0zMHZ2VkxGei1GVEdkdkFrb2R6MHUzajJVb09ZLVpSdGo5a2I2Wk00MENIV2pmMUVCeUlxRllHZFlBLXBZaDEzcHVJNXRGMlZxZ1o5bXZsNW9vNFp0MGNDaV9nT3hPR284elVmdVNrY1ZMWjBSMmw2dzdaTTY4NXduYV9Bck9TQUFoVW1ncFRZc3llM3A2YTdjelFQQjRZMzJkZjRXa1VIUDZHa1Bj?oc=5",
-  "g": "",
-  "src": "GNews: Semiconductors",
-  "auto": true
- },
- {
-  "id": "n1966dd3bea",
-  "c": "Government",
-  "s": "General",
-  "t": "PM Modi hails Cabinet decisions on faster justice, energy storage and critical minerals - DD News",
-  "m": "Via DD News",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORXJJc0NJZFdLTXp4cm9BaUF1OXJOMU41OEdwbmVGSUlFVHowc3FpV3Q0Sy1kZXllamt4VGxsaGxuOEU0TEtxdzdBZWR6bkdvZ1B4UXRVa1BvX0FQYkZlN2NIUU1zOTJRbm56azg4bnE1ZVVNVmpLY1p0cUM4ZkRCenJjc2lTaWdOYlNUZ254Wm1sZWFYc01tZDNuNDE0RWtjUlNVLXRtN05tbDJ6LXZtLWxB?oc=5",
-  "g": "",
-  "src": "GNews: Cabinet approvals",
   "auto": true
  }
 ]
