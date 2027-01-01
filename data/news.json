@@ -784,6 +784,20 @@
   "auto": true
  },
  {
+  "id": "nfb9785ca5b",
+  "c": "Government",
+  "s": "General",
+  "t": "Year End Review: Department of Drinking Water and Sanitation, Ministry of Jal Shakti - www.pib.gov.in",
+  "m": "Via www.pib.gov.in",
+  "amt": null,
+  "st": "News",
+  "d": "2027-01-01",
+  "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ISFhrcTJfRS1Ra0xaSC1rVDJ1dXZvZF9SdHJ6ZHZiWGhQQ2VHUm5lTGhuVEhSOGFrYnJzMEZhT2RqaGc5RFlsb3YtUno2Vk1BVXoxaFFCR3o0WXRnQ0lHdjFZbEJ6bzF6SGtwY2FJcTZPYktEcGxNZFNR?oc=5",
+  "g": "",
+  "src": "GNews: Cabinet approvals",
+  "auto": true
+ },
+ {
   "id": "nce057651c6",
   "c": "Investments",
   "s": "EV",
@@ -1761,6 +1775,20 @@
   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcDRHYm9aSHNsRzNxWEVja0MxNURLWDhWNUo0VkVpSWp0TlViTFNZaGctdFUtTGN6S3JZanFlQ1k0RWlVdUNqamFkd0ZzTDUtX1RlRmEwcTd3LXVCa2dLbFVOV09udlhnNXNvMkdSNVZxaVFPWFlibVl1Yk5iT3VHV3JLWEdQRTFXNGtWOUtBNkw5clJ2UFE5Q0w0SzczYUdBcjA5XzBhbVlzOWZmZy1JcGZoVGVhRWFmdkZSZjJkYWhIRXR1UmZmTG5YWmhlZHlIc0ZSRVhqa1RpQzA?oc=5",
   "g": "",
   "src": "GNews: Cabinet approvals",
+  "auto": true
+ },
+ {
+  "id": "n053ad163a1",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "MNRE Launches ₹12B Green Hydrogen Incentive Scheme - https://www.mvapulse.com/",
+  "m": "Via https://www.mvapulse.com/",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-31",
+  "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY0w2Y21DNEZ3cjJ2aHRzVTR3SVU2SE5YNTlpaUtpNU9VQlhidHVDMDBxZ2NMVDlKOC1zR05ITDcwbW9QUklpVG8yNHZIT0Y4R1QwZDZnRlN4T3JOc3FEUzdmdkliZTY3N0VfUW1CYUh4SjlhUTJTRG51bWx0UXBWU01NNjJCTUpVQU1uRw?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
   "auto": true
  },
  {
@@ -27969,34 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMU1jRzRFZHQ2VV80LUx6NnJiOENoMXYtbXZxWWYtUXQ1MU5xUmxKSEc0a2xzR2NGZTl0NENXQUkwa2YyWm1tOXNiaXhTWmhvOHI2ZkMyUmJlZEgxWVZfOTNqc3hOc3l3Slg2aVVVRzFMQ0JTbUdneFJEX1k5VlVkUW1fczJzT0RvdDI4aEdJWFc1b3Qxa3dVZ1IxNU8tUzBoSXJZd0dtaEF3YkM5VHRHaU04MENQVjlfV2VMRnNGWVQ?oc=5",
   "g": "",
   "src": "GNews: Infrastructure",
-  "auto": true
- },
- {
-  "id": "n732bad226c",
-  "c": "Startups",
-  "s": "Fintech",
-  "t": "ED Searches PayNearby Office In ₹49 Lakh Digital Arrest Fraud Case",
-  "m": "The Enforcement Directorate (ED) has searched the Mumbai premises of Nearby Technologies Pvt Ltd, which operates fintech platform PayNearby, in…",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://inc42.com/buzz/ed-searches-paynearby-office-in-%e2%82%b949-lakh-digital-arrest-fraud-case/",
-  "g": "",
-  "src": "Inc42",
-  "auto": true
- },
- {
-  "id": "nef3f0b0d4f",
-  "c": "Startups",
-  "s": "General",
-  "t": "Karnataka HC Stays ED Notice To Myntra, Sachin Bansal Over Alleged FDI Violations",
-  "m": "The Karnataka High Court has reportedly stayed the show-cause notice (SCN) issued by the ED to fashion ecommerce platform Myntra…",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://inc42.com/buzz/karnataka-hc-stays-ed-notice-to-myntra-sachin-bansal-over-alleged-fdi-violations/",
-  "g": "",
-  "src": "Inc42",
   "auto": true
  }
 ]
