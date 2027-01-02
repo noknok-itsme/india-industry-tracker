@@ -924,6 +924,34 @@
   "auto": true
  },
  {
+  "id": "n02be3f1699",
+  "c": "Government",
+  "s": "EV",
+  "t": "EV registrations may reach 50 lakh in India in 2027 - urbanacres.in",
+  "m": "Via urbanacres.in",
+  "amt": null,
+  "st": "News",
+  "d": "2027-01-01",
+  "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnby1NV0EtZ1BoVUNUYVV3RXhuazItem9MTjZ2SWdVbk9vSVpxZndYTGd6dWlfVDdKV2MwMFFxcGZOeE5ZbU5aMmI3a2NTZnFkWGF2VEQ3LW5rcHI2S1J1NnVBTDRBcHd5SlFHanVPTlZpdjN2dWI1UW93?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "n196551e601",
+  "c": "Infrastructure",
+  "s": "General",
+  "t": "Tripura CM reviews Rs 15,000 crore projects, stresses timely completion - India's News.Net",
+  "m": "Via India's News.Net",
+  "amt": null,
+  "st": "News",
+  "d": "2027-01-01",
+  "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1F4WmdNbXNaSWl1cHZYcHg5R0dlMklsNWdfanZFMkxPdVR1OXNCRjJkNlBnQzVDaC1DOXRsUlpKalg3bVNRSk5QRWdhMkttZUp6bEFhU3pfeG9kMU5nZThXNDk2cXZwakNCYWEwWW5aQ0dzX1NLaV9rQk9iYjg4WjBtY3NiWVZYMU82YXB3NXFnQXBTSUxVTDBWM0o5T1pPR3NjZFlaUlBoa3BZaVhtTQ?oc=5",
+  "g": "",
+  "src": "GNews: Infrastructure",
+  "auto": true
+ },
+ {
   "id": "nce057651c6",
   "c": "Investments",
   "s": "EV",
@@ -27969,34 +27997,6 @@
   "u": "https://inc42.com/buzz/actor-janhvi-kapoor-partners-purplle-to-launch-beauty-brand-jahn/",
   "g": "",
   "src": "Inc42",
-  "auto": true
- },
- {
-  "id": "na7943b2d1e",
-  "c": "Government",
-  "s": "EV",
-  "t": "India, US ink historic trade deal as PM Modi holds 'productive' talks with President Trump - ET Government",
-  "m": "Via ET Government",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMWgxbkprYVVZRElIV3lENHV3QzNJU25mR1lmT2JENVdFOTU1NFMtOVpEaVZsVlptTlY1SDlUS2w5eGlvYkRiV3NMYTY5LW1BU0NFMFpNWmRJMlI3SW11MjR6eHlkYnV6NmNFWG1jaGRqemxpVDBZNjFQQTNmc2dtaW5TU0NJR0hhQm9SYnZhcmRPTDBSeGV3OHdYNUhpNVNsMkdEcV95aDNXaWVJZzF6MEF3LThZYm1SRkdiTjE0N19NOWh6N0x4cm1IOU9NVTZ0V3lWdDBkZEF5U0dkcXQ3QWZPSHVndWdUbFlBSTdQVjVUUDBC0gH0AUFVX3lxTE4xaDFuSmthVVlESUhXeUQ0dXdDM0lTbmZHWWZPYkQ1V0U5NTU0Uy05WkRpVmxWWm1OVjVIOVRLbDl4aW9iRGJXc0xhNjktbUFTQ0UwWk1aZEkyUjdJbXUyNHp4eWRidXo2Y0VYbWNoZGp6bGlUMFk2MVBBM2ZzZ21pblNTQ0lHSGFCb1JidmFyZE9MMFJ4ZXc4d1g1SGk1U2wyR0RxX3loM1dpZUlnMXowQXctOFlibVJGR2JOMTQ3X005aHo3THhybUg5T01VNnRXeVZ0MGRkQXlTR2RxdDdBZk9IdWd1Z1RsWUFJN1BWNVRQMEI?oc=5",
-  "g": "",
-  "src": "GNews: EV policy",
-  "auto": true
- },
- {
-  "id": "n8cf7be882c",
-  "c": "Investments",
-  "s": "EV",
-  "t": "CLN Energy plans $50m lithium-ion battery plant in Egypt - Arab News",
-  "m": "Via Arab News",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVk1udThyazFKaVVDaHpsSUtpRDM5ZWo3TjRwRFlCczBqdXpBRnhlcV9POVd1WXNmV250VE53X2x0bHRWM09NWlBWUE50aS02SzIwMzZSQWplaXhNdUktdmQ2VzJVRlF2UTRoaXNVaTdJWXVFdjV1SmU1cG9wc2ttUDBoS3NDM2h0bmJyU1Z0eHVHTGlEN0E2QWd5ZGVpZw?oc=5",
-  "g": "",
-  "src": "GNews: EV investment",
   "auto": true
  }
 ]
