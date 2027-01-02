@@ -4018,6 +4018,20 @@
   "auto": true
  },
  {
+  "id": "nced1e00d8f",
+  "c": "Government",
+  "s": "General",
+  "t": "MoSPI advances statistical reforms, approves Rs 4,371 crore VISTAR scheme in 2026 - DD News",
+  "m": "Via DD News",
+  "amt": null,
+  "st": "News",
+  "d": "2026-12-30",
+  "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekZUMTVxY1FQUVJDbVQ1d3ZDU1FBOTc4djdzOTlrcFJIeFZJWmdUTThMTVU2OGpuZGtWSnN0TElWd2R1dzNnVUtFbnJsXzhKUEg4UmZmY1JTbXI3b1dTNFI5WUEtbWd4cmxyazVvV0xaanlzcjZoN1dGV1UweU8tODFyX24tclBQSGV3R05weDJMTzhfWEFjc0p5dmNocHBGNlhWQnBEWTA?oc=5",
+  "g": "",
+  "src": "GNews: Cabinet approvals",
+  "auto": true
+ },
+ {
   "id": "nff37bc6a8b",
   "c": "Investments",
   "s": "Semiconductors",
@@ -27983,20 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMVFGOTA0a3RvUTNSaE4xeUhOY2ttcjhQb3JITFZYVjl6ZWQ5NkVldDFJMVZYREtSQzBSZk1yOFl2RDFtdExYNGVEQXJlU3lQWGhBYm10S0I5ZXU1TjdjMllPSU11bkhTYnhSaGowSmxPUGtUVzJWdWJZdTB1dHhNNlVBRVlpX2dRNDZwcHpnclpWX2Foa0cxVlZjMWxlM0lXWVhFTkJ5cmlXMllwNTR0amFEeGc5T2s2Um03emxDQm5rS1RGV1gtYzZJNlBxU1o2VjAtTm1abW9iZ9IB2gFBVV95cUxPMVFGOTA0a3RvUTNSaE4xeUhOY2ttcjhQb3JITFZYVjl6ZWQ5NkVldDFJMVZYREtSQzBSZk1yOFl2RDFtdExYNGVEQXJlU3lQWGhBYm10S0I5ZXU1TjdjMllPSU11bkhTYnhSaGowSmxPUGtUVzJWdWJZdTB1dHhNNlVBRVlpX2dRNDZwcHpnclpWX2Foa0cxVlZjMWxlM0lXWVhFTkJ5cmlXMllwNTR0amFEeGc5T2s2Um03emxDQm5rS1RGV1gtYzZJNlBxU1o2VjAtTm1abW9iZw?oc=5",
   "g": "",
   "src": "GNews: EV policy",
-  "auto": true
- },
- {
-  "id": "n2bc8c1e40d",
-  "c": "Startups",
-  "s": "General",
-  "t": "Atomberg IPO Subscribed 126.80X On Day 3, NIIs Lead Demand",
-  "m": "Consumer appliances maker Atomberg Technologies’ IPO was subscribed 126.80X by 15:36 IST, the third and final day of bidding, with…",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://inc42.com/buzz/atomberg-ipo-subscribed-126-80x-on-day-3-niis-lead-demand/",
-  "g": "",
-  "src": "Inc42",
   "auto": true
  }
 ]
