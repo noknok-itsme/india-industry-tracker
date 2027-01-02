@@ -70,6 +70,48 @@
   "auto": true
  },
  {
+  "id": "n8d8fa11192",
+  "c": "Government",
+  "s": "EV",
+  "t": "India's PLI battery scheme commissions just 1.4 GWh capacity against 40 GWh allocation - Indian Chemical News",
+  "m": "Via Indian Chemical News",
+  "amt": null,
+  "st": "News",
+  "d": "2027-01-02",
+  "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSTdYTU1vT0E0d2g4c3ZTNVFCTUI5T3lMcGJHWXNwdDVVRHZCengzalJ5Y3N0bEczNi13UWRrdmU4aDFueGpoSjdDZEJkb1Z6S3dEcmxkR3JDS0Ffck9Gdl93bFZfeXQtYm04S1I1NnR3T3VPZzZ2T3NlLW95NDZ6RU43RG4zbE1waGdzZWptMkh4cERLdjM4NW1TNVpxMFlhaC1EUlFCT09UZXBCQ21aWEt1MVRxbWJoNm0xM2Uxb2Jkd054dGlHUzJObmlSd9IB1AFBVV95cUxPc0UwVFBsTXdMY0VXY1FOTzFod1BkRnZwRlRqV291YVdUaERLMHloSVhoTkNhZGF0TVVTdDNtc2JSXzNDeEhvWXdsZmZkX19Bd2ZNUV9QMmRkZmZYc2w3cW9rbjNyUWFpdXlCZmpfVzNVVXhCbUdSYlVXR0RDNU0wT0FYLWpUMk4wM2JfeUNZN09NVTB3THo0dE5pNlp3WU9QZmpVNE02QTdkLUNTQlNjaGh6YjFqNFJBQWZ0QVhtSnU0V3h0SlQyUkYtM1BrNXUxVzZUOQ?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "n7abeaaaa1f",
+  "c": "Government",
+  "s": "EV",
+  "t": "India’s ₹18,100 Crore PLI Scheme Drives Domestic Battery Manufacturing - Chemical Industry Digest",
+  "m": "Via Chemical Industry Digest",
+  "amt": null,
+  "st": "News",
+  "d": "2027-01-02",
+  "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnBUTWZGT1dNX3FZTExHOGViSUE3UUQ2dG14eUdqVW1PN01fSDRvTy11MkNSVDhxNEtIRlVCTEhJcjhCTzJ3d1I5eHBnX0V6bVhJMkZOTVVVbk94Q3owYTlCbjh2d2U3MWh1dUFNb01POTRNbUtiWW5aMFJCTXRZdHlsT0p5OEhtbU1ob3JFZThCZ0gyR2szUldGVQ?oc=5",
+  "g": "",
+  "src": "GNews: EV policy",
+  "auto": true
+ },
+ {
+  "id": "ne99f1373f7",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "Vibrant Gujarat 2027: Nuclear Energy to Green Hydrogen, 6 Major Investment Opportunities in Focus - Asianet Newsable",
+  "m": "Via Asianet Newsable",
+  "amt": null,
+  "st": "News",
+  "d": "2027-01-02",
+  "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVVkZnRmWVhEQWpIaEI1U2ZocTJabGdFV3JqeFo2LTRMV3RyU0hKNk40VUJRTWI3SDNVNkEtWW5wTUhTUVBsZGNkdGN0aFJmMEVfSU11YjRaS1Jwb0g1bDlqSkJNbzBjeXl0a213bVNoZlFJNlZDRjRrX1JDNTJjNFNzaGhqYV95ZzRVQVg1NFQxc0k0LWVPb2RZTVJKaTBTVGFMRUZmMHhxZlhFVV9DY2EwOU9yaUIyUU82ZU93ZmItQnM2b0NJUGVmc3VCa2FJLWMtb3BIdldzRWdGeGlDMWVOSVBjZ3BrR1HSAe8BQVVfeXFMTl9GR29reHd2M1N2R3Q3S0xndlVYMmgwS05nMkU0cGRuU3Y0LUxHRXcyYUViLVRaaHpqLTczVUMzaEl5MW9OR3RKZ3BNZHMtYlJTM3UtSFMwck1QZG9idDNpQ1dReEJKNk8yTDBpWDd3N18xNEtmSEFtNHppRVBGN2R4SWVzc0s0V1Z4TmtCQkc3dk9MU1VfdlVQRThBemNKV2d5a1lZWW10LW43dzJDNGJxOEZrUGZjcDUybjRJQWhQS0RaTzBwdU1oa1U2N2dzQXFiNy1QY0hCZjNRek1CT2dDeGk5YURyV2RNbjBIR2s?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
+  "auto": true
+ },
+ {
   "id": "n123ebd0b56",
   "c": "Startups",
   "s": "General",
@@ -1033,6 +1075,20 @@
   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDFqSW1iOERHNHpodl80TGRhZTY3aUhKcU9wWUV3WGtET1M1Nmc4SjFkbTN3MlQxSDBEbl9kV0ZtTHpMRXhybE5HWDNYRXp3WjVQdWQ3SEtzd3NrRlFQd1dDR183VFhtZ2lNa1lLekpkRUI1eFRiQzdTdjhQVzk5bjR2YUIzYzhDMkZ0RkhZUTg1OV81WEU1dmg4UHl6WE9xMzIyNkM2OExqYmxXbVFfWUY2ZFMzekk?oc=5",
   "g": "",
   "src": "GNews: Infrastructure",
+  "auto": true
+ },
+ {
+  "id": "n0d22a0961c",
+  "c": "Government",
+  "s": "Green Hydrogen",
+  "t": "\"Andhra Pradesh Will Be India's Leading Green Hydrogen Partner\": CM at Green Hydrogen Summit 2026, SRM AP - Press Trust of India",
+  "m": "Via Press Trust of India",
+  "amt": null,
+  "st": "News",
+  "d": "2027-01-01",
+  "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR3poOF91dzE5ZUF5Q3EyUGpYdlpIYWpieFBrM19sZUxvRUxxdEpzTjdNcGVfU0x6S1dFSVl6TWRhT0VMZ3RTWG9oX3ZoYlB6bXFPSUotUkNGVlZOMFVVLXFCc2VMdERyVnk5WVdjQ25lai0ybFhaOXpoVUZXX1pDOUxGU3RaRVZxcjJOT1cwWXZGRVBxQ3N5b2ZFT2NBR1ZNdUdYVXdzQUVESHdmYnNXYUNhMzB5S1U3TFk3X1RkSkZ5TVpFWERMNGxLNHl6RVZKNGpMeWpfYnJLYzRhNVR4cG9oYw?oc=5",
+  "g": "",
+  "src": "GNews: Green hydrogen",
   "auto": true
  },
  {
@@ -27941,62 +27997,6 @@
   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVUJkMTJxbUM5QVYyRFZwWXFCN0I5anBIaks4SFlINUdFeVJUT1ZlVGYwS2c2My05V2Y4YzRKanBoMG1WT1ludmxzTkpHM1RfMXFBRms3aHVBLTVEYnpBTEQ0WkF4SDZqMEJoZnRLQ0FOWXJ1RkVzYzdfYVZ6NHpsR01lbjF5cUFzSm1HVFVLSG1YQjA2dm8tM0hWcFVZWFJaSlhkeEpWcldvekJXc1pyeEljay1LYTNJZGJvalNJR0JpTnhlUEJvQ3ZQS2U4azTSAc8BQVVfeXFMTlVCZDEycW1DOUFWMkRWcFlxQjdCOWpwSGpLOEhZSDVHRXlSVE9WZVRmMEtnNjMtOVdmOGM0SmpwaDBtVk9ZbnZsc05KRzNUXzFxQUZrN2h1QS01RGJ6QUxENFpBeEg2ajBCaGZ0S0NBTllydUZFc2M3X2FWejR6bEdNZW4xeXFBc0ptR1RVS0htWEIwNnZvLTNIVnBVWVhSWkpYZHhKVnJXb3pCV3NacnhJY2stS2EzSWRib2pTSUdCaU54ZVBCb0N2UEtlOGs0?oc=5",
   "g": "",
   "src": "GNews: EV policy",
-  "auto": true
- },
- {
-  "id": "n2634626011",
-  "c": "Government",
-  "s": "EV",
-  "t": "Quota-based duty concessions to US on apples under trade deal, farmers fully protected: Goyal - ET Government",
-  "m": "Via ET Government",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRXRLUTUyN0RwcXVQa1dQX0NkaEVWSUo2Mm5HajRJbzlsOUY5cUUtbTNHX0ZwenFGTkZjM3NvQTRRTkRqaGFWc0xFWTd6YmRYNU1oUEVGb0xWUTZackhnckRxMXJYcENMRmVfS0psNk16dVRVSjlaekthNnBPckNtai1wSFVzOHNDbnkzVGhvd3ZBc3Z0NUp6a0JHV3Q5Qm9wYWdEMmEyUXY2Y3AzRzBYVXpnTVhDX0VseGxmVTc4R3VNS1FRaUduNkFfSV9zX1FQQnA2NWFhM2MzNTB3c3hVZzNZa194emRXaWlKUm1QbXVJZVVldWpOZkpn0gH6AUFVX3lxTE9FdEtRNTI3RHBxdVBrV1BfQ2RoRVZJSjYybkdqNElvOWw5RjlxRS1tM0dfRnB6cUZORmMzc29BNFFORGpoYVZzTEVZN3piZFg1TWhQRUZvTFZRNlpySGdyRHExclhwQ0xGZV9LSmw2TXp1VFVKOVp6S2E2cE9yQ21qLXBIVXM4c0NueTNUaG93dkFzdnQ1SnprQkdXdDlCb3BhZ0QyYTJRdjZjcDNHMFhVemdNWENfRWx4bGZVNzhHdU1LUVFpR242QV9JX3NfUVBCcDY1YWEzYzM1MHdzeFVnM1lrX3h6ZFdpaUpSbVBtdUllVWV1ak5mSmc?oc=5",
-  "g": "",
-  "src": "GNews: EV policy",
-  "auto": true
- },
- {
-  "id": "n8cd9c44348",
-  "c": "Startups",
-  "s": "AI",
-  "t": "Kotak Mahindra Bank Plans Bigger Cybersecurity Allocation Amid AI Threats",
-  "m": "Kotak Mahindra Bank plans to double cybersecurity’s share of its technology budget to 20% over the next year to strengthen…",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://inc42.com/buzz/kotak-mahindra-bank-plans-bigger-cybersecurity-allocation-amid-ai-threats/",
-  "g": "",
-  "src": "Inc42",
-  "auto": true
- },
- {
-  "id": "n6753618486",
-  "c": "Startups",
-  "s": "General",
-  "t": "Why PRISM’s ₹13 IPO Price Doesn’t Tell The Full Story",
-  "m": "OYO parent PRISM’s ₹3,350 Cr IPO, which has a price band of ₹12 to ₹13 per share, crossed full subscription…",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://inc42.com/buzz/why-prisms-%e2%82%b913-ipo-price-doesnt-tell-the-full-story/",
-  "g": "",
-  "src": "Inc42",
-  "auto": true
- },
- {
-  "id": "n4dbf1f7196",
-  "c": "Startups",
-  "s": "Defence",
-  "t": "Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
-  "m": "Bengaluru-based defence tech startup ASTRM Intelligence Labs has raised $8.3 Mn (around ₹76 Cr) in a funding round led by…",
-  "amt": null,
-  "st": "News",
-  "d": "2026-12-15",
-  "u": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/",
-  "g": "",
-  "src": "Inc42",
   "auto": true
  }
 ]
